@@ -281,34 +281,34 @@ __webpack_unused_export__ = debug; // for test
 
 /***/ }),
 
-/***/ 6438:
+/***/ 7196:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 var __webpack_unused_export__;
 
 
-const Client = __nccwpck_require__(295)
-const Dispatcher = __nccwpck_require__(5409)
-const Pool = __nccwpck_require__(8182)
-const BalancedPool = __nccwpck_require__(6623)
-const Agent = __nccwpck_require__(715)
-const ProxyAgent = __nccwpck_require__(1238)
-const EnvHttpProxyAgent = __nccwpck_require__(9923)
-const RetryAgent = __nccwpck_require__(2064)
-const errors = __nccwpck_require__(377)
-const util = __nccwpck_require__(4018)
+const Client = __nccwpck_require__(3865)
+const Dispatcher = __nccwpck_require__(4079)
+const Pool = __nccwpck_require__(6896)
+const BalancedPool = __nccwpck_require__(4465)
+const Agent = __nccwpck_require__(9145)
+const ProxyAgent = __nccwpck_require__(4892)
+const EnvHttpProxyAgent = __nccwpck_require__(7917)
+const RetryAgent = __nccwpck_require__(5270)
+const errors = __nccwpck_require__(9791)
+const util = __nccwpck_require__(6004)
 const { InvalidArgumentError } = errors
-const api = __nccwpck_require__(1721)
-const buildConnector = __nccwpck_require__(6490)
-const MockClient = __nccwpck_require__(2703)
-const MockAgent = __nccwpck_require__(6627)
-const MockPool = __nccwpck_require__(6942)
-const mockErrors = __nccwpck_require__(7307)
-const RetryHandler = __nccwpck_require__(4510)
-const { getGlobalDispatcher, setGlobalDispatcher } = __nccwpck_require__(3663)
-const DecoratorHandler = __nccwpck_require__(4909)
-const RedirectHandler = __nccwpck_require__(7048)
-const createRedirectInterceptor = __nccwpck_require__(6674)
+const api = __nccwpck_require__(6539)
+const buildConnector = __nccwpck_require__(8892)
+const MockClient = __nccwpck_require__(5953)
+const MockAgent = __nccwpck_require__(5777)
+const MockPool = __nccwpck_require__(1688)
+const mockErrors = __nccwpck_require__(9993)
+const RetryHandler = __nccwpck_require__(332)
+const { getGlobalDispatcher, setGlobalDispatcher } = __nccwpck_require__(5329)
+const DecoratorHandler = __nccwpck_require__(887)
+const RedirectHandler = __nccwpck_require__(8030)
+const createRedirectInterceptor = __nccwpck_require__(9088)
 
 Object.assign(Dispatcher.prototype, api)
 
@@ -326,10 +326,10 @@ __webpack_unused_export__ = DecoratorHandler
 __webpack_unused_export__ = RedirectHandler
 __webpack_unused_export__ = createRedirectInterceptor
 __webpack_unused_export__ = {
-  redirect: __nccwpck_require__(2596),
-  retry: __nccwpck_require__(7836),
-  dump: __nccwpck_require__(8610),
-  dns: __nccwpck_require__(3837)
+  redirect: __nccwpck_require__(8734),
+  retry: __nccwpck_require__(7238),
+  dump: __nccwpck_require__(7384),
+  dns: __nccwpck_require__(711)
 }
 
 __webpack_unused_export__ = buildConnector
@@ -391,7 +391,7 @@ function makeDispatcher (fn) {
 __webpack_unused_export__ = setGlobalDispatcher
 __webpack_unused_export__ = getGlobalDispatcher
 
-const fetchImpl = (__nccwpck_require__(9140).fetch)
+const fetchImpl = (__nccwpck_require__(5138).fetch)
 __webpack_unused_export__ = async function fetch (init, options = undefined) {
   try {
     return await fetchImpl(init, options)
@@ -403,39 +403,39 @@ __webpack_unused_export__ = async function fetch (init, options = undefined) {
     throw err
   }
 }
-/* unused reexport */ __nccwpck_require__(3894).Headers
-/* unused reexport */ __nccwpck_require__(5293).Response
-/* unused reexport */ __nccwpck_require__(8985).Request
-/* unused reexport */ __nccwpck_require__(816).FormData
+/* unused reexport */ __nccwpck_require__(9640).Headers
+/* unused reexport */ __nccwpck_require__(671).Response
+/* unused reexport */ __nccwpck_require__(555).Request
+/* unused reexport */ __nccwpck_require__(5250).FormData
 __webpack_unused_export__ = globalThis.File ?? (__nccwpck_require__(4573).File)
-/* unused reexport */ __nccwpck_require__(6857).FileReader
+/* unused reexport */ __nccwpck_require__(1927).FileReader
 
-const { setGlobalOrigin, getGlobalOrigin } = __nccwpck_require__(2749)
+const { setGlobalOrigin, getGlobalOrigin } = __nccwpck_require__(903)
 
 __webpack_unused_export__ = setGlobalOrigin
 __webpack_unused_export__ = getGlobalOrigin
 
-const { CacheStorage } = __nccwpck_require__(3715)
-const { kConstruct } = __nccwpck_require__(3415)
+const { CacheStorage } = __nccwpck_require__(1497)
+const { kConstruct } = __nccwpck_require__(193)
 
 // Cache & CacheStorage are tightly coupled with fetch. Even if it may run
 // in an older version of Node, it doesn't have any use without fetch.
 __webpack_unused_export__ = new CacheStorage(kConstruct)
 
-const { deleteCookie, getCookies, getSetCookies, setCookie } = __nccwpck_require__(887)
+const { deleteCookie, getCookies, getSetCookies, setCookie } = __nccwpck_require__(3785)
 
 __webpack_unused_export__ = deleteCookie
 __webpack_unused_export__ = getCookies
 __webpack_unused_export__ = getSetCookies
 __webpack_unused_export__ = setCookie
 
-const { parseMIMEType, serializeAMimeType } = __nccwpck_require__(8998)
+const { parseMIMEType, serializeAMimeType } = __nccwpck_require__(2808)
 
 __webpack_unused_export__ = parseMIMEType
 __webpack_unused_export__ = serializeAMimeType
 
-const { CloseEvent, ErrorEvent, MessageEvent } = __nccwpck_require__(1078)
-/* unused reexport */ __nccwpck_require__(5024).WebSocket
+const { CloseEvent, ErrorEvent, MessageEvent } = __nccwpck_require__(7760)
+/* unused reexport */ __nccwpck_require__(8162).WebSocket
 __webpack_unused_export__ = CloseEvent
 __webpack_unused_export__ = ErrorEvent
 __webpack_unused_export__ = MessageEvent
@@ -451,18 +451,18 @@ __webpack_unused_export__ = MockPool
 __webpack_unused_export__ = MockAgent
 __webpack_unused_export__ = mockErrors
 
-const { EventSource } = __nccwpck_require__(800)
+const { EventSource } = __nccwpck_require__(8106)
 
 __webpack_unused_export__ = EventSource
 
 
 /***/ }),
 
-/***/ 2824:
+/***/ 5186:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
-const { addAbortListener } = __nccwpck_require__(4018)
-const { RequestAbortedError } = __nccwpck_require__(377)
+const { addAbortListener } = __nccwpck_require__(6004)
+const { RequestAbortedError } = __nccwpck_require__(9791)
 
 const kListener = Symbol('kListener')
 const kSignal = Symbol('kSignal')
@@ -522,16 +522,16 @@ module.exports = {
 
 /***/ }),
 
-/***/ 5558:
+/***/ 1472:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
 const { AsyncResource } = __nccwpck_require__(6698)
-const { InvalidArgumentError, SocketError } = __nccwpck_require__(377)
-const util = __nccwpck_require__(4018)
-const { addSignal, removeSignal } = __nccwpck_require__(2824)
+const { InvalidArgumentError, SocketError } = __nccwpck_require__(9791)
+const util = __nccwpck_require__(6004)
+const { addSignal, removeSignal } = __nccwpck_require__(5186)
 
 class ConnectHandler extends AsyncResource {
   constructor (opts, callback) {
@@ -637,7 +637,7 @@ module.exports = connect
 
 /***/ }),
 
-/***/ 2364:
+/***/ 4317:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -651,10 +651,10 @@ const {
   InvalidArgumentError,
   InvalidReturnValueError,
   RequestAbortedError
-} = __nccwpck_require__(377)
-const util = __nccwpck_require__(4018)
+} = __nccwpck_require__(9791)
+const util = __nccwpck_require__(6004)
 const { AsyncResource } = __nccwpck_require__(6698)
-const { addSignal, removeSignal } = __nccwpck_require__(2824)
+const { addSignal, removeSignal } = __nccwpck_require__(5186)
 const assert = __nccwpck_require__(4589)
 
 const kResume = Symbol('resume')
@@ -895,16 +895,16 @@ module.exports = pipeline
 
 /***/ }),
 
-/***/ 1497:
+/***/ 3343:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
-const { Readable } = __nccwpck_require__(4561)
-const { InvalidArgumentError, RequestAbortedError } = __nccwpck_require__(377)
-const util = __nccwpck_require__(4018)
-const { getResolveErrorBodyCallback } = __nccwpck_require__(5617)
+const { Readable } = __nccwpck_require__(987)
+const { InvalidArgumentError, RequestAbortedError } = __nccwpck_require__(9791)
+const util = __nccwpck_require__(6004)
+const { getResolveErrorBodyCallback } = __nccwpck_require__(7699)
 const { AsyncResource } = __nccwpck_require__(6698)
 
 class RequestHandler extends AsyncResource {
@@ -1116,18 +1116,18 @@ module.exports.RequestHandler = RequestHandler
 
 /***/ }),
 
-/***/ 4042:
+/***/ 3596:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
 const { finished, PassThrough } = __nccwpck_require__(7075)
-const { InvalidArgumentError, InvalidReturnValueError } = __nccwpck_require__(377)
-const util = __nccwpck_require__(4018)
-const { getResolveErrorBodyCallback } = __nccwpck_require__(5617)
+const { InvalidArgumentError, InvalidReturnValueError } = __nccwpck_require__(9791)
+const util = __nccwpck_require__(6004)
+const { getResolveErrorBodyCallback } = __nccwpck_require__(7699)
 const { AsyncResource } = __nccwpck_require__(6698)
-const { addSignal, removeSignal } = __nccwpck_require__(2824)
+const { addSignal, removeSignal } = __nccwpck_require__(5186)
 
 class StreamHandler extends AsyncResource {
   constructor (opts, factory, callback) {
@@ -1177,6 +1177,9 @@ class StreamHandler extends AsyncResource {
     this.body = body
     this.onInfo = onInfo || null
     this.throwOnError = throwOnError || false
+    // Set once the factory's writable is tracked: from then on its lifecycle
+    // owns the callback, which must not be invoked from onError.
+    this.responseStarted = false
 
     if (util.isStream(body)) {
       body.on('error', (err) => {
@@ -1255,12 +1258,16 @@ class StreamHandler extends AsyncResource {
         }
 
         this.callback = null
-        this.runInAsyncScope(callback, null, err || null, { opaque, trailers })
+        if (callback) {
+          this.runInAsyncScope(callback, null, err || null, { opaque, trailers })
+        }
 
         if (err) {
           abort()
         }
       })
+
+      this.responseStarted = true
     }
 
     res.on('drain', resume)
@@ -1304,7 +1311,7 @@ class StreamHandler extends AsyncResource {
     if (res) {
       this.res = null
       util.destroy(res, err)
-    } else if (callback) {
+    } else if (callback && !this.responseStarted) {
       this.callback = null
       queueMicrotask(() => {
         this.runInAsyncScope(callback, null, err, { opaque })
@@ -1343,15 +1350,15 @@ module.exports = stream
 
 /***/ }),
 
-/***/ 5192:
+/***/ 8846:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { InvalidArgumentError, SocketError } = __nccwpck_require__(377)
+const { InvalidArgumentError, SocketError } = __nccwpck_require__(9791)
 const { AsyncResource } = __nccwpck_require__(6698)
-const util = __nccwpck_require__(4018)
-const { addSignal, removeSignal } = __nccwpck_require__(2824)
+const util = __nccwpck_require__(6004)
+const { addSignal, removeSignal } = __nccwpck_require__(5186)
 const assert = __nccwpck_require__(4589)
 
 class UpgradeHandler extends AsyncResource {
@@ -1458,21 +1465,21 @@ module.exports = upgrade
 
 /***/ }),
 
-/***/ 1721:
+/***/ 6539:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-module.exports.request = __nccwpck_require__(1497)
-module.exports.stream = __nccwpck_require__(4042)
-module.exports.pipeline = __nccwpck_require__(2364)
-module.exports.upgrade = __nccwpck_require__(5192)
-module.exports.connect = __nccwpck_require__(5558)
+module.exports.request = __nccwpck_require__(3343)
+module.exports.stream = __nccwpck_require__(3596)
+module.exports.pipeline = __nccwpck_require__(4317)
+module.exports.upgrade = __nccwpck_require__(8846)
+module.exports.connect = __nccwpck_require__(1472)
 
 
 /***/ }),
 
-/***/ 4561:
+/***/ 987:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 // Ported from https://github.com/nodejs/undici/pull/907
@@ -1481,9 +1488,9 @@ module.exports.connect = __nccwpck_require__(5558)
 
 const assert = __nccwpck_require__(4589)
 const { Readable } = __nccwpck_require__(7075)
-const { RequestAbortedError, NotSupportedError, InvalidArgumentError, AbortError } = __nccwpck_require__(377)
-const util = __nccwpck_require__(4018)
-const { ReadableStreamFrom } = __nccwpck_require__(4018)
+const { RequestAbortedError, NotSupportedError, InvalidArgumentError, AbortError } = __nccwpck_require__(9791)
+const util = __nccwpck_require__(6004)
+const { ReadableStreamFrom } = __nccwpck_require__(6004)
 
 const kConsume = Symbol('kConsume')
 const kReading = Symbol('kReading')
@@ -1864,15 +1871,15 @@ module.exports = { Readable: BodyReadable, chunksDecode }
 
 /***/ }),
 
-/***/ 5617:
+/***/ 7699:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 const assert = __nccwpck_require__(4589)
 const {
   ResponseStatusCodeError
-} = __nccwpck_require__(377)
+} = __nccwpck_require__(9791)
 
-const { chunksDecode } = __nccwpck_require__(4561)
+const { chunksDecode } = __nccwpck_require__(987)
 const CHUNK_LIMIT = 128 * 1024
 
 async function getResolveErrorBodyCallback ({ callback, body, contentType, statusCode, statusMessage, headers }) {
@@ -1964,16 +1971,16 @@ module.exports = {
 
 /***/ }),
 
-/***/ 6490:
+/***/ 8892:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const net = __nccwpck_require__(7030)
 const assert = __nccwpck_require__(4589)
-const util = __nccwpck_require__(4018)
-const { InvalidArgumentError, ConnectTimeoutError } = __nccwpck_require__(377)
-const timers = __nccwpck_require__(2465)
+const util = __nccwpck_require__(6004)
+const { InvalidArgumentError, ConnectTimeoutError } = __nccwpck_require__(9791)
+const timers = __nccwpck_require__(391)
 
 function noop () {}
 
@@ -2211,7 +2218,7 @@ module.exports = buildConnector
 
 /***/ }),
 
-/***/ 653:
+/***/ 6011:
 /***/ ((module) => {
 
 
@@ -2336,7 +2343,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 4812:
+/***/ 2298:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -2545,7 +2552,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 377:
+/***/ 9791:
 /***/ ((module) => {
 
 
@@ -2977,7 +2984,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 6533:
+/***/ 7923:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -2985,7 +2992,7 @@ module.exports = {
 const {
   InvalidArgumentError,
   NotSupportedError
-} = __nccwpck_require__(377)
+} = __nccwpck_require__(9791)
 const assert = __nccwpck_require__(4589)
 const {
   isValidHTTPToken,
@@ -3000,9 +3007,9 @@ const {
   validateHandler,
   getServerName,
   normalizedMethodRecords
-} = __nccwpck_require__(4018)
-const { channels } = __nccwpck_require__(4812)
-const { headerNameLowerCasedRecord } = __nccwpck_require__(653)
+} = __nccwpck_require__(6004)
+const { channels } = __nccwpck_require__(2298)
+const { headerNameLowerCasedRecord } = __nccwpck_require__(6011)
 
 // Verifies that a given path is valid does not contain control chars \x00 to \x20
 const invalidPathRegex = /[^\u0021-\u00ff]/
@@ -3245,11 +3252,77 @@ class Request {
     }
   }
 
-  onUpgrade (statusCode, headers, socket) {
+  /**
+   * @param {number|null} statusCode
+   * @param {Buffer[]|null} headers
+   * @param {import('node:stream').Duplex} socket
+   * @param {string} [statusText]
+   */
+  onUpgrade (statusCode, headers, socket, statusText = '') {
+    this.onFinally()
+
     assert(!this.aborted)
     assert(!this.completed)
 
-    return this[kHandler].onUpgrade(statusCode, headers, socket)
+    if (statusCode !== null) {
+      this.#publishUpgradeHeaders(statusCode, headers, statusText)
+    }
+
+    const result = this[kHandler].onUpgrade(statusCode, headers, socket)
+
+    if (!this.aborted) {
+      this.completed = true
+      if (statusCode !== null) {
+        this.#publishUpgradeTrailers()
+      }
+    }
+
+    return result
+  }
+
+  /**
+   * @param {number} statusCode
+   * @param {import('node:http2').IncomingHttpHeaders} headers
+   * @param {(headers: import('node:http2').IncomingHttpHeaders) => Buffer[]} parseHeaders
+   * @param {string} [statusText]
+   */
+  onUpgradeResponse (statusCode, headers, parseHeaders, statusText = '') {
+    assert(!this.aborted)
+    assert(this.completed)
+
+    if (channels.headers.hasSubscribers) {
+      this.#publishUpgradeHeaders(statusCode, parseHeaders(headers), statusText)
+    }
+    this.#publishUpgradeTrailers()
+  }
+
+  /**
+   * @param {Error} error
+   */
+  onUpgradeError (error) {
+    assert(!this.aborted)
+    assert(this.completed)
+
+    if (channels.error.hasSubscribers) {
+      channels.error.publish({ request: this, error })
+    }
+  }
+
+  /**
+   * @param {number} statusCode
+   * @param {Buffer[]} headers
+   * @param {string} statusText
+   */
+  #publishUpgradeHeaders (statusCode, headers, statusText) {
+    if (channels.headers.hasSubscribers) {
+      channels.headers.publish({ request: this, response: { statusCode, headers, statusText } })
+    }
+  }
+
+  #publishUpgradeTrailers () {
+    if (channels.trailers.hasSubscribers) {
+      channels.trailers.publish({ request: this, trailers: [] })
+    }
   }
 
   onComplete (trailers) {
@@ -3400,7 +3473,7 @@ module.exports = Request
 
 /***/ }),
 
-/***/ 5145:
+/***/ 2023:
 /***/ ((module) => {
 
 module.exports = {
@@ -3474,7 +3547,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 742:
+/***/ 5996:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -3482,7 +3555,7 @@ module.exports = {
 const {
   wellknownHeaderNames,
   headerNameLowerCasedRecord
-} = __nccwpck_require__(653)
+} = __nccwpck_require__(6011)
 
 class TstNode {
   /** @type {any} */
@@ -3633,13 +3706,13 @@ module.exports = {
 
 /***/ }),
 
-/***/ 4018:
+/***/ 6004:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
-const { kDestroyed, kBodyUsed, kListeners, kBody } = __nccwpck_require__(5145)
+const { kDestroyed, kBodyUsed, kListeners, kBody } = __nccwpck_require__(2023)
 const { IncomingMessage } = __nccwpck_require__(7067)
 const stream = __nccwpck_require__(7075)
 const net = __nccwpck_require__(7030)
@@ -3647,9 +3720,9 @@ const { Blob } = __nccwpck_require__(4573)
 const nodeUtil = __nccwpck_require__(7975)
 const { stringify } = __nccwpck_require__(1792)
 const { EventEmitter: EE } = __nccwpck_require__(8474)
-const { InvalidArgumentError } = __nccwpck_require__(377)
-const { headerNameLowerCasedRecord } = __nccwpck_require__(653)
-const { tree } = __nccwpck_require__(742)
+const { InvalidArgumentError } = __nccwpck_require__(9791)
+const { headerNameLowerCasedRecord } = __nccwpck_require__(6011)
+const { tree } = __nccwpck_require__(5996)
 
 const [nodeMajor, nodeMinor] = process.versions.node.split('.').map(v => Number(v))
 
@@ -4359,18 +4432,18 @@ module.exports = {
 
 /***/ }),
 
-/***/ 715:
+/***/ 9145:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { InvalidArgumentError } = __nccwpck_require__(377)
-const { kClients, kRunning, kClose, kDestroy, kDispatch, kInterceptors } = __nccwpck_require__(5145)
-const DispatcherBase = __nccwpck_require__(8491)
-const Pool = __nccwpck_require__(8182)
-const Client = __nccwpck_require__(295)
-const util = __nccwpck_require__(4018)
-const createRedirectInterceptor = __nccwpck_require__(6674)
+const { InvalidArgumentError } = __nccwpck_require__(9791)
+const { kClients, kRunning, kClose, kDestroy, kDispatch, kInterceptors } = __nccwpck_require__(2023)
+const DispatcherBase = __nccwpck_require__(5733)
+const Pool = __nccwpck_require__(6896)
+const Client = __nccwpck_require__(3865)
+const util = __nccwpck_require__(6004)
+const createRedirectInterceptor = __nccwpck_require__(9088)
 
 const kOnConnect = Symbol('onConnect')
 const kOnDisconnect = Symbol('onDisconnect')
@@ -4387,7 +4460,7 @@ function defaultFactory (origin, opts) {
 }
 
 class Agent extends DispatcherBase {
-  constructor ({ factory = defaultFactory, maxRedirections = 0, connect, ...options } = {}) {
+  constructor ({ factory = defaultFactory, maxRedirections = 0, connect, tls, ...options } = {}) {
     if (typeof factory !== 'function') {
       throw new InvalidArgumentError('factory must be a function.')
     }
@@ -4406,11 +4479,15 @@ class Agent extends DispatcherBase {
       connect = { ...connect }
     }
 
+    if (tls && typeof tls !== 'function') {
+      tls = { ...tls }
+    }
+
     this[kInterceptors] = options.interceptors?.Agent && Array.isArray(options.interceptors.Agent)
       ? options.interceptors.Agent
       : [createRedirectInterceptor({ maxRedirections })]
 
-    this[kOptions] = { ...util.deepClone(options), connect }
+    this[kOptions] = { ...util.deepClone(options), connect, tls }
     this[kOptions].interceptors = options.interceptors
       ? { ...options.interceptors }
       : undefined
@@ -4495,7 +4572,7 @@ module.exports = Agent
 
 /***/ }),
 
-/***/ 6623:
+/***/ 4465:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -4503,7 +4580,7 @@ module.exports = Agent
 const {
   BalancedPoolMissingUpstreamError,
   InvalidArgumentError
-} = __nccwpck_require__(377)
+} = __nccwpck_require__(9791)
 const {
   PoolBase,
   kClients,
@@ -4511,10 +4588,10 @@ const {
   kAddClient,
   kRemoveClient,
   kGetDispatcher
-} = __nccwpck_require__(5414)
-const Pool = __nccwpck_require__(8182)
-const { kUrl, kInterceptors } = __nccwpck_require__(5145)
-const { parseOrigin } = __nccwpck_require__(4018)
+} = __nccwpck_require__(6036)
+const Pool = __nccwpck_require__(6896)
+const { kUrl, kInterceptors } = __nccwpck_require__(2023)
+const { parseOrigin } = __nccwpck_require__(6004)
 const kFactory = Symbol('factory')
 
 const kOptions = Symbol('options')
@@ -4711,7 +4788,7 @@ module.exports = BalancedPool
 
 /***/ }),
 
-/***/ 4131:
+/***/ 7057:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -4719,9 +4796,9 @@ module.exports = BalancedPool
 /* global WebAssembly */
 
 const assert = __nccwpck_require__(4589)
-const util = __nccwpck_require__(4018)
-const { channels } = __nccwpck_require__(4812)
-const timers = __nccwpck_require__(2465)
+const util = __nccwpck_require__(6004)
+const { channels } = __nccwpck_require__(2298)
+const timers = __nccwpck_require__(391)
 const {
   RequestContentLengthMismatchError,
   ResponseContentLengthMismatchError,
@@ -4734,7 +4811,7 @@ const {
   BodyTimeoutError,
   HTTPParserError,
   ResponseExceededMaxSizeError
-} = __nccwpck_require__(377)
+} = __nccwpck_require__(9791)
 const {
   kUrl,
   kReset,
@@ -4767,9 +4844,9 @@ const {
   kOnError,
   kResume,
   kHTTPContext
-} = __nccwpck_require__(5145)
+} = __nccwpck_require__(2023)
 
-const constants = __nccwpck_require__(8506)
+const constants = __nccwpck_require__(9636)
 const EMPTY_BUF = Buffer.alloc(0)
 const FastBuffer = Buffer[Symbol.species]
 const addListener = util.addListener
@@ -4781,11 +4858,11 @@ const kSocketUsed = Symbol('kSocketUsed')
 let extractBody
 
 async function lazyllhttp () {
-  const llhttpWasmData = process.env.JEST_WORKER_ID ? __nccwpck_require__(5136) : undefined
+  const llhttpWasmData = process.env.JEST_WORKER_ID ? __nccwpck_require__(6074) : undefined
 
   let mod
   try {
-    mod = await WebAssembly.compile(__nccwpck_require__(2456))
+    mod = await WebAssembly.compile(__nccwpck_require__(3718))
   } catch (e) {
     /* istanbul ignore next */
 
@@ -4793,7 +4870,7 @@ async function lazyllhttp () {
     // being enabled, but the occurring of this other error
     // * https://github.com/emscripten-core/emscripten/issues/11495
     // got me to remove that check to avoid breaking Node 12.
-    mod = await WebAssembly.compile(llhttpWasmData || __nccwpck_require__(5136))
+    mod = await WebAssembly.compile(llhttpWasmData || __nccwpck_require__(6074))
   }
 
   return await WebAssembly.instantiate(mod, {
@@ -5019,9 +5096,31 @@ class Parser {
   finish () {
     assert(currentParser === null)
     assert(this.ptr != null)
-    assert(!this.paused)
 
     const { llhttp } = this
+
+    // The peer closed the connection. If the body parser was paused by
+    // backpressure we must finish parsing before signalling EOF, otherwise
+    // llhttp_finish() would crash (it used to assert !paused) or report a
+    // half-parsed message. Backpressure is advisory here: onData keeps buffering
+    // delivered bytes into the response stream, so resume across pauses and
+    // drain whatever is still buffered on the socket. A Content-Length/chunked
+    // body reaches on_message_complete during execute(); an EOF-delimited body
+    // stays paused (its length is unknown) and is completed by llhttp_finish().
+    if (this.paused) {
+      let data
+      do {
+        llhttp.llhttp_resume(this.ptr)
+        this.paused = false
+        data = this.socket.read() || EMPTY_BUF
+        this.execute(data)
+      } while (this.paused && data.length > 0)
+
+      if (this.paused) {
+        llhttp.llhttp_resume(this.ptr)
+        this.paused = false
+      }
+    }
 
     let ret
 
@@ -5148,7 +5247,7 @@ class Parser {
   }
 
   onUpgrade (head) {
-    const { upgrade, client, socket, headers, statusCode } = this
+    const { upgrade, client, socket, headers, statusCode, statusText } = this
 
     assert(upgrade)
     assert(client[kSocket] === socket)
@@ -5183,9 +5282,10 @@ class Parser {
     client.emit('disconnect', client[kUrl], [client], new InformationalError('upgrade'))
 
     try {
-      request.onUpgrade(statusCode, headers, socket)
-    } catch (err) {
-      util.destroy(socket, err)
+      request.onUpgrade(statusCode, headers, socket, statusText)
+    } catch (error) {
+      util.errorRequest(client, request, error)
+      util.destroy(socket, error)
     }
 
     client[kResume]()
@@ -5442,8 +5542,6 @@ async function connectH1 (client, socket) {
   socket[kParser] = new Parser(client, socket, llhttpInstance)
 
   addListener(socket, 'error', function (err) {
-    assert(err.code !== 'ERR_TLS_CERT_ALTNAME_INVALID')
-
     const parser = this[kParser]
 
     // On Mac OS, we get an ECONNRESET even if there is a full body to be forwarded
@@ -5709,7 +5807,7 @@ function writeH1 (client, request) {
 
   if (util.isFormDataLike(body)) {
     if (!extractBody) {
-      extractBody = (__nccwpck_require__(6522).extractBody)
+      extractBody = (__nccwpck_require__(9731).extractBody)
     }
 
     const [bodyStream, contentType] = extractBody(body)
@@ -5766,12 +5864,22 @@ function writeH1 (client, request) {
   const socket = client[kSocket]
   clearIdleSocketValidation(socket)
 
-  const abort = (err) => {
-    if (request.aborted || request.completed) {
+  /**
+   * @param {Error} [error]
+   */
+  const abort = (error) => {
+    if (request.aborted) {
       return
     }
 
-    util.errorRequest(client, request, err || new RequestAbortedError())
+    if (request.completed) {
+      if (request.upgrade || request.method === 'CONNECT') {
+        util.destroy(socket, new InformationalError('aborted'))
+      }
+      return
+    }
+
+    util.errorRequest(client, request, error || new RequestAbortedError())
 
     util.destroy(body)
     util.destroy(socket, new InformationalError('aborted'))
@@ -6222,20 +6330,21 @@ module.exports = connectH1
 
 /***/ }),
 
-/***/ 7014:
+/***/ 6920:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
+const { errorMonitor } = __nccwpck_require__(8474)
 const { pipeline } = __nccwpck_require__(7075)
-const util = __nccwpck_require__(4018)
+const util = __nccwpck_require__(6004)
 const {
   RequestContentLengthMismatchError,
   RequestAbortedError,
   SocketError,
   InformationalError
-} = __nccwpck_require__(377)
+} = __nccwpck_require__(9791)
 const {
   kUrl,
   kReset,
@@ -6254,7 +6363,7 @@ const {
   kResume,
   kSize,
   kHTTPContext
-} = __nccwpck_require__(5145)
+} = __nccwpck_require__(2023)
 
 const kOpenStreams = Symbol('open streams')
 
@@ -6302,6 +6411,15 @@ function parseH2Headers (headers) {
   }
 
   return result
+}
+
+/**
+ * @param {import('node:http2').IncomingHttpHeaders} headers
+ * @returns {Buffer[]}
+ */
+function parseH2ResponseHeaders (headers) {
+  const { [HTTP2_HEADER_STATUS]: _statusCode, ...realHeaders } = headers
+  return parseH2Headers(realHeaders)
 }
 
 async function connectH2 (client, socket) {
@@ -6353,8 +6471,6 @@ async function connectH2 (client, socket) {
   socket[kHTTP2Session] = session
 
   util.addListener(socket, 'error', function (err) {
-    assert(err.code !== 'ERR_TLS_CERT_ALTNAME_INVALID')
-
     this[kError] = err
 
     this[kClient][kOnError](err)
@@ -6428,8 +6544,6 @@ function resumeH2 (client) {
 }
 
 function onHttp2SessionError (err) {
-  assert(err.code !== 'ERR_TLS_CERT_ALTNAME_INVALID')
-
   this[kSocket][kError] = err
   this[kClient][kOnError](err)
 }
@@ -6524,22 +6638,32 @@ function writeH2 (client, request) {
   headers[HTTP2_HEADER_AUTHORITY] = host || `${hostname}${port ? `:${port}` : ''}`
   headers[HTTP2_HEADER_METHOD] = method
 
-  const abort = (err) => {
-    if (request.aborted || request.completed) {
+  /**
+   * @param {Error} [error]
+   */
+  const abort = (error) => {
+    if (request.aborted) {
       return
     }
 
-    err = err || new RequestAbortedError()
+    if (request.completed) {
+      if (method === 'CONNECT' && stream != null) {
+        util.destroy(stream, error || new RequestAbortedError())
+      }
+      return
+    }
 
-    util.errorRequest(client, request, err)
+    error = error || new RequestAbortedError()
+
+    util.errorRequest(client, request, error)
 
     if (stream != null) {
-      util.destroy(stream, err)
+      util.destroy(stream, error)
     }
 
     // We do not destroy the socket as we can continue using the session
     // the stream get's destroyed and the session remains to create new streams
-    util.destroy(body, err)
+    util.destroy(body, error)
     client[kQueue][client[kRunningIdx]++] = null
     client[kResume]()
   }
@@ -6558,25 +6682,57 @@ function writeH2 (client, request) {
 
   if (method === 'CONNECT') {
     session.ref()
-    // We are already connected, streams are pending, first request
-    // will create a new stream. We trigger a request to create the stream and wait until
-    // `ready` event is triggered
     // We disabled endStream to allow the user to write to the stream
     stream = session.request(headers, { endStream: false, signal })
+    let upgradeResponseFinished = false
 
-    if (stream.id && !stream.pending) {
-      request.onUpgrade(null, null, stream)
-      ++session[kOpenStreams]
-      client[kQueue][client[kRunningIdx]++] = null
-    } else {
-      stream.once('ready', () => {
-        request.onUpgrade(null, null, stream)
-        ++session[kOpenStreams]
-        client[kQueue][client[kRunningIdx]++] = null
-      })
+    /**
+     * @param {import('node:http2').IncomingHttpHeaders} headers
+     */
+    const onResponse = (headers) => {
+      upgradeResponseFinished = true
+      stream.off(errorMonitor, onUpgradeError)
+      request.onUpgradeResponse(Number(headers[HTTP2_HEADER_STATUS]), headers, parseH2ResponseHeaders)
     }
 
+    /**
+     * @param {Error} error
+     */
+    const onUpgradeError = (error) => {
+      upgradeResponseFinished = true
+      stream.off('response', onResponse)
+      request.onUpgradeError(error)
+    }
+
+    const onReady = () => {
+      try {
+        request.onUpgrade(null, null, stream)
+      } catch (error) {
+        stream.off('response', onResponse)
+        abort(error)
+        return
+      }
+
+      if (request.aborted) {
+        return
+      }
+
+      stream.off('error', abort)
+      stream.once(errorMonitor, onUpgradeError)
+      client[kQueue][client[kRunningIdx]++] = null
+    }
+
+    stream.once('response', onResponse)
+    stream.once('error', abort)
+    ++session[kOpenStreams]
+    onReady()
+
     stream.once('close', () => {
+      if (!upgradeResponseFinished && request.completed) {
+        stream.off('response', onResponse)
+        stream.off(errorMonitor, onUpgradeError)
+        request.onUpgradeError(new InformationalError(`HTTP/2: "stream error" received - code ${stream.rstCode}`))
+      }
       session[kOpenStreams] -= 1
       if (session[kOpenStreams] === 0) session.unref()
     })
@@ -6613,7 +6769,7 @@ function writeH2 (client, request) {
   let contentLength = util.bodyLength(body)
 
   if (util.isFormDataLike(body)) {
-    extractBody ??= (__nccwpck_require__(6522).extractBody)
+    extractBody ??= (__nccwpck_require__(9731).extractBody)
 
     const [bodyStream, contentType] = extractBody(body)
     headers['content-type'] = contentType
@@ -6973,7 +7129,7 @@ module.exports = connectH2
 
 /***/ }),
 
-/***/ 295:
+/***/ 3865:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 // @ts-check
@@ -6983,16 +7139,16 @@ module.exports = connectH2
 const assert = __nccwpck_require__(4589)
 const net = __nccwpck_require__(7030)
 const http = __nccwpck_require__(7067)
-const util = __nccwpck_require__(4018)
-const { channels } = __nccwpck_require__(4812)
-const Request = __nccwpck_require__(6533)
-const DispatcherBase = __nccwpck_require__(8491)
+const util = __nccwpck_require__(6004)
+const { channels } = __nccwpck_require__(2298)
+const Request = __nccwpck_require__(7923)
+const DispatcherBase = __nccwpck_require__(5733)
 const {
   InvalidArgumentError,
   InformationalError,
   ClientDestroyedError
-} = __nccwpck_require__(377)
-const buildConnector = __nccwpck_require__(6490)
+} = __nccwpck_require__(9791)
+const buildConnector = __nccwpck_require__(8892)
 const {
   kUrl,
   kServerName,
@@ -7034,9 +7190,9 @@ const {
   kHTTPContext,
   kMaxConcurrentStreams,
   kResume
-} = __nccwpck_require__(5145)
-const connectH1 = __nccwpck_require__(4131)
-const connectH2 = __nccwpck_require__(7014)
+} = __nccwpck_require__(2023)
+const connectH1 = __nccwpck_require__(7057)
+const connectH2 = __nccwpck_require__(6920)
 let deprecatedInterceptorWarned = false
 
 const kClosedResolve = Symbol('kClosedResolve')
@@ -7085,9 +7241,10 @@ class Client extends DispatcherBase {
     // h2
     maxConcurrentStreams,
     allowH2,
-    webSocket
+    webSocket,
+    eventSource
   } = {}) {
-    super({ webSocket })
+    super({ webSocket, eventSource })
 
     if (keepAlive !== undefined) {
       throw new InvalidArgumentError('unsupported keepAlive, use pipelining=0 instead')
@@ -7343,7 +7500,7 @@ class Client extends DispatcherBase {
   }
 }
 
-const createRedirectInterceptor = __nccwpck_require__(6674)
+const createRedirectInterceptor = __nccwpck_require__(9088)
 
 function onError (client, err) {
   if (
@@ -7603,23 +7760,25 @@ module.exports = Client
 
 /***/ }),
 
-/***/ 8491:
+/***/ 5733:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const Dispatcher = __nccwpck_require__(5409)
+const buffer = __nccwpck_require__(4573)
+const Dispatcher = __nccwpck_require__(4079)
 const {
   ClientDestroyedError,
   ClientClosedError,
   InvalidArgumentError
-} = __nccwpck_require__(377)
-const { kDestroy, kClose, kClosed, kDestroyed, kDispatch, kInterceptors } = __nccwpck_require__(5145)
+} = __nccwpck_require__(9791)
+const { kDestroy, kClose, kClosed, kDestroyed, kDispatch, kInterceptors } = __nccwpck_require__(2023)
 
 const kOnDestroyed = Symbol('onDestroyed')
 const kOnClosed = Symbol('onClosed')
 const kInterceptedDispatch = Symbol('Intercepted Dispatch')
 const kWebSocketOptions = Symbol('webSocketOptions')
+const kEventSourceOptions = Symbol('eventSourceOptions')
 
 class DispatcherBase extends Dispatcher {
   constructor (opts) {
@@ -7630,12 +7789,19 @@ class DispatcherBase extends Dispatcher {
     this[kClosed] = false
     this[kOnClosed] = []
     this[kWebSocketOptions] = opts?.webSocket ?? {}
+    this[kEventSourceOptions] = opts?.eventSource ?? {}
   }
 
   get webSocketOptions () {
     return {
       maxFragments: this[kWebSocketOptions].maxFragments ?? 131072,
       maxPayloadSize: this[kWebSocketOptions].maxPayloadSize ?? 128 * 1024 * 1024
+    }
+  }
+
+  get eventSourceOptions () {
+    return {
+      maxEventSize: this[kEventSourceOptions].maxEventSize ?? buffer.kStringMaxLength
     }
   }
 
@@ -7809,7 +7975,7 @@ module.exports = DispatcherBase
 
 /***/ }),
 
-/***/ 5409:
+/***/ 4079:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -7881,15 +8047,15 @@ module.exports = Dispatcher
 
 /***/ }),
 
-/***/ 9923:
+/***/ 7917:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const DispatcherBase = __nccwpck_require__(8491)
-const { kClose, kDestroy, kClosed, kDestroyed, kDispatch, kNoProxyAgent, kHttpProxyAgent, kHttpsProxyAgent } = __nccwpck_require__(5145)
-const ProxyAgent = __nccwpck_require__(1238)
-const Agent = __nccwpck_require__(715)
+const DispatcherBase = __nccwpck_require__(5733)
+const { kClose, kDestroy, kClosed, kDestroyed, kDispatch, kNoProxyAgent, kHttpProxyAgent, kHttpsProxyAgent } = __nccwpck_require__(2023)
+const ProxyAgent = __nccwpck_require__(4892)
+const Agent = __nccwpck_require__(9145)
 
 const DEFAULT_PORTS = {
   'http:': 80,
@@ -7916,18 +8082,36 @@ class EnvHttpProxyAgent extends DispatcherBase {
 
     const { httpProxy, httpsProxy, noProxy, ...agentOpts } = opts
 
-    this[kNoProxyAgent] = new Agent(agentOpts)
+    // The environment picks the route (direct, NO_PROXY or proxied), so the
+    // TLS options for the target must apply on every route, merged the same
+    // way: field by field, `connect` over `requestTls` over `tls`. The direct
+    // Agent reads them from `connect` and `tls`, a ProxyAgent from
+    // `requestTls`. A `connect` function is a custom connector: it is used
+    // as-is on direct routes and cannot be applied to the target of a proxy.
+    const { connect, tls, requestTls } = agentOpts
+    const connectOpts = typeof connect === 'function' ? undefined : connect
+    const tlsOpts = typeof tls === 'object' ? tls : undefined
+
+    this[kNoProxyAgent] = new Agent(
+      requestTls && typeof connect !== 'function'
+        ? { ...agentOpts, connect: { ...requestTls, ...connect } }
+        : agentOpts
+    )
+
+    const proxyOpts = connectOpts || tlsOpts
+      ? { ...agentOpts, requestTls: { ...tlsOpts, ...requestTls, ...connectOpts } }
+      : agentOpts
 
     const HTTP_PROXY = httpProxy ?? process.env.http_proxy ?? process.env.HTTP_PROXY
     if (HTTP_PROXY) {
-      this[kHttpProxyAgent] = new ProxyAgent({ ...agentOpts, uri: HTTP_PROXY })
+      this[kHttpProxyAgent] = new ProxyAgent({ ...proxyOpts, uri: HTTP_PROXY })
     } else {
       this[kHttpProxyAgent] = this[kNoProxyAgent]
     }
 
     const HTTPS_PROXY = httpsProxy ?? process.env.https_proxy ?? process.env.HTTPS_PROXY
     if (HTTPS_PROXY) {
-      this[kHttpsProxyAgent] = new ProxyAgent({ ...agentOpts, uri: HTTPS_PROXY })
+      this[kHttpsProxyAgent] = new ProxyAgent({ ...proxyOpts, uri: HTTPS_PROXY })
     } else {
       this[kHttpsProxyAgent] = this[kHttpProxyAgent]
     }
@@ -8048,7 +8232,7 @@ module.exports = EnvHttpProxyAgent
 
 /***/ }),
 
-/***/ 8038:
+/***/ 9888:
 /***/ ((module) => {
 
 /* eslint-disable */
@@ -8172,15 +8356,15 @@ module.exports = class FixedQueue {
 
 /***/ }),
 
-/***/ 5414:
+/***/ 6036:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const DispatcherBase = __nccwpck_require__(8491)
-const FixedQueue = __nccwpck_require__(8038)
-const { kConnected, kSize, kRunning, kPending, kQueued, kBusy, kFree, kUrl, kClose, kDestroy, kDispatch } = __nccwpck_require__(5145)
-const PoolStats = __nccwpck_require__(3080)
+const DispatcherBase = __nccwpck_require__(5733)
+const FixedQueue = __nccwpck_require__(9888)
+const { kConnected, kSize, kRunning, kPending, kQueued, kBusy, kFree, kUrl, kClose, kDestroy, kDispatch } = __nccwpck_require__(2023)
+const PoolStats = __nccwpck_require__(8930)
 
 const kClients = Symbol('clients')
 const kNeedDrain = Symbol('needDrain')
@@ -8373,10 +8557,10 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3080:
+/***/ 8930:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
-const { kFree, kConnected, kPending, kQueued, kRunning, kSize } = __nccwpck_require__(5145)
+const { kFree, kConnected, kPending, kQueued, kRunning, kSize } = __nccwpck_require__(2023)
 const kPool = Symbol('pool')
 
 class PoolStats {
@@ -8414,7 +8598,7 @@ module.exports = PoolStats
 
 /***/ }),
 
-/***/ 8182:
+/***/ 6896:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -8425,14 +8609,14 @@ const {
   kNeedDrain,
   kAddClient,
   kGetDispatcher
-} = __nccwpck_require__(5414)
-const Client = __nccwpck_require__(295)
+} = __nccwpck_require__(6036)
+const Client = __nccwpck_require__(3865)
 const {
   InvalidArgumentError
-} = __nccwpck_require__(377)
-const util = __nccwpck_require__(4018)
-const { kUrl, kInterceptors } = __nccwpck_require__(5145)
-const buildConnector = __nccwpck_require__(6490)
+} = __nccwpck_require__(9791)
+const util = __nccwpck_require__(6004)
+const { kUrl, kInterceptors } = __nccwpck_require__(2023)
+const buildConnector = __nccwpck_require__(8892)
 
 const kOptions = Symbol('options')
 const kConnections = Symbol('connections')
@@ -8528,19 +8712,19 @@ module.exports = Pool
 
 /***/ }),
 
-/***/ 1238:
+/***/ 4892:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { kProxy, kClose, kDestroy, kDispatch, kInterceptors } = __nccwpck_require__(5145)
+const { kProxy, kClose, kDestroy, kDispatch, kInterceptors } = __nccwpck_require__(2023)
 const { URL } = __nccwpck_require__(3136)
-const Agent = __nccwpck_require__(715)
-const Pool = __nccwpck_require__(8182)
-const DispatcherBase = __nccwpck_require__(8491)
-const { InvalidArgumentError, RequestAbortedError, SecureProxyConnectionError } = __nccwpck_require__(377)
-const buildConnector = __nccwpck_require__(6490)
-const Client = __nccwpck_require__(295)
+const Agent = __nccwpck_require__(9145)
+const Pool = __nccwpck_require__(6896)
+const DispatcherBase = __nccwpck_require__(5733)
+const { InvalidArgumentError, RequestAbortedError, SecureProxyConnectionError } = __nccwpck_require__(9791)
+const buildConnector = __nccwpck_require__(8892)
+const Client = __nccwpck_require__(3865)
 
 const kAgent = Symbol('proxy agent')
 const kClient = Symbol('proxy client')
@@ -8647,7 +8831,10 @@ class ProxyAgent extends DispatcherBase {
       : []
     this[kRequestTls] = opts.requestTls
     this[kProxyTls] = opts.proxyTls
-    this[kProxyHeaders] = opts.headers || {}
+    // Copy the caller's headers: proxy-authorization is added below, and it
+    // must not leak into an object the caller shares with other agents (such
+    // as the HTTP and HTTPS proxies of an EnvHttpProxyAgent) or requests.
+    this[kProxyHeaders] = { ...opts.headers }
     this[kTunnelProxy] = proxyTunnel
 
     if (opts.auth && opts.token) {
@@ -8809,13 +8996,13 @@ module.exports = ProxyAgent
 
 /***/ }),
 
-/***/ 2064:
+/***/ 5270:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const Dispatcher = __nccwpck_require__(5409)
-const RetryHandler = __nccwpck_require__(4510)
+const Dispatcher = __nccwpck_require__(4079)
+const RetryHandler = __nccwpck_require__(332)
 
 class RetryAgent extends Dispatcher {
   #agent = null
@@ -8851,7 +9038,7 @@ module.exports = RetryAgent
 
 /***/ }),
 
-/***/ 3663:
+/***/ 5329:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -8859,8 +9046,11 @@ module.exports = RetryAgent
 // We include a version number for the Dispatcher API. In case of breaking changes,
 // this version number must be increased to avoid conflicts.
 const globalDispatcher = Symbol.for('undici.globalDispatcher.1')
-const { InvalidArgumentError } = __nccwpck_require__(377)
-const Agent = __nccwpck_require__(715)
+const { InvalidArgumentError } = __nccwpck_require__(9791)
+const Agent = __nccwpck_require__(9145)
+
+// Fallback storage for when globalThis is not extensible (e.g. frozen)
+let fallbackDispatcher
 
 if (getGlobalDispatcher() === undefined) {
   setGlobalDispatcher(new Agent())
@@ -8870,16 +9060,27 @@ function setGlobalDispatcher (agent) {
   if (!agent || typeof agent.dispatch !== 'function') {
     throw new InvalidArgumentError('Argument agent must implement Agent')
   }
-  Object.defineProperty(globalThis, globalDispatcher, {
-    value: agent,
-    writable: true,
-    enumerable: false,
-    configurable: false
-  })
+
+  try {
+    Object.defineProperty(globalThis, globalDispatcher, {
+      value: agent,
+      writable: true,
+      enumerable: false,
+      configurable: false
+    })
+  } catch (err) {
+    // globalThis is not extensible (e.g. Object.freeze(globalThis))
+    // Use fallback storage instead
+    if (err instanceof TypeError) {
+      fallbackDispatcher = agent
+      return
+    }
+    throw err
+  }
 }
 
 function getGlobalDispatcher () {
-  return globalThis[globalDispatcher]
+  return globalThis[globalDispatcher] ?? fallbackDispatcher
 }
 
 module.exports = {
@@ -8890,7 +9091,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 4909:
+/***/ 887:
 /***/ ((module) => {
 
 
@@ -8941,15 +9142,15 @@ module.exports = class DecoratorHandler {
 
 /***/ }),
 
-/***/ 7048:
+/***/ 8030:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const util = __nccwpck_require__(4018)
-const { kBodyUsed } = __nccwpck_require__(5145)
+const util = __nccwpck_require__(6004)
+const { kBodyUsed } = __nccwpck_require__(2023)
 const assert = __nccwpck_require__(4589)
-const { InvalidArgumentError } = __nccwpck_require__(377)
+const { InvalidArgumentError } = __nccwpck_require__(9791)
 const EE = __nccwpck_require__(8474)
 
 const redirectableStatusCodes = [300, 301, 302, 303, 307, 308]
@@ -9062,8 +9263,17 @@ class RedirectHandler {
     // Remove headers referring to the original URL.
     // By default it is Host only, unless it's a 303 (see below), which removes also all Content-* headers.
     // https://tools.ietf.org/html/rfc7231#section-6.4
-    this.opts.headers = cleanRequestHeaders(this.opts.headers, statusCode === 303, this.opts.origin !== origin)
+    // this.opts.origin may be a URL object or a non-canonical string, while
+    // origin is always URL.origin, so compare normalized origins.
+    const crossOrigin = !this.opts.origin || new URL(this.opts.origin).origin !== origin
+    this.opts.headers = cleanRequestHeaders(this.opts.headers, statusCode === 303, crossOrigin)
     this.opts.path = path
+    if (crossOrigin && this.opts.servername != null) {
+      // A TLS servername chosen for the original host must not be used to
+      // verify the certificate of another origin. Let the next request derive
+      // it from the new host instead.
+      this.opts.servername = null
+    }
     this.opts.origin = origin
     this.opts.maxRedirections = 0
     this.opts.query = null
@@ -9180,20 +9390,20 @@ module.exports = RedirectHandler
 
 /***/ }),
 
-/***/ 4510:
+/***/ 332:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 const assert = __nccwpck_require__(4589)
 
-const { kRetryHandlerDefaultRetry } = __nccwpck_require__(5145)
-const { RequestRetryError } = __nccwpck_require__(377)
+const { kRetryHandlerDefaultRetry } = __nccwpck_require__(2023)
+const { RequestRetryError } = __nccwpck_require__(9791)
 const {
   isDisturbed,
   parseHeaders,
   parseRangeHeader,
   wrapRequestBody
-} = __nccwpck_require__(4018)
+} = __nccwpck_require__(6004)
 
 function calculateRetryAfterHeader (retryAfter) {
   const current = Date.now()
@@ -9390,7 +9600,10 @@ class RetryHandler {
     this.retryCount += 1
 
     if (statusCode >= 300) {
-      if (this.retryOpts.statusCodes.includes(statusCode) === false) {
+      // Only expose a response if no earlier attempt has reached the caller.
+      // Otherwise abort this attempt so the error settles the existing body
+      // instead of replacing it with a new response.
+      if (!this.headersSent && this.retryOpts.statusCodes.includes(statusCode) === false) {
         this.headersSent = true
         this.checkpointResponseEnd(headers, resume)
         return this.handler.onHeaders(
@@ -9621,14 +9834,14 @@ module.exports = RetryHandler
 
 /***/ }),
 
-/***/ 3837:
+/***/ 711:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 const { isIP } = __nccwpck_require__(7030)
 const { lookup } = __nccwpck_require__(610)
-const DecoratorHandler = __nccwpck_require__(4909)
-const { InvalidArgumentError, InformationalError } = __nccwpck_require__(377)
+const DecoratorHandler = __nccwpck_require__(887)
+const { InvalidArgumentError, InformationalError } = __nccwpck_require__(9791)
 const maxInt = Math.pow(2, 31) - 1
 
 class DNSInstance {
@@ -10003,14 +10216,14 @@ module.exports = interceptorOpts => {
 
 /***/ }),
 
-/***/ 8610:
+/***/ 7384:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const util = __nccwpck_require__(4018)
-const { InvalidArgumentError, RequestAbortedError } = __nccwpck_require__(377)
-const DecoratorHandler = __nccwpck_require__(4909)
+const util = __nccwpck_require__(6004)
+const { InvalidArgumentError, RequestAbortedError } = __nccwpck_require__(9791)
+const DecoratorHandler = __nccwpck_require__(887)
 
 class DumpHandler extends DecoratorHandler {
   #maxSize = 1024 * 1024
@@ -10133,12 +10346,12 @@ module.exports = createDumpInterceptor
 
 /***/ }),
 
-/***/ 6674:
+/***/ 9088:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const RedirectHandler = __nccwpck_require__(7048)
+const RedirectHandler = __nccwpck_require__(8030)
 
 function createRedirectInterceptor ({ maxRedirections: defaultMaxRedirections }) {
   return (dispatch) => {
@@ -10161,11 +10374,11 @@ module.exports = createRedirectInterceptor
 
 /***/ }),
 
-/***/ 2596:
+/***/ 8734:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
-const RedirectHandler = __nccwpck_require__(7048)
+const RedirectHandler = __nccwpck_require__(8030)
 
 module.exports = opts => {
   const globalMaxRedirections = opts?.maxRedirections
@@ -10192,11 +10405,11 @@ module.exports = opts => {
 
 /***/ }),
 
-/***/ 7836:
+/***/ 7238:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
-const RetryHandler = __nccwpck_require__(4510)
+const RetryHandler = __nccwpck_require__(332)
 
 module.exports = globalOpts => {
   return dispatch => {
@@ -10218,13 +10431,13 @@ module.exports = globalOpts => {
 
 /***/ }),
 
-/***/ 8506:
+/***/ 9636:
 /***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.SPECIAL_HEADERS = exports.HEADER_STATE = exports.MINOR = exports.MAJOR = exports.CONNECTION_TOKEN_CHARS = exports.HEADER_CHARS = exports.TOKEN = exports.STRICT_TOKEN = exports.HEX = exports.URL_CHAR = exports.STRICT_URL_CHAR = exports.USERINFO_CHARS = exports.MARK = exports.ALPHANUM = exports.NUM = exports.HEX_MAP = exports.NUM_MAP = exports.ALPHA = exports.FINISH = exports.H_METHOD_MAP = exports.METHOD_MAP = exports.METHODS_RTSP = exports.METHODS_ICE = exports.METHODS_HTTP = exports.METHODS = exports.LENIENT_FLAGS = exports.FLAGS = exports.TYPE = exports.ERROR = void 0;
-const utils_1 = __nccwpck_require__(6514);
+const utils_1 = __nccwpck_require__(4872);
 // C headers
 var ERROR;
 (function (ERROR) {
@@ -10502,7 +10715,7 @@ exports.SPECIAL_HEADERS = {
 
 /***/ }),
 
-/***/ 5136:
+/***/ 6074:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -10514,7 +10727,7 @@ module.exports = Buffer.from('AGFzbQEAAAABJwdgAX8Bf2ADf39/AX9gAX8AYAJ/fwBgBH9/f3
 
 /***/ }),
 
-/***/ 2456:
+/***/ 3718:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -10526,7 +10739,7 @@ module.exports = Buffer.from('AGFzbQEAAAABJwdgAX8Bf2ADf39/AX9gAX8AYAJ/fwBgBH9/f3
 
 /***/ }),
 
-/***/ 6514:
+/***/ 4872:
 /***/ ((__unused_webpack_module, exports) => {
 
 
@@ -10547,13 +10760,13 @@ exports.enumToMap = enumToMap;
 
 /***/ }),
 
-/***/ 6627:
+/***/ 5777:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { kClients } = __nccwpck_require__(5145)
-const Agent = __nccwpck_require__(715)
+const { kClients } = __nccwpck_require__(2023)
+const Agent = __nccwpck_require__(9145)
 const {
   kAgent,
   kMockAgentSet,
@@ -10564,14 +10777,14 @@ const {
   kGetNetConnect,
   kOptions,
   kFactory
-} = __nccwpck_require__(7603)
-const MockClient = __nccwpck_require__(2703)
-const MockPool = __nccwpck_require__(6942)
-const { matchValue, buildMockOptions } = __nccwpck_require__(3671)
-const { InvalidArgumentError, UndiciError } = __nccwpck_require__(377)
-const Dispatcher = __nccwpck_require__(5409)
-const Pluralizer = __nccwpck_require__(5551)
-const PendingInterceptorsFormatter = __nccwpck_require__(3116)
+} = __nccwpck_require__(9593)
+const MockClient = __nccwpck_require__(5953)
+const MockPool = __nccwpck_require__(1688)
+const { matchValue, buildMockOptions } = __nccwpck_require__(65)
+const { InvalidArgumentError, UndiciError } = __nccwpck_require__(9791)
+const Dispatcher = __nccwpck_require__(4079)
+const Pluralizer = __nccwpck_require__(1909)
+const PendingInterceptorsFormatter = __nccwpck_require__(5170)
 
 class MockAgent extends Dispatcher {
   constructor (opts) {
@@ -10714,14 +10927,14 @@ module.exports = MockAgent
 
 /***/ }),
 
-/***/ 2703:
+/***/ 5953:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { promisify } = __nccwpck_require__(7975)
-const Client = __nccwpck_require__(295)
-const { buildMockDispatch } = __nccwpck_require__(3671)
+const Client = __nccwpck_require__(3865)
+const { buildMockDispatch } = __nccwpck_require__(65)
 const {
   kDispatches,
   kMockAgent,
@@ -10730,10 +10943,10 @@ const {
   kOrigin,
   kOriginalDispatch,
   kConnected
-} = __nccwpck_require__(7603)
-const { MockInterceptor } = __nccwpck_require__(6873)
-const Symbols = __nccwpck_require__(5145)
-const { InvalidArgumentError } = __nccwpck_require__(377)
+} = __nccwpck_require__(9593)
+const { MockInterceptor } = __nccwpck_require__(4027)
+const Symbols = __nccwpck_require__(2023)
+const { InvalidArgumentError } = __nccwpck_require__(9791)
 
 /**
  * MockClient provides an API that extends the Client to influence the mockDispatches.
@@ -10780,12 +10993,12 @@ module.exports = MockClient
 
 /***/ }),
 
-/***/ 7307:
+/***/ 9993:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { UndiciError } = __nccwpck_require__(377)
+const { UndiciError } = __nccwpck_require__(9791)
 
 const kMockNotMatchedError = Symbol.for('undici.error.UND_MOCK_ERR_MOCK_NOT_MATCHED')
 
@@ -10815,12 +11028,12 @@ module.exports = {
 
 /***/ }),
 
-/***/ 6873:
+/***/ 4027:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { getResponseData, buildKey, addMockDispatch } = __nccwpck_require__(3671)
+const { getResponseData, buildKey, addMockDispatch } = __nccwpck_require__(65)
 const {
   kDispatches,
   kDispatchKey,
@@ -10828,9 +11041,9 @@ const {
   kDefaultTrailers,
   kContentLength,
   kMockDispatch
-} = __nccwpck_require__(7603)
-const { InvalidArgumentError } = __nccwpck_require__(377)
-const { buildURL } = __nccwpck_require__(4018)
+} = __nccwpck_require__(9593)
+const { InvalidArgumentError } = __nccwpck_require__(9791)
+const { buildURL } = __nccwpck_require__(6004)
 
 /**
  * Defines the scope API for an interceptor reply
@@ -11029,14 +11242,14 @@ module.exports.MockScope = MockScope
 
 /***/ }),
 
-/***/ 6942:
+/***/ 1688:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { promisify } = __nccwpck_require__(7975)
-const Pool = __nccwpck_require__(8182)
-const { buildMockDispatch } = __nccwpck_require__(3671)
+const Pool = __nccwpck_require__(6896)
+const { buildMockDispatch } = __nccwpck_require__(65)
 const {
   kDispatches,
   kMockAgent,
@@ -11045,10 +11258,10 @@ const {
   kOrigin,
   kOriginalDispatch,
   kConnected
-} = __nccwpck_require__(7603)
-const { MockInterceptor } = __nccwpck_require__(6873)
-const Symbols = __nccwpck_require__(5145)
-const { InvalidArgumentError } = __nccwpck_require__(377)
+} = __nccwpck_require__(9593)
+const { MockInterceptor } = __nccwpck_require__(4027)
+const Symbols = __nccwpck_require__(2023)
+const { InvalidArgumentError } = __nccwpck_require__(9791)
 
 /**
  * MockPool provides an API that extends the Pool to influence the mockDispatches.
@@ -11095,7 +11308,7 @@ module.exports = MockPool
 
 /***/ }),
 
-/***/ 7603:
+/***/ 9593:
 /***/ ((module) => {
 
 
@@ -11125,20 +11338,20 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3671:
+/***/ 65:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { MockNotMatchedError } = __nccwpck_require__(7307)
+const { MockNotMatchedError } = __nccwpck_require__(9993)
 const {
   kDispatches,
   kMockAgent,
   kOriginalDispatch,
   kOrigin,
   kGetNetConnect
-} = __nccwpck_require__(7603)
-const { buildURL } = __nccwpck_require__(4018)
+} = __nccwpck_require__(9593)
+const { buildURL } = __nccwpck_require__(6004)
 const { STATUS_CODES } = __nccwpck_require__(7067)
 const {
   types: {
@@ -11499,7 +11712,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3116:
+/***/ 5170:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -11549,7 +11762,7 @@ module.exports = class PendingInterceptorsFormatter {
 
 /***/ }),
 
-/***/ 5551:
+/***/ 1909:
 /***/ ((module) => {
 
 
@@ -11585,7 +11798,7 @@ module.exports = class Pluralizer {
 
 /***/ }),
 
-/***/ 2465:
+/***/ 391:
 /***/ ((module) => {
 
 
@@ -12015,20 +12228,20 @@ module.exports = {
 
 /***/ }),
 
-/***/ 2540:
+/***/ 7062:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { kConstruct } = __nccwpck_require__(3415)
-const { urlEquals, getFieldValues } = __nccwpck_require__(932)
-const { kEnumerableProperty, isDisturbed } = __nccwpck_require__(4018)
-const { webidl } = __nccwpck_require__(539)
-const { Response, cloneResponse, fromInnerResponse } = __nccwpck_require__(5293)
-const { Request, fromInnerRequest } = __nccwpck_require__(8985)
-const { kState } = __nccwpck_require__(389)
-const { fetching } = __nccwpck_require__(9140)
-const { urlIsHttpHttpsScheme, createDeferredPromise, readAllBytes } = __nccwpck_require__(9926)
+const { kConstruct } = __nccwpck_require__(193)
+const { urlEquals, getFieldValues } = __nccwpck_require__(6093)
+const { kEnumerableProperty, isDisturbed } = __nccwpck_require__(6004)
+const { webidl } = __nccwpck_require__(4697)
+const { Response, cloneResponse, fromInnerResponse } = __nccwpck_require__(671)
+const { Request, fromInnerRequest } = __nccwpck_require__(555)
+const { kState } = __nccwpck_require__(5247)
+const { fetching } = __nccwpck_require__(5138)
+const { urlIsHttpHttpsScheme, createDeferredPromise, readAllBytes } = __nccwpck_require__(2668)
 const assert = __nccwpck_require__(4589)
 
 /**
@@ -12881,15 +13094,15 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3715:
+/***/ 1497:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { kConstruct } = __nccwpck_require__(3415)
-const { Cache } = __nccwpck_require__(2540)
-const { webidl } = __nccwpck_require__(539)
-const { kEnumerableProperty } = __nccwpck_require__(4018)
+const { kConstruct } = __nccwpck_require__(193)
+const { Cache } = __nccwpck_require__(7062)
+const { webidl } = __nccwpck_require__(4697)
+const { kEnumerableProperty } = __nccwpck_require__(6004)
 
 class CacheStorage {
   /**
@@ -13040,26 +13253,26 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3415:
+/***/ 193:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 module.exports = {
-  kConstruct: (__nccwpck_require__(5145).kConstruct)
+  kConstruct: (__nccwpck_require__(2023).kConstruct)
 }
 
 
 /***/ }),
 
-/***/ 932:
+/***/ 6093:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const assert = __nccwpck_require__(4589)
-const { URLSerializer } = __nccwpck_require__(8998)
-const { isValidHeaderName } = __nccwpck_require__(9926)
+const { URLSerializer } = __nccwpck_require__(2808)
+const { isValidHeaderName } = __nccwpck_require__(2668)
 
 /**
  * @see https://url.spec.whatwg.org/#concept-url-equals
@@ -13104,7 +13317,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 5594:
+/***/ 9920:
 /***/ ((module) => {
 
 
@@ -13123,15 +13336,15 @@ module.exports = {
 
 /***/ }),
 
-/***/ 887:
+/***/ 3785:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { parseSetCookie } = __nccwpck_require__(6048)
-const { stringify } = __nccwpck_require__(1415)
-const { webidl } = __nccwpck_require__(539)
-const { Headers } = __nccwpck_require__(3894)
+const { parseSetCookie } = __nccwpck_require__(3726)
+const { stringify } = __nccwpck_require__(4529)
+const { webidl } = __nccwpck_require__(4697)
+const { Headers } = __nccwpck_require__(9640)
 
 /**
  * @typedef {Object} Cookie
@@ -13314,14 +13527,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 6048:
+/***/ 3726:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { maxNameValuePairSize, maxAttributeValueSize } = __nccwpck_require__(5594)
-const { isCTLExcludingHtab } = __nccwpck_require__(1415)
-const { collectASequenceOfCodePointsFast } = __nccwpck_require__(8998)
+const { maxNameValuePairSize, maxAttributeValueSize } = __nccwpck_require__(9920)
+const { isCTLExcludingHtab } = __nccwpck_require__(4529)
+const { collectASequenceOfCodePointsFast } = __nccwpck_require__(2808)
 const assert = __nccwpck_require__(4589)
 
 /**
@@ -13631,7 +13844,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 1415:
+/***/ 4529:
 /***/ ((module) => {
 
 
@@ -13990,12 +14203,13 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3333:
+/***/ 4075:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
+const buffer = __nccwpck_require__(4573)
 const { Transform } = __nccwpck_require__(7075)
-const { isASCIINumber, isValidLastEventId } = __nccwpck_require__(265)
+const { isASCIINumber, isValidLastEventId } = __nccwpck_require__(7135)
 
 /**
  * @type {number[]} BOM
@@ -14018,10 +14232,18 @@ const COLON = 0x3A
  */
 const SPACE = 0x20
 
+const defaultMaxEventSize = buffer.kStringMaxLength
+
 const DATA = Buffer.from('data')
 const EVENT = Buffer.from('event')
 const ID = Buffer.from('id')
 const RETRY = Buffer.from('retry')
+
+// Each data field creates a string node, and each unconsumed input chunk keeps
+// a Buffer wrapper. The absolute ceiling protects the large default byte limit.
+const minParserItems = 1024
+const maxParserItems = 131072
+const bytesPerParserItem = 128
 
 function isASCIINumberBytes (buffer, start) {
   if (start >= buffer.length) {
@@ -14059,6 +14281,12 @@ function isFieldName (line, length, field) {
   }
 
   return true
+}
+
+function createMaxEventSizeExceededError () {
+  const error = new Error('EventSource message size exceeded')
+  error.aborted = false
+  return error
 }
 
 /**
@@ -14109,6 +14337,13 @@ class EventSourceStream extends Transform {
   pos = 0
   lineChunkIndex = 0
   linePos = 0
+  lineLength = 0
+  eventSize = 0
+  eventFieldSizes = { data: 0, event: 0, id: 0, retry: 0 }
+  dataLineCount = 0
+  maxEventSize
+  maxDataLines
+  maxBufferedChunks
 
   event = {
     data: undefined,
@@ -14119,6 +14354,7 @@ class EventSourceStream extends Transform {
 
   /**
    * @param {object} options
+   * @param {number} [options.maxEventSize]
    * @param {eventSourceSettings} options.eventSourceSettings
    * @param {Function} [options.push]
    */
@@ -14130,6 +14366,12 @@ class EventSourceStream extends Transform {
     super(options)
 
     this.state = options.eventSourceSettings || {}
+    this.maxEventSize = options.maxEventSize ?? defaultMaxEventSize
+    const parserItemLimit = this.maxEventSize > 0
+      ? Math.min(maxParserItems, Math.max(minParserItems, Math.floor(this.maxEventSize / bytesPerParserItem)))
+      : 0
+    this.maxDataLines = parserItemLimit
+    this.maxBufferedChunks = parserItemLimit
     if (options.push) {
       this.push = options.push
     }
@@ -14147,6 +14389,14 @@ class EventSourceStream extends Transform {
       return
     }
 
+    // A leading line ending can immediately release the currently buffered
+    // line, even when it uses the final allowed chunk slot.
+    if (this.maxEventSize > 0 &&
+        this.chunks.length >= this.maxBufferedChunks &&
+        chunk[0] !== LF && chunk[0] !== CR) {
+      callback(createMaxEventSizeExceededError())
+      return
+    }
     this.chunks.push(chunk)
 
     // Strip leading byte-order-mark if we opened the stream and started
@@ -14225,7 +14475,12 @@ class EventSourceStream extends Transform {
 
         // In any case, we can process the line as we reached an
         // end-of-line character
-        this.parseLine(this.readLine(), this.event)
+        try {
+          this.parseLine(this.readLine(), this.event)
+        } catch (error) {
+          callback(error)
+          return
+        }
         this.consumeCurrentByte()
         // A line was processed and this could be the end of the event. We need
         // to check if the next line is empty to determine if the event is
@@ -14234,15 +14489,28 @@ class EventSourceStream extends Transform {
         continue
       }
 
+      // readLine() is only called after CR or LF. Reject an unfinished line
+      // before it can retain an unbounded number of decoded chunks. The seven
+      // extra bytes allow the longest field prefix ("event: " or "retry: ").
+      if (this.maxEventSize > 0 && ++this.lineLength > this.maxEventSize + 7) {
+        callback(createMaxEventSizeExceededError())
+        return
+      }
       this.advanceCursor()
     }
 
     callback()
   }
 
+  _destroy (error, callback) {
+    this.chunks.length = 0
+    this.clearEvent()
+    super._destroy(error, callback)
+  }
+
   /**
    * @param {Buffer} line
-   * @param {EventStreamEvent} event
+   * @param {EventSourceStreamEvent} event
    */
   parseLine (line, event) {
     // If the line is empty (a blank line)
@@ -14276,6 +14544,13 @@ class EventSourceStream extends Transform {
     }
 
     if (isFieldName(line, fieldLength, DATA)) {
+      if (this.maxEventSize > 0 && this.dataLineCount >= this.maxDataLines) {
+        throw createMaxEventSizeExceededError()
+      }
+      const valueBytes = line.length - valueStart
+      const dataSize = this.eventFieldSizes.data + (event.data === undefined ? 0 : 1) + valueBytes
+      this.setEventFieldSize('data', dataSize)
+
       const value = line.toString('utf8', valueStart)
 
       if (event.data === undefined) {
@@ -14283,11 +14558,13 @@ class EventSourceStream extends Transform {
       } else {
         event.data += `\n${value}`
       }
+      this.dataLineCount++
       return
     }
 
     if (isFieldName(line, fieldLength, RETRY)) {
       if (isASCIINumberBytes(line, valueStart)) {
+        this.setEventFieldSize('retry', line.length - valueStart)
         event.retry = line.toString('utf8', valueStart)
       }
       return
@@ -14295,18 +14572,27 @@ class EventSourceStream extends Transform {
 
     if (isFieldName(line, fieldLength, ID)) {
       if (isValidLastEventIdBytes(line, valueStart)) {
+        this.setEventFieldSize('id', line.length - valueStart)
         event.id = line.toString('utf8', valueStart)
       }
       return
     }
 
     if (isFieldName(line, fieldLength, EVENT)) {
-      const value = line.toString('utf8', valueStart)
-
-      if (value.length > 0) {
-        event.event = value
+      if (valueStart < line.length) {
+        this.setEventFieldSize('event', line.length - valueStart)
+        event.event = line.toString('utf8', valueStart)
       }
     }
+  }
+
+  setEventFieldSize (field, size) {
+    const eventSize = this.eventSize - this.eventFieldSizes[field] + size
+    if (this.maxEventSize > 0 && eventSize > this.maxEventSize) {
+      throw createMaxEventSizeExceededError()
+    }
+    this.eventSize = eventSize
+    this.eventFieldSizes[field] = size
   }
 
   /**
@@ -14339,6 +14625,12 @@ class EventSourceStream extends Transform {
     this.event.event = undefined
     this.event.id = undefined
     this.event.retry = undefined
+    this.eventSize = 0
+    this.dataLineCount = 0
+    this.eventFieldSizes.data = 0
+    this.eventFieldSizes.event = 0
+    this.eventFieldSizes.id = 0
+    this.eventFieldSizes.retry = 0
   }
 
   hasPendingEvent () {
@@ -14374,14 +14666,16 @@ class EventSourceStream extends Transform {
   syncLineStartToCursor () {
     this.lineChunkIndex = this.chunkIndex
     this.linePos = this.pos
+    this.lineLength = 0
     this.dropConsumedChunks()
   }
 
   dropConsumedChunks () {
-    while (this.lineChunkIndex > 0) {
-      this.chunks.shift()
-      this.lineChunkIndex--
-      this.chunkIndex--
+    if (this.lineChunkIndex > 0) {
+      const consumed = this.lineChunkIndex
+      this.chunks.splice(0, consumed)
+      this.lineChunkIndex = 0
+      this.chunkIndex -= consumed
     }
 
     if (this.chunkIndex === this.chunks.length) {
@@ -14490,22 +14784,23 @@ module.exports = {
 
 /***/ }),
 
-/***/ 800:
+/***/ 8106:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { pipeline } = __nccwpck_require__(7075)
-const { fetching } = __nccwpck_require__(9140)
-const { makeRequest } = __nccwpck_require__(8985)
-const { webidl } = __nccwpck_require__(539)
-const { EventSourceStream } = __nccwpck_require__(3333)
-const { parseMIMEType } = __nccwpck_require__(8998)
-const { createFastMessageEvent } = __nccwpck_require__(1078)
-const { isNetworkError } = __nccwpck_require__(5293)
-const { delay } = __nccwpck_require__(265)
-const { kEnumerableProperty } = __nccwpck_require__(4018)
-const { environmentSettingsObject } = __nccwpck_require__(9926)
+const { fetching } = __nccwpck_require__(5138)
+const { makeRequest } = __nccwpck_require__(555)
+const { webidl } = __nccwpck_require__(4697)
+const { EventSourceStream } = __nccwpck_require__(4075)
+const { parseMIMEType } = __nccwpck_require__(2808)
+const { createFastMessageEvent } = __nccwpck_require__(7760)
+const { isNetworkError } = __nccwpck_require__(671)
+const { delay } = __nccwpck_require__(7135)
+const { kEnumerableProperty } = __nccwpck_require__(6004)
+const { environmentSettingsObject } = __nccwpck_require__(2668)
+const { getGlobalDispatcher } = __nccwpck_require__(5329)
 
 let experimentalWarned = false
 
@@ -14787,6 +15082,7 @@ class EventSource extends EventTarget {
 
       const eventSourceStream = new EventSourceStream({
         eventSourceSettings: this.#state,
+        maxEventSize: this.#dispatcher.eventSourceOptions?.maxEventSize,
         push: (event) => {
           this.dispatchEvent(createFastMessageEvent(
             event.type,
@@ -14965,7 +15261,8 @@ webidl.converters.EventSourceInitDict = webidl.dictionaryConverter([
   },
   {
     key: 'dispatcher', // undici only
-    converter: webidl.converters.any
+    converter: webidl.converters.any,
+    defaultValue: () => getGlobalDispatcher()
   }
 ])
 
@@ -14977,7 +15274,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 265:
+/***/ 7135:
 /***/ ((module) => {
 
 
@@ -15021,12 +15318,12 @@ module.exports = {
 
 /***/ }),
 
-/***/ 6522:
+/***/ 9731:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const util = __nccwpck_require__(4018)
+const util = __nccwpck_require__(6004)
 const {
   ReadableStreamFrom,
   isBlobLike,
@@ -15036,16 +15333,16 @@ const {
   fullyReadBody,
   extractMimeType,
   utf8DecodeBytes
-} = __nccwpck_require__(9926)
-const { FormData } = __nccwpck_require__(816)
-const { kState } = __nccwpck_require__(389)
-const { webidl } = __nccwpck_require__(539)
+} = __nccwpck_require__(2668)
+const { FormData } = __nccwpck_require__(5250)
+const { kState } = __nccwpck_require__(5247)
+const { webidl } = __nccwpck_require__(4697)
 const { Blob } = __nccwpck_require__(4573)
 const assert = __nccwpck_require__(4589)
 const { isErrored, isDisturbed } = __nccwpck_require__(7075)
 const { isArrayBuffer } = __nccwpck_require__(3429)
-const { serializeAMimeType } = __nccwpck_require__(8998)
-const { multipartFormDataParser } = __nccwpck_require__(4702)
+const { serializeAMimeType } = __nccwpck_require__(2808)
+const { multipartFormDataParser } = __nccwpck_require__(8312)
 let random
 
 try {
@@ -15557,7 +15854,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 1369:
+/***/ 8115:
 /***/ ((module) => {
 
 
@@ -15688,7 +15985,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 8998:
+/***/ 2808:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -16439,12 +16736,12 @@ module.exports = {
 
 /***/ }),
 
-/***/ 8079:
+/***/ 9825:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { kConnected, kSize } = __nccwpck_require__(5145)
+const { kConnected, kSize } = __nccwpck_require__(2023)
 
 class CompatWeakRef {
   constructor (value) {
@@ -16492,14 +16789,14 @@ module.exports = function () {
 
 /***/ }),
 
-/***/ 380:
+/***/ 4614:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { Blob, File } = __nccwpck_require__(4573)
-const { kState } = __nccwpck_require__(389)
-const { webidl } = __nccwpck_require__(539)
+const { kState } = __nccwpck_require__(5247)
+const { webidl } = __nccwpck_require__(4697)
 
 // TODO(@KhafraDev): remove
 class FileLike {
@@ -16625,16 +16922,16 @@ module.exports = { FileLike, isFileLike }
 
 /***/ }),
 
-/***/ 4702:
+/***/ 8312:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { isUSVString, bufferToLowerCasedHeaderName } = __nccwpck_require__(4018)
-const { utf8DecodeBytes } = __nccwpck_require__(9926)
-const { HTTP_TOKEN_CODEPOINTS, isomorphicDecode } = __nccwpck_require__(8998)
-const { isFileLike } = __nccwpck_require__(380)
-const { makeEntry } = __nccwpck_require__(816)
+const { isUSVString, bufferToLowerCasedHeaderName } = __nccwpck_require__(6004)
+const { utf8DecodeBytes } = __nccwpck_require__(2668)
+const { HTTP_TOKEN_CODEPOINTS, isomorphicDecode } = __nccwpck_require__(2808)
+const { isFileLike } = __nccwpck_require__(4614)
+const { makeEntry } = __nccwpck_require__(5250)
 const assert = __nccwpck_require__(4589)
 const { File: NodeFile } = __nccwpck_require__(4573)
 
@@ -17106,16 +17403,16 @@ module.exports = {
 
 /***/ }),
 
-/***/ 816:
+/***/ 5250:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { isBlobLike, iteratorMixin } = __nccwpck_require__(9926)
-const { kState } = __nccwpck_require__(389)
-const { kEnumerableProperty } = __nccwpck_require__(4018)
-const { FileLike, isFileLike } = __nccwpck_require__(380)
-const { webidl } = __nccwpck_require__(539)
+const { isBlobLike, iteratorMixin } = __nccwpck_require__(2668)
+const { kState } = __nccwpck_require__(5247)
+const { kEnumerableProperty } = __nccwpck_require__(6004)
+const { FileLike, isFileLike } = __nccwpck_require__(4614)
+const { webidl } = __nccwpck_require__(4697)
 const { File: NativeFile } = __nccwpck_require__(4573)
 const nodeUtil = __nccwpck_require__(7975)
 
@@ -17365,7 +17662,7 @@ module.exports = { FormData, makeEntry }
 
 /***/ }),
 
-/***/ 2749:
+/***/ 903:
 /***/ ((module) => {
 
 
@@ -17412,21 +17709,21 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3894:
+/***/ 9640:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 // https://github.com/Ethan-Arrowood/undici-fetch
 
 
 
-const { kConstruct } = __nccwpck_require__(5145)
-const { kEnumerableProperty } = __nccwpck_require__(4018)
+const { kConstruct } = __nccwpck_require__(2023)
+const { kEnumerableProperty } = __nccwpck_require__(6004)
 const {
   iteratorMixin,
   isValidHeaderName,
   isValidHeaderValue
-} = __nccwpck_require__(9926)
-const { webidl } = __nccwpck_require__(539)
+} = __nccwpck_require__(2668)
+const { webidl } = __nccwpck_require__(4697)
 const assert = __nccwpck_require__(4589)
 const util = __nccwpck_require__(7975)
 
@@ -18106,7 +18403,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 9140:
+/***/ 5138:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 // https://github.com/Ethan-Arrowood/undici-fetch
@@ -18119,9 +18416,9 @@ const {
   filterResponse,
   makeResponse,
   fromInnerResponse
-} = __nccwpck_require__(5293)
-const { HeadersList } = __nccwpck_require__(3894)
-const { Request, cloneRequest } = __nccwpck_require__(8985)
+} = __nccwpck_require__(671)
+const { HeadersList } = __nccwpck_require__(9640)
+const { Request, cloneRequest } = __nccwpck_require__(555)
 const zlib = __nccwpck_require__(8522)
 const {
   bytesMatch,
@@ -18157,23 +18454,23 @@ const {
   buildContentRange,
   createInflate,
   extractMimeType
-} = __nccwpck_require__(9926)
-const { kState, kDispatcher } = __nccwpck_require__(389)
+} = __nccwpck_require__(2668)
+const { kState, kDispatcher } = __nccwpck_require__(5247)
 const assert = __nccwpck_require__(4589)
-const { safelyExtractBody, extractBody } = __nccwpck_require__(6522)
+const { safelyExtractBody, extractBody } = __nccwpck_require__(9731)
 const {
   redirectStatusSet,
   nullBodyStatus,
   safeMethodsSet,
   requestBodyHeader,
   subresourceSet
-} = __nccwpck_require__(1369)
+} = __nccwpck_require__(8115)
 const EE = __nccwpck_require__(8474)
 const { Readable, pipeline, finished } = __nccwpck_require__(7075)
-const { addAbortListener, isErrored, isReadable, bufferToLowerCasedHeaderName } = __nccwpck_require__(4018)
-const { dataURLProcessor, serializeAMimeType, minimizeSupportedMimeType } = __nccwpck_require__(8998)
-const { getGlobalDispatcher } = __nccwpck_require__(3663)
-const { webidl } = __nccwpck_require__(539)
+const { addAbortListener, isErrored, isReadable, bufferToLowerCasedHeaderName } = __nccwpck_require__(6004)
+const { dataURLProcessor, serializeAMimeType, minimizeSupportedMimeType } = __nccwpck_require__(2808)
+const { getGlobalDispatcher } = __nccwpck_require__(5329)
+const { webidl } = __nccwpck_require__(4697)
 const { STATUS_CODES } = __nccwpck_require__(7067)
 const GET_OR_HEAD = ['GET', 'HEAD']
 
@@ -20061,8 +20358,10 @@ async function httpNetworkFetch (
   // 19. Run these steps in parallel:
 
   //    1. Run these steps, but abort when fetchParams is canceled:
-  fetchParams.controller.onAborted = onAborted
-  fetchParams.controller.on('terminated', onAborted)
+  if (!fetchParams.controller.resume) {
+    fetchParams.controller.on('terminated', onAborted)
+  }
+
   fetchParams.controller.resume = async () => {
     // 1. While true
     while (true) {
@@ -20231,8 +20530,6 @@ async function httpNetworkFetch (
           }
           location = headersList.get('location', true)
 
-          this.body = new Readable({ read: resume })
-
           const decoders = []
 
           const willFollow = location && request.redirect === 'follow' &&
@@ -20250,7 +20547,7 @@ async function httpNetworkFetch (
             // CVE fix similar to urllib3 (GHSA-gm62-xv2j-4w53) and curl (CVE-2022-32206).
             const maxContentEncodings = 5
             if (codings.length > maxContentEncodings) {
-              reject(new Error(`too many content-encodings in response: ${codings.length}, maximum allowed is ${maxContentEncodings}`))
+              this.abort(new Error(`too many content-encodings in response: ${codings.length}, maximum allowed is ${maxContentEncodings}`))
               return true
             }
 
@@ -20282,6 +20579,8 @@ async function httpNetworkFetch (
               }
             }
           }
+
+          this.body = new Readable({ read: resume })
 
           const onError = this.onError.bind(this)
 
@@ -20327,10 +20626,6 @@ async function httpNetworkFetch (
         onComplete () {
           if (this.abort) {
             fetchParams.controller.off('terminated', this.abort)
-          }
-
-          if (fetchParams.controller.onAborted) {
-            fetchParams.controller.off('terminated', fetchParams.controller.onAborted)
           }
 
           fetchParams.controller.ended = true
@@ -20385,23 +20680,23 @@ module.exports = {
 
 /***/ }),
 
-/***/ 8985:
+/***/ 555:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 /* globals AbortController */
 
 
 
-const { extractBody, mixinBody, cloneBody, bodyUnusable } = __nccwpck_require__(6522)
-const { Headers, fill: fillHeaders, HeadersList, setHeadersGuard, getHeadersGuard, setHeadersList, getHeadersList } = __nccwpck_require__(3894)
-const { FinalizationRegistry } = __nccwpck_require__(8079)()
-const util = __nccwpck_require__(4018)
+const { extractBody, mixinBody, cloneBody, bodyUnusable } = __nccwpck_require__(9731)
+const { Headers, fill: fillHeaders, HeadersList, setHeadersGuard, getHeadersGuard, setHeadersList, getHeadersList } = __nccwpck_require__(9640)
+const { FinalizationRegistry } = __nccwpck_require__(9825)()
+const util = __nccwpck_require__(6004)
 const nodeUtil = __nccwpck_require__(7975)
 const {
   isValidHTTPToken,
   sameOrigin,
   environmentSettingsObject
-} = __nccwpck_require__(9926)
+} = __nccwpck_require__(2668)
 const {
   forbiddenMethodsSet,
   corsSafeListedMethodsSet,
@@ -20411,12 +20706,12 @@ const {
   requestCredentials,
   requestCache,
   requestDuplex
-} = __nccwpck_require__(1369)
+} = __nccwpck_require__(8115)
 const { kEnumerableProperty, normalizedMethodRecordsBase, normalizedMethodRecords } = util
-const { kHeaders, kSignal, kState, kDispatcher } = __nccwpck_require__(389)
-const { webidl } = __nccwpck_require__(539)
-const { URLSerializer } = __nccwpck_require__(8998)
-const { kConstruct } = __nccwpck_require__(5145)
+const { kHeaders, kSignal, kState, kDispatcher } = __nccwpck_require__(5247)
+const { webidl } = __nccwpck_require__(4697)
+const { URLSerializer } = __nccwpck_require__(2808)
+const { kConstruct } = __nccwpck_require__(2023)
 const assert = __nccwpck_require__(4589)
 const { getMaxListeners, setMaxListeners, getEventListeners, defaultMaxListeners } = __nccwpck_require__(8474)
 
@@ -21429,14 +21724,14 @@ module.exports = { Request, makeRequest, fromInnerRequest, cloneRequest }
 
 /***/ }),
 
-/***/ 5293:
+/***/ 671:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { Headers, HeadersList, fill, getHeadersGuard, setHeadersGuard, setHeadersList } = __nccwpck_require__(3894)
-const { extractBody, cloneBody, mixinBody, hasFinalizationRegistry, streamRegistry, bodyUnusable } = __nccwpck_require__(6522)
-const util = __nccwpck_require__(4018)
+const { Headers, HeadersList, fill, getHeadersGuard, setHeadersGuard, setHeadersList } = __nccwpck_require__(9640)
+const { extractBody, cloneBody, mixinBody, hasFinalizationRegistry, streamRegistry, bodyUnusable } = __nccwpck_require__(9731)
+const util = __nccwpck_require__(6004)
 const nodeUtil = __nccwpck_require__(7975)
 const { kEnumerableProperty } = util
 const {
@@ -21448,16 +21743,16 @@ const {
   isErrorLike,
   isomorphicEncode,
   environmentSettingsObject: relevantRealm
-} = __nccwpck_require__(9926)
+} = __nccwpck_require__(2668)
 const {
   redirectStatusSet,
   nullBodyStatus
-} = __nccwpck_require__(1369)
-const { kState, kHeaders } = __nccwpck_require__(389)
-const { webidl } = __nccwpck_require__(539)
-const { FormData } = __nccwpck_require__(816)
-const { URLSerializer } = __nccwpck_require__(8998)
-const { kConstruct } = __nccwpck_require__(5145)
+} = __nccwpck_require__(8115)
+const { kState, kHeaders } = __nccwpck_require__(5247)
+const { webidl } = __nccwpck_require__(4697)
+const { FormData } = __nccwpck_require__(5250)
+const { URLSerializer } = __nccwpck_require__(2808)
+const { kConstruct } = __nccwpck_require__(2023)
 const assert = __nccwpck_require__(4589)
 const { types } = __nccwpck_require__(7975)
 
@@ -22046,7 +22341,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 389:
+/***/ 5247:
 /***/ ((module) => {
 
 
@@ -22062,21 +22357,21 @@ module.exports = {
 
 /***/ }),
 
-/***/ 9926:
+/***/ 2668:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { Transform } = __nccwpck_require__(7075)
 const zlib = __nccwpck_require__(8522)
-const { redirectStatusSet, referrerPolicySet: referrerPolicyTokens, badPortsSet } = __nccwpck_require__(1369)
-const { getGlobalOrigin } = __nccwpck_require__(2749)
-const { collectASequenceOfCodePoints, collectAnHTTPQuotedString, removeChars, parseMIMEType } = __nccwpck_require__(8998)
+const { redirectStatusSet, referrerPolicySet: referrerPolicyTokens, badPortsSet } = __nccwpck_require__(8115)
+const { getGlobalOrigin } = __nccwpck_require__(903)
+const { collectASequenceOfCodePoints, collectAnHTTPQuotedString, removeChars, parseMIMEType } = __nccwpck_require__(2808)
 const { performance } = __nccwpck_require__(643)
-const { isBlobLike, ReadableStreamFrom, isValidHTTPToken, normalizedMethodRecordsBase } = __nccwpck_require__(4018)
+const { isBlobLike, ReadableStreamFrom, isValidHTTPToken, normalizedMethodRecordsBase } = __nccwpck_require__(6004)
 const assert = __nccwpck_require__(4589)
 const { isUint8Array } = __nccwpck_require__(3429)
-const { webidl } = __nccwpck_require__(539)
+const { webidl } = __nccwpck_require__(4697)
 
 let supportedHashes = []
 
@@ -23701,14 +23996,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 539:
+/***/ 4697:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { types, inspect } = __nccwpck_require__(7975)
 const { markAsUncloneable } = __nccwpck_require__(5919)
-const { toUSVString } = __nccwpck_require__(4018)
+const { toUSVString } = __nccwpck_require__(6004)
 
 /** @type {import('../../../types/webidl').Webidl} */
 const webidl = {}
@@ -24403,7 +24698,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 9445:
+/***/ 3907:
 /***/ ((module) => {
 
 
@@ -24700,7 +24995,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 6857:
+/***/ 1927:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -24709,16 +25004,16 @@ const {
   staticPropertyDescriptors,
   readOperation,
   fireAProgressEvent
-} = __nccwpck_require__(8172)
+} = __nccwpck_require__(8710)
 const {
   kState,
   kError,
   kResult,
   kEvents,
   kAborted
-} = __nccwpck_require__(3839)
-const { webidl } = __nccwpck_require__(539)
-const { kEnumerableProperty } = __nccwpck_require__(4018)
+} = __nccwpck_require__(1493)
+const { webidl } = __nccwpck_require__(4697)
+const { kEnumerableProperty } = __nccwpck_require__(6004)
 
 class FileReader extends EventTarget {
   constructor () {
@@ -25051,12 +25346,12 @@ module.exports = {
 
 /***/ }),
 
-/***/ 659:
+/***/ 7545:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { webidl } = __nccwpck_require__(539)
+const { webidl } = __nccwpck_require__(4697)
 
 const kState = Symbol('ProgressEvent state')
 
@@ -25136,7 +25431,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 3839:
+/***/ 1493:
 /***/ ((module) => {
 
 
@@ -25153,7 +25448,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 8172:
+/***/ 8710:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
@@ -25164,10 +25459,10 @@ const {
   kResult,
   kAborted,
   kLastProgressEventFired
-} = __nccwpck_require__(3839)
-const { ProgressEvent } = __nccwpck_require__(659)
-const { getEncoding } = __nccwpck_require__(9445)
-const { serializeAMimeType, parseMIMEType } = __nccwpck_require__(8998)
+} = __nccwpck_require__(1493)
+const { ProgressEvent } = __nccwpck_require__(7545)
+const { getEncoding } = __nccwpck_require__(3907)
+const { serializeAMimeType, parseMIMEType } = __nccwpck_require__(2808)
 const { types } = __nccwpck_require__(7975)
 const { StringDecoder } = __nccwpck_require__(3193)
 const { btoa } = __nccwpck_require__(4573)
@@ -25551,27 +25846,27 @@ module.exports = {
 
 /***/ }),
 
-/***/ 4611:
+/***/ 7949:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { uid, states, sentCloseFrameState, emptyBuffer, opcodes } = __nccwpck_require__(2194)
+const { uid, states, sentCloseFrameState, emptyBuffer, opcodes } = __nccwpck_require__(5684)
 const {
   kReadyState,
   kSentClose,
   kByteParser,
   kReceivedClose,
   kResponse
-} = __nccwpck_require__(6242)
-const { fireEvent, failWebsocketConnection, isClosing, isClosed, isEstablished, parseExtensions } = __nccwpck_require__(5084)
-const { channels } = __nccwpck_require__(4812)
-const { CloseEvent } = __nccwpck_require__(1078)
-const { makeRequest } = __nccwpck_require__(8985)
-const { fetching } = __nccwpck_require__(9140)
-const { Headers, getHeadersList } = __nccwpck_require__(3894)
-const { getDecodeSplit } = __nccwpck_require__(9926)
-const { WebsocketFrameSend } = __nccwpck_require__(8874)
+} = __nccwpck_require__(9684)
+const { fireEvent, failWebsocketConnection, isConnecting, isClosing, isClosed, isEstablished, parseExtensions } = __nccwpck_require__(45)
+const { channels } = __nccwpck_require__(2298)
+const { CloseEvent } = __nccwpck_require__(7760)
+const { makeRequest } = __nccwpck_require__(555)
+const { fetching } = __nccwpck_require__(5138)
+const { Headers, getHeadersList } = __nccwpck_require__(9640)
+const { getDecodeSplit } = __nccwpck_require__(2668)
+const { WebsocketFrameSend } = __nccwpck_require__(6100)
 
 /** @type {import('crypto')} */
 let crypto
@@ -25663,7 +25958,10 @@ function establishWebSocketConnection (url, protocols, client, ws, onEstablish, 
       // 1. If response is a network error or its status is not 101,
       //    fail the WebSocket connection.
       if (response.type === 'error' || response.status !== 101) {
-        failWebsocketConnection(ws, 'Received network error or non-101 status code.')
+        // close() aborts the fetch after it has already failed the connection.
+        if (isConnecting(ws)) {
+          failWebsocketConnection(ws, 'Received network error or non-101 status code.')
+        }
         return
       }
 
@@ -25929,7 +26227,7 @@ module.exports = {
 
 /***/ }),
 
-/***/ 2194:
+/***/ 5684:
 /***/ ((module) => {
 
 
@@ -26002,14 +26300,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 1078:
+/***/ 7760:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { webidl } = __nccwpck_require__(539)
-const { kEnumerableProperty } = __nccwpck_require__(4018)
-const { kConstruct } = __nccwpck_require__(5145)
+const { webidl } = __nccwpck_require__(4697)
+const { kEnumerableProperty } = __nccwpck_require__(6004)
+const { kConstruct } = __nccwpck_require__(2023)
 const { MessagePort } = __nccwpck_require__(5919)
 
 /**
@@ -26338,12 +26636,12 @@ module.exports = {
 
 /***/ }),
 
-/***/ 8874:
+/***/ 6100:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { maxUnsigned16Bit } = __nccwpck_require__(2194)
+const { maxUnsigned16Bit } = __nccwpck_require__(5684)
 
 const BUFFER_SIZE = 16386
 
@@ -26441,14 +26739,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 343:
+/***/ 6481:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { createInflateRaw, Z_DEFAULT_WINDOWBITS } = __nccwpck_require__(8522)
-const { isValidClientWindowBits } = __nccwpck_require__(5084)
-const { MessageSizeExceededError } = __nccwpck_require__(377)
+const { isValidClientWindowBits } = __nccwpck_require__(45)
+const { MessageSizeExceededError } = __nccwpck_require__(9791)
 
 const tail = Buffer.from([0x00, 0x00, 0xff, 0xff])
 const kBuffer = Symbol('kBuffer')
@@ -26553,16 +26851,16 @@ module.exports = { PerMessageDeflate }
 
 /***/ }),
 
-/***/ 4314:
+/***/ 5912:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
 const { Writable } = __nccwpck_require__(7075)
 const assert = __nccwpck_require__(4589)
-const { parserStates, opcodes, states, emptyBuffer, sentCloseFrameState } = __nccwpck_require__(2194)
-const { kReadyState, kSentClose, kResponse, kReceivedClose } = __nccwpck_require__(6242)
-const { channels } = __nccwpck_require__(4812)
+const { parserStates, opcodes, states, emptyBuffer, sentCloseFrameState } = __nccwpck_require__(5684)
+const { kReadyState, kSentClose, kResponse, kReceivedClose } = __nccwpck_require__(9684)
+const { channels } = __nccwpck_require__(2298)
 const {
   isValidStatusCode,
   isValidOpcode,
@@ -26572,11 +26870,11 @@ const {
   isControlFrame,
   isTextBinaryFrame,
   isContinuationFrame
-} = __nccwpck_require__(5084)
-const { WebsocketFrameSend } = __nccwpck_require__(8874)
-const { closeWebSocketConnection } = __nccwpck_require__(4611)
-const { PerMessageDeflate } = __nccwpck_require__(343)
-const { MessageSizeExceededError } = __nccwpck_require__(377)
+} = __nccwpck_require__(45)
+const { WebsocketFrameSend } = __nccwpck_require__(6100)
+const { closeWebSocketConnection } = __nccwpck_require__(7949)
+const { PerMessageDeflate } = __nccwpck_require__(6481)
+const { MessageSizeExceededError } = __nccwpck_require__(9791)
 
 function failWebsocketConnectionWithCode (ws, code, reason) {
   closeWebSocketConnection(ws, code, reason, Buffer.byteLength(reason))
@@ -26807,6 +27105,20 @@ class ByteParser extends Writable {
         if (isControlFrame(this.#info.opcode)) {
           this.#loop = this.parseControlFrame(body)
           this.#state = parserStates.INFO
+
+          // If the automatic PONG/CLOSE reply filled the socket's write buffer,
+          // stop parsing and resume on drain so a PING flood cannot grow the
+          // outbound queue without bound.
+          const socket = this.ws[kResponse].socket
+          if (this.#loop && socket.writableNeedDrain) {
+            this.#loop = false
+            socket.once('drain', () => {
+              if (this.destroyed) return
+              this.#loop = true
+              this.run(callback)
+            })
+            return
+          }
         } else {
           if (!this.#info.compressed) {
             if (!this.writeFragments(body)) {
@@ -27073,14 +27385,14 @@ module.exports = {
 
 /***/ }),
 
-/***/ 9438:
+/***/ 7088:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { WebsocketFrameSend } = __nccwpck_require__(8874)
-const { opcodes, sendHints } = __nccwpck_require__(2194)
-const FixedQueue = __nccwpck_require__(8038)
+const { WebsocketFrameSend } = __nccwpck_require__(6100)
+const { opcodes, sendHints } = __nccwpck_require__(5684)
+const FixedQueue = __nccwpck_require__(9888)
 
 /** @type {typeof Uint8Array} */
 const FastBuffer = Buffer[Symbol.species]
@@ -27184,7 +27496,7 @@ module.exports = { SendQueue }
 
 /***/ }),
 
-/***/ 6242:
+/***/ 9684:
 /***/ ((module) => {
 
 
@@ -27203,16 +27515,16 @@ module.exports = {
 
 /***/ }),
 
-/***/ 5084:
+/***/ 45:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { kReadyState, kController, kResponse, kBinaryType, kWebSocketURL } = __nccwpck_require__(6242)
-const { states, opcodes } = __nccwpck_require__(2194)
-const { ErrorEvent, createFastMessageEvent } = __nccwpck_require__(1078)
+const { kReadyState, kController, kResponse, kBinaryType, kWebSocketURL } = __nccwpck_require__(9684)
+const { states, opcodes } = __nccwpck_require__(5684)
+const { ErrorEvent, CloseEvent, createFastMessageEvent } = __nccwpck_require__(7760)
 const { isUtf8 } = __nccwpck_require__(4573)
-const { collectASequenceOfCodePointsFast, removeHTTPWhitespace } = __nccwpck_require__(8998)
+const { collectASequenceOfCodePointsFast, removeHTTPWhitespace } = __nccwpck_require__(2808)
 
 /* globals Blob */
 
@@ -27410,11 +27722,26 @@ function failWebsocketConnection (ws, reason) {
     response.socket.destroy()
   }
 
+  // A connection that was never established has no socket close listener,
+  // so the connection is closed here instead of in onSocketClose.
+  const wasConnecting = isConnecting(ws)
+
+  if (wasConnecting) {
+    ws[kReadyState] = states.CLOSED
+  }
+
   if (reason) {
     // TODO: process.nextTick
     fireEvent('error', ws, (type, init) => new ErrorEvent(type, init), {
       error: new Error(reason),
       message: reason
+    })
+  }
+
+  if (wasConnecting) {
+    fireEvent('close', ws, (type, init) => new CloseEvent(type, init), {
+      wasClean: false,
+      code: 1006
     })
   }
 }
@@ -27532,15 +27859,15 @@ module.exports = {
 
 /***/ }),
 
-/***/ 5024:
+/***/ 8162:
 /***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
 
 
 
-const { webidl } = __nccwpck_require__(539)
-const { URLSerializer } = __nccwpck_require__(8998)
-const { environmentSettingsObject } = __nccwpck_require__(9926)
-const { staticPropertyDescriptors, states, sentCloseFrameState, sendHints } = __nccwpck_require__(2194)
+const { webidl } = __nccwpck_require__(4697)
+const { URLSerializer } = __nccwpck_require__(2808)
+const { environmentSettingsObject } = __nccwpck_require__(2668)
+const { staticPropertyDescriptors, states, sentCloseFrameState, sendHints } = __nccwpck_require__(5684)
 const {
   kWebSocketURL,
   kReadyState,
@@ -27549,21 +27876,21 @@ const {
   kResponse,
   kSentClose,
   kByteParser
-} = __nccwpck_require__(6242)
+} = __nccwpck_require__(9684)
 const {
   isConnecting,
   isEstablished,
   isClosing,
   isValidSubprotocol,
   fireEvent
-} = __nccwpck_require__(5084)
-const { establishWebSocketConnection, closeWebSocketConnection } = __nccwpck_require__(4611)
-const { ByteParser } = __nccwpck_require__(4314)
-const { kEnumerableProperty, isBlobLike } = __nccwpck_require__(4018)
-const { getGlobalDispatcher } = __nccwpck_require__(3663)
+} = __nccwpck_require__(45)
+const { establishWebSocketConnection, closeWebSocketConnection } = __nccwpck_require__(7949)
+const { ByteParser } = __nccwpck_require__(5912)
+const { kEnumerableProperty, isBlobLike } = __nccwpck_require__(6004)
+const { getGlobalDispatcher } = __nccwpck_require__(5329)
 const { types } = __nccwpck_require__(7975)
-const { ErrorEvent, CloseEvent } = __nccwpck_require__(1078)
-const { SendQueue } = __nccwpck_require__(9438)
+const { ErrorEvent, CloseEvent } = __nccwpck_require__(7760)
+const { SendQueue } = __nccwpck_require__(7088)
 
 // https://websockets.spec.whatwg.org/#interface-definition
 class WebSocket extends EventTarget {
@@ -28728,8 +29055,8 @@ class DecodedURL extends URL {
 //# sourceMappingURL=proxy.js.map
 // EXTERNAL MODULE: ./node_modules/.pnpm/tunnel@0.0.6/node_modules/tunnel/index.js
 var node_modules_tunnel = __nccwpck_require__(7013);
-// EXTERNAL MODULE: ./node_modules/.pnpm/undici@6.28.1/node_modules/undici/index.js
-var undici = __nccwpck_require__(6438);
+// EXTERNAL MODULE: ./node_modules/.pnpm/undici@6.29.2/node_modules/undici/index.js
+var undici = __nccwpck_require__(7196);
 ;// CONCATENATED MODULE: ./node_modules/.pnpm/@actions+http-client@4.0.1/node_modules/@actions/http-client/lib/index.js
 /* eslint-disable @typescript-eslint/no-explicit-any */
 var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
@@ -31405,8 +31732,181 @@ function getIDToken(aud) {
  */
 
 //# sourceMappingURL=core.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/auth/upload-url-pool.js
-//#region src/auth/upload-url-pool.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/response-redaction.js
+// src/response-redaction.ts
+var AUTHORIZATION_TOKEN_REDACTED = "[redacted authorization token]";
+var INSPECT_CUSTOM = Symbol.for("nodejs.util.inspect.custom");
+var DIAGNOSTIC_KIND = "authorization-token-redacted";
+var ResponseAuthorizationToken = class {
+	#value;
+	constructor(value) {
+		this.#value = value;
+	}
+	read() {
+		return this.#value;
+	}
+};
+/**
+* Identifies a response carrying the SDK's diagnostic provenance marker.
+*
+* @param response - Response to check before trusted persistence.
+*
+* @returns Whether the response is a diagnostic summary.
+*
+* @internal
+*/
+function isDiagnosticAuthorizationResponse(response) {
+	return Object.getOwnPropertyDescriptor(response, "_b2sdkDiagnostic")?.value === DIAGNOSTIC_KIND;
+}
+function copyResponseData(response, authorizationToken) {
+	const copy = Object.fromEntries(Reflect.ownKeys(response).filter((key) => key !== "toJSON" && key !== INSPECT_CUSTOM).map((key) => [key, key === "authorizationToken" ? authorizationToken : Reflect.get(response, key)]));
+	Object.defineProperty(copy, "authorizationToken", {
+		value: authorizationToken,
+		enumerable: true,
+		configurable: true,
+		writable: true
+	});
+	return copy;
+}
+function redactResponse(response) {
+	const authorizationToken = response.authorizationToken;
+	const token = new ResponseAuthorizationToken(authorizationToken);
+	const target = Object.isExtensible(response) && Object.getOwnPropertyDescriptor(response, "authorizationToken")?.configurable !== false ? response : copyResponseData(response, authorizationToken);
+	Object.defineProperty(target, "authorizationToken", {
+		get: token.read.bind(token),
+		enumerable: false,
+		configurable: true
+	});
+	const summary = () => ({
+		...target,
+		authorizationToken: AUTHORIZATION_TOKEN_REDACTED,
+		_b2sdkDiagnostic: DIAGNOSTIC_KIND
+	});
+	if ("Bun" in globalThis) {
+		const prototype = Object.create(Object.getPrototypeOf(target));
+		Object.defineProperty(prototype, "toJSON", {
+			value: summary,
+			configurable: true
+		});
+		Object.setPrototypeOf(target, prototype);
+	}
+	Object.defineProperty(target, "toJSON", {
+		value: summary,
+		configurable: true
+	});
+	Object.defineProperty(target, INSPECT_CUSTOM, {
+		value: summary,
+		configurable: true
+	});
+	return target;
+}
+function forPersistence(response, helperName) {
+	if (isDiagnosticAuthorizationResponse(response)) throw new TypeError(`${helperName} requires the original response, not diagnostic JSON`);
+	const authorizationToken = response.authorizationToken;
+	if (typeof authorizationToken !== "string") throw new TypeError(`${helperName} requires a response with a string authorizationToken`);
+	return copyResponseData(response, authorizationToken);
+}
+/**
+* Stores the token behind a non-enumerable accessor and adds diagnostic hooks.
+*
+* @param response - Authorization response to prepare for diagnostics.
+*
+* @returns The response with redacted diagnostic serialization. On Bun, its prototype gains
+* an inherited non-enumerable `toJSON` method because Bun uses inherited JSON hooks.
+*/
+function redactAuthorizeAccountResponse(response) {
+	return redactResponse(response);
+}
+/**
+* Stores the token behind a non-enumerable accessor and adds diagnostic hooks.
+*
+* @param response - Upload URL response to prepare for diagnostics.
+*
+* @returns The response with redacted diagnostic serialization. On Bun, its prototype gains
+* an inherited non-enumerable `toJSON` method because Bun uses inherited JSON hooks.
+*/
+function redactGetUploadUrlResponse(response) {
+	return redactResponse(response);
+}
+/**
+* Stores the token behind a non-enumerable accessor and adds diagnostic hooks.
+*
+* @param response - Part upload URL response to prepare for diagnostics.
+*
+* @returns The response with redacted diagnostic serialization. On Bun, its prototype gains
+* an inherited non-enumerable `toJSON` method because Bun uses inherited JSON hooks.
+*/
+function redactGetUploadPartUrlResponse(response) {
+	return redactResponse(response);
+}
+/**
+* Stores the token behind a non-enumerable accessor and adds diagnostic hooks.
+*
+* @param response - Download authorization response to prepare for diagnostics.
+*
+* @returns The response with redacted diagnostic serialization. On Bun, its prototype gains
+* an inherited non-enumerable `toJSON` method because Bun uses inherited JSON hooks.
+*/
+function redactDownloadAuthorizationResponse(response) {
+	return redactResponse(response);
+}
+/**
+* Returns a hook-free copy retaining the real token for trusted persistence.
+* Store the result only in credential-grade storage and never print it.
+*
+* @param response - Original authorization response.
+*
+* @returns A plain response copy with the real token.
+*
+* @throws TypeError if the response carries the diagnostic marker or has no string token.
+*/
+function authorizeAccountResponseForPersistence(response) {
+	return forPersistence(response, "authorizeAccountResponseForPersistence");
+}
+/**
+* Returns a hook-free copy retaining the real token for trusted persistence.
+* Store the result only in credential-grade storage and never print it.
+*
+* @param response - Original upload URL response.
+*
+* @returns A plain response copy with the real token.
+*
+* @throws TypeError if the response carries the diagnostic marker or has no string token.
+*/
+function getUploadUrlResponseForPersistence(response) {
+	return forPersistence(response, "getUploadUrlResponseForPersistence");
+}
+/**
+* Returns a hook-free copy retaining the real token for trusted persistence.
+* Store the result only in credential-grade storage and never print it.
+*
+* @param response - Original part upload URL response.
+*
+* @returns A plain response copy with the real token.
+*
+* @throws TypeError if the response carries the diagnostic marker or has no string token.
+*/
+function getUploadPartUrlResponseForPersistence(response) {
+	return forPersistence(response, "getUploadPartUrlResponseForPersistence");
+}
+/**
+* Returns a hook-free copy retaining the real token for trusted persistence.
+* Store the result only in credential-grade storage and never print it.
+*
+* @param response - Original download authorization response.
+*
+* @returns A plain response copy with the real token.
+*
+* @throws TypeError if the response carries the diagnostic marker or has no string token.
+*/
+function downloadAuthorizationResponseForPersistence(response) {
+	return forPersistence(response, "downloadAuthorizationResponseForPersistence");
+}
+
+
+//# sourceMappingURL=response-redaction.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/auth/upload-url-pool.js
+// src/auth/upload-url-pool.ts
 /**
 * Manages a pool of reusable upload URLs keyed by bucket ID or file ID.
 * URLs are checked out before an upload, checked back in on success, and
@@ -31414,7 +31914,7 @@ function getIDToken(aud) {
 */
 var UploadUrlPool = class {
 	/** Map from key (bucket ID or file ID) to a stack of available entries. */
-	pools = /* @__PURE__ */ new Map();
+	#pools = /* @__PURE__ */ new Map();
 	/**
 	* Take an upload URL from the pool, or return null if none are available.
 	*
@@ -31423,7 +31923,7 @@ var UploadUrlPool = class {
 	* @returns An upload URL entry, or null if the pool is empty for the given key.
 	*/
 	checkout(key) {
-		const pool = this.pools.get(key);
+		const pool = this.#pools.get(key);
 		if (!pool || pool.length === 0) return null;
 		return pool.pop() ?? null;
 	}
@@ -31434,10 +31934,10 @@ var UploadUrlPool = class {
 	* @param entry - The upload URL entry to return to the pool.
 	*/
 	checkin(key, entry) {
-		let pool = this.pools.get(key);
+		let pool = this.#pools.get(key);
 		if (!pool) {
 			pool = [];
-			this.pools.set(key, pool);
+			this.#pools.set(key, pool);
 		}
 		pool.push(entry);
 	}
@@ -31448,44 +31948,49 @@ var UploadUrlPool = class {
 	* @param entry - The failed upload URL entry to remove.
 	*/
 	evict(key, entry) {
-		const pool = this.pools.get(key);
+		const pool = this.#pools.get(key);
 		if (!pool) return;
 		const idx = pool.findIndex((e) => e.uploadUrl === entry.uploadUrl);
 		if (idx !== -1) pool.splice(idx, 1);
 	}
 	/** Remove all entries from every key in the pool. */
 	clear() {
-		this.pools.clear();
+		this.#pools.clear();
 	}
 };
-//#endregion
 
 
 //# sourceMappingURL=upload-url-pool.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/auth/in-memory.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/auth/in-memory.js
 
-//#region src/auth/in-memory.ts
+
+// src/auth/in-memory.ts
 /**
 * In-memory implementation of {@link AccountInfo}.
-* Stores the authorization response and upload URL pools in plain object fields.
+* Keeps the authorization response and upload URL pools in private fields.
 * Suitable for short-lived processes or tests; state is lost when the process exits.
 */
 var InMemoryAccountInfo = class {
 	/** Cached authorization response, or null before authorize() is called. */
-	auth = null;
+	#auth = null;
 	/** Pool of reusable small-file upload URLs, keyed by bucket ID. */
-	uploadUrls = new UploadUrlPool();
+	#uploadUrls = new UploadUrlPool();
 	/** Pool of reusable large-file part upload URLs, keyed by file ID. */
-	partUploadUrls = new UploadUrlPool();
+	#partUploadUrls = new UploadUrlPool();
 	/**
 	* Store a fresh authorization response, replacing any previous state.
+	* Responses with diagnostic hooks, accessors, or non-enumerable tokens are copied into
+	* plain stored state. Valid plain responses retain their existing identity behavior.
 	*
 	* @param auth - The authorize account response to store.
+	*
+	* @throws TypeError if the response is marked as diagnostic or has no string token.
 	*/
 	setAuth(auth) {
-		this.auth = auth;
-		this.uploadUrls.clear();
-		this.partUploadUrls.clear();
+		const tokenProperty = Object.getOwnPropertyDescriptor(auth, "authorizationToken");
+		this.#auth = tokenProperty?.enumerable !== true || typeof tokenProperty.value !== "string" || isDiagnosticAuthorizationResponse(auth) || "toJSON" in auth || Symbol.for("nodejs.util.inspect.custom") in auth ? authorizeAccountResponseForPersistence(auth) : auth;
+		this.#uploadUrls.clear();
+		this.#partUploadUrls.clear();
 	}
 	/**
 	* Return the current authorization response, or null if not authorized.
@@ -31493,13 +31998,13 @@ var InMemoryAccountInfo = class {
 	* @returns The cached authorization response, or null if not yet authorized.
 	*/
 	getAuth() {
-		return this.auth;
+		return this.#auth;
 	}
 	/** Discard all cached authorization state and upload URLs. */
 	clear() {
-		this.auth = null;
-		this.uploadUrls.clear();
-		this.partUploadUrls.clear();
+		this.#auth = null;
+		this.#uploadUrls.clear();
+		this.#partUploadUrls.clear();
 	}
 	/**
 	* Base URL for B2 API calls.
@@ -31612,7 +32117,7 @@ var InMemoryAccountInfo = class {
 	* @returns A reusable upload URL entry, or null if none are available.
 	*/
 	checkoutUploadUrl(bucketId) {
-		return this.uploadUrls.checkout(bucketId);
+		return this.#uploadUrls.checkout(bucketId);
 	}
 	/**
 	* Return a still-valid upload URL to the pool for reuse.
@@ -31621,7 +32126,7 @@ var InMemoryAccountInfo = class {
 	* @param entry - The upload URL entry to return to the pool.
 	*/
 	returnUploadUrl(bucketId, entry) {
-		this.uploadUrls.checkin(bucketId, entry);
+		this.#uploadUrls.checkin(bucketId, entry);
 	}
 	/**
 	* Remove an upload URL from the pool after an upload error.
@@ -31630,7 +32135,7 @@ var InMemoryAccountInfo = class {
 	* @param entry - The upload URL entry to remove from the pool.
 	*/
 	evictUploadUrl(bucketId, entry) {
-		this.uploadUrls.evict(bucketId, entry);
+		this.#uploadUrls.evict(bucketId, entry);
 	}
 	/**
 	* Take a large-file part upload URL from the pool, or null if none available.
@@ -31640,7 +32145,7 @@ var InMemoryAccountInfo = class {
 	* @returns A reusable part upload URL entry, or null if none are available.
 	*/
 	checkoutPartUploadUrl(fileId) {
-		return this.partUploadUrls.checkout(fileId);
+		return this.#partUploadUrls.checkout(fileId);
 	}
 	/**
 	* Return a still-valid part upload URL to the pool for reuse.
@@ -31649,7 +32154,7 @@ var InMemoryAccountInfo = class {
 	* @param entry - The part upload URL entry to return to the pool.
 	*/
 	returnPartUploadUrl(fileId, entry) {
-		this.partUploadUrls.checkin(fileId, entry);
+		this.#partUploadUrls.checkin(fileId, entry);
 	}
 	/**
 	* Remove a part upload URL from the pool after an error.
@@ -31658,7 +32163,23 @@ var InMemoryAccountInfo = class {
 	* @param entry - The part upload URL entry to remove from the pool.
 	*/
 	evictPartUploadUrl(fileId, entry) {
-		this.partUploadUrls.evict(fileId, entry);
+		this.#partUploadUrls.evict(fileId, entry);
+	}
+	/**
+	* Hides authorization and upload tokens from JSON diagnostics.
+	*
+	* @returns Whether authorization state is stored, without walking it.
+	*/
+	toJSON() {
+		return { authorized: this.#auth !== null };
+	}
+	/**
+	* Hides authorization and upload tokens from Node's `util.inspect`.
+	*
+	* @returns The same safe summary used by JSON diagnostics.
+	*/
+	[Symbol.for("nodejs.util.inspect.custom")]() {
+		return this.toJSON();
 	}
 	/**
 	* Retrieve the cached auth response or throw if not yet authorized.
@@ -31668,404 +32189,15 @@ var InMemoryAccountInfo = class {
 	* @throws Error if authorize() has not been called.
 	*/
 	requireAuth() {
-		if (!this.auth) throw new Error("Not authorized. Call authorize() first.");
-		return this.auth;
+		if (!this.#auth) throw new Error("Not authorized. Call authorize() first.");
+		return this.#auth;
 	}
 };
-//#endregion
 
 
 //# sourceMappingURL=in-memory.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/types/ids.js
-//#region src/types/ids.ts
-/**
-* Creates a branded {@link AccountId} from a raw string.
-* @param raw - The raw account ID string from the B2 API.
-*
-* @returns A branded AccountId value.
-*/
-function accountId(raw) {
-	return raw;
-}
-/**
-* Creates a branded {@link BucketId} from a raw string.
-* @param raw - The raw bucket ID string from the B2 API.
-*
-* @returns A branded BucketId value.
-*/
-function bucketId(raw) {
-	return raw;
-}
-/**
-* Creates a branded {@link FileId} from a raw string.
-* @param raw - The raw file ID string from the B2 API.
-*
-* @returns A branded FileId value.
-*/
-function fileId(raw) {
-	return raw;
-}
-/**
-* Creates a branded {@link KeyId} from a raw string.
-* @param raw - The raw key ID string from the B2 API.
-*
-* @returns A branded KeyId value.
-*/
-function keyId(raw) {
-	return raw;
-}
-/**
-* Creates a branded {@link ApplicationKeyId} from a raw string.
-* @param raw - The raw application key ID string from the B2 API.
-*
-* @returns A branded ApplicationKeyId value.
-*/
-function applicationKeyId(raw) {
-	return raw;
-}
-/**
-* Creates a branded {@link GroupId} from a raw string.
-* @param raw - The raw group ID string from the Partner API.
-*
-* @returns A branded GroupId value.
-*/
-function groupId(raw) {
-	return raw;
-}
-/**
-* Creates a branded {@link ComputerId} from a raw string.
-* @param raw - The raw computer ID string from the Computer Backup API.
-*
-* @returns A branded ComputerId value.
-*/
-function computerId(raw) {
-	return raw;
-}
-/**
-* Creates a branded {@link PartnerToken} from a raw authorization token string.
-* @param raw - The raw Partner/Backup authorization token from the B2 API.
-*
-* @returns A branded PartnerToken value.
-*/
-function partnerToken(raw) {
-	return raw;
-}
-/**
-* Creates a branded {@link LargeFileId} from a raw string.
-*
-* `LargeFileId` is the same wire-level shape as `FileId` but is a
-* distinct brand so that "ID of an in-progress multipart upload" and
-* "ID of a committed file version" don't get mixed up by accident.
-* `b2_start_large_file` returns one; `b2_finish_large_file` consumes it
-* and produces a regular `FileId`.
-*
-* @param raw - The raw large-file ID string from the B2 API.
-*
-* @returns A branded LargeFileId value.
-*/
-function largeFileId(raw) {
-	return raw;
-}
-//#endregion
-
-
-//# sourceMappingURL=ids.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/http/retry.js
-//#region src/http/retry.ts
-/** Default retry settings: 5 retries, 1s initial delay, 64s max delay, 15 minute timeout. */
-var DEFAULT_RETRY_OPTIONS = {
-	maxRetries: 5,
-	maxRetryDelayMs: 64e3,
-	initialRetryDelayMs: 1e3,
-	requestTimeoutMs: 9e5
-};
-/**
-* Computes the delay before the next retry using exponential backoff with jitter.
-* If a `Retry-After` value is provided by the server, it takes precedence over
-* the calculated backoff (still capped at {@link RetryOptions.maxRetryDelayMs}).
-*
-* @param attempt - Zero-based retry attempt index.
-* @param options - Retry configuration with delay bounds.
-* @param retryAfter - Server-provided retry delay in seconds, if any.
-*
-* @returns The delay in milliseconds before the next retry attempt.
-*/
-function computeBackoff(attempt, options, retryAfter) {
-	if (retryAfter !== void 0 && retryAfter > 0) return Math.min(retryAfter * 1e3, options.maxRetryDelayMs);
-	const base = options.initialRetryDelayMs * 2 ** attempt;
-	const jitter = Math.random() * base * .5;
-	return Math.min(base + jitter, options.maxRetryDelayMs);
-}
-/**
-* Returns a promise that resolves after the given delay. Supports cancellation
-* via an optional AbortSignal.
-*
-* @param ms - Delay in milliseconds.
-* @param signal - Optional abort signal to cancel the sleep early.
-*
-* @returns A promise that resolves when the delay elapses or rejects if aborted.
-*/
-function sleep(ms, signal) {
-	return new Promise((resolve, reject) => {
-		if (signal?.aborted) {
-			reject(signal.reason ?? new DOMException("Aborted", "AbortError"));
-			return;
-		}
-		const timer = setTimeout(resolve, ms);
-		signal?.addEventListener("abort", () => {
-			clearTimeout(timer);
-			reject(signal.reason ?? new DOMException("Aborted", "AbortError"));
-		}, { once: true });
-	});
-}
-//#endregion
-
-
-//# sourceMappingURL=retry.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/util/paginator.js
-//#region src/util/paginator.ts
-function isPrimitiveCursor(cursor) {
-	return cursor === null || typeof cursor !== "object" && typeof cursor !== "function";
-}
-/**
-* Async-iterates one page at a time. Stops when `fetcher` returns
-* `nextCursor: undefined` or a primitive cursor that is identical to the
-* cursor just used, which prevents non-advancing server cursors from looping
-* forever.
-*
-* @typeParam Page - The per-page response shape.
-* @typeParam Cursor - The cursor type used to request the next page.
-*
-* @param fetcher - Function that fetches one page given the current cursor.
-* @param signal - Optional abort signal. Checked before each fetch.
-*
-* @returns An async iterable of pages.
-*
-* @throws DOMException When `signal` is aborted between fetches.
-*
-* @example
-* ```ts
-* for await (const page of paginatePages(
-*   async (cursor) => {
-*     const resp = await bucket.listFileNames({ startFileName: cursor })
-*     return { page: resp, nextCursor: resp.nextFileName ?? undefined }
-*   },
-*   abortSignal,
-* )) {
-*   for (const file of page.files) { ... }
-* }
-* ```
-*/
-async function* paginatePages(fetcher, signal) {
-	let cursor;
-	while (true) {
-		signal?.throwIfAborted();
-		const { page, nextCursor } = await fetcher(cursor);
-		yield page;
-		if (nextCursor === void 0) return;
-		if (cursor !== void 0 && isPrimitiveCursor(cursor) && isPrimitiveCursor(nextCursor) && Object.is(nextCursor, cursor)) return;
-		cursor = nextCursor;
-	}
-}
-/**
-* Async-iterates items by flattening pages. The `extractItems` function
-* pulls the relevant array out of each page (e.g. `page.files`,
-* `page.keys`, `page.parts`). Each item is yielded individually so the
-* caller can `for await (const item of paginator)` rather than nest loops.
-*
-* Aborts between **pages**, not between items: if `signal` is aborted while
-* the caller is processing the items of page N, the iterator will still
-* yield all of page N's remaining items before checking the signal before
-* fetching page N+1.
-*
-* @typeParam Page - The per-page response shape.
-* @typeParam Cursor - The cursor type used to request the next page.
-* @typeParam Item - The item type the caller wants to iterate.
-*
-* @param fetcher - Function that fetches one page given the current cursor.
-* @param extractItems - Pulls the iterable items out of a page.
-* @param signal - Optional abort signal. Checked before each fetch.
-*
-* @returns An async iterable of individual items.
-*
-* @throws DOMException When `signal` is aborted between fetches.
-*/
-async function* paginateItems(fetcher, extractItems, signal) {
-	for await (const page of paginatePages(fetcher, signal)) yield* extractItems(page);
-}
-//#endregion
-
-
-//# sourceMappingURL=paginator.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/concurrency.js
-//#region src/upload/concurrency.ts
-/**
-* Bounded concurrency primitive.
-*
-* Limits the number of concurrent operations to a fixed maximum. Callers
-* {@link acquire} a slot before starting work and {@link release} it when done.
-* If all slots are taken, `acquire` returns a promise that resolves when a slot
-* becomes available.
-*/
-var Semaphore = class {
-	limit;
-	current = 0;
-	queue = [];
-	/**
-	* @param limit - Maximum number of concurrent acquisitions. Must be a
-	*   positive integer; values `<= 0` would create a semaphore that
-	*   never lets anything through (all `acquire()` calls would queue
-	*   forever), so the constructor throws fast instead.
-	*
-	* @throws `RangeError` when `limit` is not a positive integer.
-	*/
-	constructor(limit) {
-		this.limit = limit;
-		if (!Number.isInteger(limit) || limit <= 0) throw new RangeError(`Semaphore limit must be a positive integer; received ${limit}. A non-positive limit produces a deadlocked semaphore — fail fast at construction instead.`);
-	}
-	/**
-	* Acquires a slot, waiting if the limit has been reached.
-	* @returns A promise that resolves when a slot is available.
-	*/
-	async acquire() {
-		if (this.current < this.limit) {
-			this.current++;
-			return;
-		}
-		return new Promise((resolve) => {
-			this.queue.push(resolve);
-		});
-	}
-	/** Releases a slot, unblocking the next queued caller if any. */
-	release() {
-		const next = this.queue.shift();
-		if (next) next();
-		else this.current--;
-	}
-	/**
-	* Number of slots currently available.
-	*
-	* @returns The count of free concurrency slots.
-	*/
-	get available() {
-		return this.limit - this.current;
-	}
-};
-/**
-* Maps over an array with bounded concurrency.
-*
-* @param items - Input items to process.
-* @param concurrency - Maximum number of items processed in parallel.
-* @param fn - Async function applied to each item.
-*
-* @returns Results in the same order as the input items.
-*/
-async function mapConcurrent(items, concurrency, fn) {
-	const sem = new Semaphore(concurrency);
-	const results = new Array(items.length);
-	const tasks = items.map(async (item, i) => {
-		await sem.acquire();
-		try {
-			results[i] = await fn(item, i);
-		} finally {
-			sem.release();
-		}
-	});
-	await Promise.all(tasks);
-	return results;
-}
-//#endregion
-
-
-//# sourceMappingURL=concurrency.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/types/file.js
-//#region src/types/file.ts
-/**
-* Named constants for the action that created a file version.
-*
-* @example
-* ```ts
-* if (file.action === FileAction.Hide) { ... }
-* ```
-*/
-var FileAction = {
-	/** Large file upload started but not yet finished. */
-	Start: "start",
-	/** Normal upload (small or finished large file). */
-	Upload: "upload",
-	/** Hide marker (soft delete). */
-	Hide: "hide",
-	/** Virtual folder marker. */
-	Folder: "folder",
-	/** Created via server-side copy. */
-	Copy: "copy"
-};
-/**
-* Named constants for how metadata is handled during a file copy.
-*
-* @example
-* ```ts
-* await bucket.copyFile({ ..., metadataDirective: MetadataDirective.Replace })
-* ```
-*/
-var MetadataDirective = {
-	/** Preserve the source file's contentType and fileInfo. */
-	Copy: "COPY",
-	/** Use the values provided in the copy request. */
-	Replace: "REPLACE"
-};
-//#endregion
-
-
-//# sourceMappingURL=file.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/abort-scope.js
-//#region src/upload/abort-scope.ts
-/**
-* Creates an abort scope linked to an optional upstream signal.
-* Task failures can abort the same scope so sibling tasks stop promptly.
-* @param upstream - Caller-provided abort signal, if any.
-*
-* @returns A linked abort scope.
-*/
-function createAbortScope(upstream) {
-	const controller = new AbortController();
-	let upstreamAbort;
-	const abort = (reason) => {
-		if (!controller.signal.aborted) controller.abort(reason);
-	};
-	if (upstream?.aborted === true) abort(upstream.reason);
-	else if (upstream !== void 0) {
-		upstreamAbort = () => abort(upstream.reason);
-		upstream.addEventListener("abort", upstreamAbort, { once: true });
-	}
-	return {
-		signal: controller.signal,
-		abort,
-		dispose() {
-			if (upstreamAbort !== void 0) upstream?.removeEventListener("abort", upstreamAbort);
-		}
-	};
-}
-/**
-* Throws the abort reason or first task rejection from a settled task set.
-* @param settled - Results from `Promise.allSettled`.
-* @param abortScope - Scope that coordinated the tasks.
-*
-* @throws The abort reason or first rejected task reason.
-*/
-function throwRejectedOrAbortReason(settled, abortScope) {
-	const rejected = settled.find((result) => result.status === "rejected");
-	if (rejected === void 0) return;
-	if (abortScope.signal.aborted && abortScope.signal.reason !== void 0) throw abortScope.signal.reason;
-	/* v8 ignore next -- Defensive fallback for unexpected task rejections outside the abort scope. */
-	throw rejected.reason;
-}
-//#endregion
-
-
-//# sourceMappingURL=abort-scope.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/internal/url-redaction.js
-//#region src/internal/url-redaction.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/internal/url-redaction.js
+// src/internal/url-redaction.ts
 /**
 * Redact a URL before including it in an error message.
 *
@@ -32092,12 +32224,11 @@ function url_redaction_redactUrlForError(url, options = {}) {
 function redactPathname(pathname) {
 	return pathname.split("/").some(Boolean) ? "/..." : pathname;
 }
-//#endregion
 
 
 //# sourceMappingURL=url-redaction.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/types/errors.js
-//#region src/types/errors.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/types/errors.js
+// src/types/errors.ts
 /**
 * B2 API error codes documented by the SDK.
 * This list drives `KnownB2ErrorCode`; `B2ErrorCode` adds a string fallback
@@ -32149,14 +32280,13 @@ var KNOWN_B2_ERROR_CODES = [
 	"method_failure",
 	"bad_sha1_checksum"
 ];
-//#endregion
 
 
 //# sourceMappingURL=errors.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/errors/index.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/errors/index.js
 
 
-//#region src/errors/index.ts
+// src/errors/index.ts
 /**
 * Typed error hierarchy for B2 API failures.
 *
@@ -32167,10 +32297,11 @@ var KNOWN_B2_ERROR_CODES = [
 * appropriate subclass.
 *
 * Convention: most `B2Error` subclasses represent failures returned by the B2
-* API. The client-side exceptions are {@link B2RealmConfigurationError} and
-* {@link B2PartnerAuthorizationError}; they extend `B2Error` so realm- and
-* Partner-authorization failures can be handled with the SDK error hierarchy
-* before or without a server round-trip.
+* API. The client-side exceptions are {@link B2BucketConfigurationError},
+* {@link B2RealmConfigurationError}, and {@link B2PartnerAuthorizationError};
+* they extend `B2Error` so validation, realm-, and Partner-authorization
+* failures can be handled with the SDK error hierarchy before or without a
+* server round-trip.
 *
 * Other programming errors and SDK preconditions, such as "not yet authorized",
 * "stream consumed twice", or "called before init", use the native `Error`
@@ -32814,6 +32945,27 @@ var B2PartnerAuthorizationError = class extends B2Error {
 		this.name = "B2PartnerAuthorizationError";
 	}
 };
+/** Thrown when bucket create/update metadata fails SDK client-side validation. */
+var B2BucketConfigurationError = class extends B2Error {
+	/** The request field that failed validation. */
+	field;
+	/**
+	* Creates a new B2BucketConfigurationError instance.
+	*
+	* @param field - The bucket configuration field that failed validation.
+	* @param message - Human-readable validation failure.
+	* @param code - B2-style error code for the rejected field.
+	*/
+	constructor(field, message, code = "bad_request") {
+		super({
+			status: 400,
+			code,
+			message
+		});
+		this.name = "B2BucketConfigurationError";
+		this.field = field;
+	}
+};
 /** Thrown when the SDK refuses to follow an HTTP redirect automatically. */
 var B2RedirectError = class extends Error {
 	/** Always `false` because a blocked redirect is deterministic. */
@@ -32992,12 +33144,447 @@ function classifyError(response, options) {
 	if (isKnownB2ErrorCode(response.code)) return classifyKnownError(response, response.code, options);
 	return classifyUnknownError(response, options);
 }
-//#endregion
 
 
 //# sourceMappingURL=index.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/util/best-effort.js
-//#region src/util/best-effort.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/auth/realms.js
+
+
+// src/auth/realms.ts
+var VERIFIED_REALM_URLS = {
+	/** Public production B2 Native API authorize endpoint. */
+	production: "https://api.backblazeb2.com",
+	/** Backblaze staging authorize endpoint from the official Python SDK realm map. */
+	staging: "https://api.backblaze.net"
+};
+/**
+* Built-in realm aliases to their `b2_authorize_account` base API URLs.
+* The object remains a mutable `Record<string, string>` for source
+* compatibility with earlier SDK versions that let applications add local
+* aliases. SDK internals validate only the built-in aliases in
+* `VERIFIED_REALM_URLS`; pass direct custom realm URLs to `B2Client` instead
+* of relying on mutation for new code.
+*/
+var REALM_URLS = { ...VERIFIED_REALM_URLS };
+var HTTP_REALM_URL_WITH_HOST = /^https?:\/\/[^/?#]/i;
+function parseAbsoluteRealmUrl(realmUrl) {
+	try {
+		return new URL(realmUrl);
+	} catch {
+		return null;
+	}
+}
+function realmUrlForError(realmUrl, url = parseAbsoluteRealmUrl(realmUrl)) {
+	return url_redaction_redactUrlForError(url ?? realmUrl, { invalidUrlLabel: "<invalid realm URL>" });
+}
+function isLoopbackHost(hostname) {
+	const host = hostname.toLowerCase();
+	if (host === "[::1]" || host === "::1") return true;
+	const parts = host.split(".");
+	return parts.length === 4 && parts[0] === "127" && parts.every((part) => /^\d+$/.test(part) && Number(part) <= 255);
+}
+function assertAuthorizableRealmScheme(realmUrl, url) {
+	if ((url.protocol === "https:" || url.protocol === "http:") && (!HTTP_REALM_URL_WITH_HOST.test(realmUrl) || url.hostname === "")) throw new B2RealmConfigurationError(`realm URL must be an absolute HTTP(S) URL with a hostname for authorization: ${realmUrlForError(realmUrl, url)}`);
+	if (url.protocol === "https:") return;
+	if (url.protocol === "http:" && isLoopbackHost(url.hostname)) return;
+	if (url.protocol === "http:") throw new B2RealmConfigurationError(`refusing to send credentials over plaintext HTTP realm: ${realmUrlForError(realmUrl, url)}`);
+	throw new B2RealmConfigurationError(`realm URL must use HTTPS or loopback IP HTTP for authorization: ${realmUrlForError(realmUrl, url)}`);
+}
+function assertRealmBaseUrl(realmUrl, url) {
+	if (url.username === "" && url.password === "" && url.search === "" && url.hash === "") return;
+	throw new B2RealmConfigurationError(`realm URL must not include credentials, query, or fragment for authorization: ${realmUrlForError(realmUrl, url)}`);
+}
+/**
+* Validate a realm URL before it is used for credential-bearing authorization.
+* Any accepted custom HTTPS host receives the application key during authorize;
+* do not derive custom realm URLs from untrusted input. Realm URLs must be base
+* URLs without userinfo, query strings, or fragments.
+*
+* @param realmUrl - The resolved realm URL to validate.
+*
+* @throws B2RealmConfigurationError when the realm URL is not absolute, is not
+* a base URL, uses an unsupported scheme, or uses non-loopback plaintext HTTP.
+* Loopback IP HTTP is accepted only for local testing and sends the application
+* key unencrypted to whichever process is listening on that address and port.
+*/
+function assertSecureRealmUrl(realmUrl) {
+	const url = parseAbsoluteRealmUrl(realmUrl);
+	if (url === null) throw new B2RealmConfigurationError(`realm URL must be absolute for authorization: ${realmUrlForError(realmUrl, url)}`);
+	assertRealmBaseUrl(realmUrl, url);
+	assertAuthorizableRealmScheme(realmUrl, url);
+}
+function isRealmName(realm) {
+	return Object.hasOwn(VERIFIED_REALM_URLS, realm);
+}
+/**
+* Resolve a realm name to its base API URL. Unknown strings are returned
+* unchanged so callers can resolve custom aliases before authorization.
+*
+* @param realm - The realm name or direct URL to resolve.
+*
+* @returns The mapped base API URL for a known realm, otherwise `realm`.
+*/
+function getRealmUrl(realm) {
+	return isRealmName(realm) ? VERIFIED_REALM_URLS[realm] : realm;
+}
+
+
+//# sourceMappingURL=realms.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/util/abort.js
+// src/util/abort.ts
+/**
+* Abort-signal and cancellation-error helpers shared across SDK operations.
+*
+* @packageDocumentation
+*/
+/**
+* Resolves the abort reason for a signal, defaulting to a standard `AbortError`.
+*
+* @param signal - The aborted signal whose reason should be resolved.
+*
+* @returns The signal's `reason`, or a fresh `AbortError` DOMException when unset.
+*/
+function abortReason(signal) {
+	return signal.reason ?? new DOMException("Aborted", "AbortError");
+}
+/**
+* Returns whether an error represents an abort.
+*
+* @param err - Unknown thrown value.
+*
+* @returns True for `Error` or `DOMException` instances named `AbortError`.
+*/
+function isAbortError(err) {
+	return isNamedError(err, "AbortError");
+}
+/**
+* Returns whether an error should be treated as the given signal's abort.
+*
+* @param signal - Controlling signal for the operation.
+* @param err - Unknown thrown value.
+*
+* @returns True when the signal is aborted and `err` is either the signal's
+* reason or a trusted `AbortError` instance.
+*/
+function isSignalAbortError(signal, err) {
+	if (signal?.aborted !== true) return false;
+	if (signal.reason !== void 0 && Object.is(err, signal.reason)) return true;
+	return isAbortError(err);
+}
+/**
+* Returns whether an error represents a timeout.
+*
+* @param err - Unknown thrown value.
+*
+* @returns True for `Error` or `DOMException` instances named `TimeoutError`.
+*/
+function isTimeoutError(err) {
+	return isNamedError(err, "TimeoutError");
+}
+/**
+* Throws the abort reason if the signal is already aborted; otherwise returns.
+*
+* @param signal - The signal to check, or undefined to skip the check.
+*
+* @throws The signal's abort reason when the signal is already aborted.
+*/
+function throwIfSignalAborted(signal) {
+	if (signal?.aborted === true) throw abortReason(signal);
+}
+/**
+* Races a promise against an abort signal. Rejects with the signal's abort
+* reason if the signal fires first, detaching the listener and suppressing the
+* losing promise's rejection so it never surfaces as an unhandled rejection.
+*
+* The underlying work must still receive the same signal so transports can
+* cancel their network activity. This helper only makes callers stop waiting
+* promptly even when a test double or custom transport ignores the signal.
+*
+* @param promise - The work to await.
+* @param signal - Abort signal, or undefined to await the promise directly.
+*
+* @returns The resolved value of `promise` when it settles before the signal aborts.
+*
+* @throws The abort reason if the signal aborts first, or the promise's rejection.
+*/
+async function raceWithAbort(promise, signal) {
+	if (signal === void 0) return promise;
+	if (signal.aborted) {
+		promise.catch(() => {});
+		throw abortReason(signal);
+	}
+	let removeAbortListener;
+	const aborted = new Promise((_, reject) => {
+		const onAbort = () => {
+			promise.catch(() => {});
+			reject(abortReason(signal));
+		};
+		signal.addEventListener("abort", onAbort, { once: true });
+		removeAbortListener = () => signal.removeEventListener("abort", onAbort);
+		if (signal.aborted) onAbort();
+	});
+	try {
+		return await Promise.race([promise, aborted]);
+	} finally {
+		removeAbortListener?.();
+	}
+}
+function isNamedError(err, name) {
+	try {
+		return (err instanceof DOMException || err instanceof Error) && err.name === name;
+	} catch {
+		return false;
+	}
+}
+
+
+//# sourceMappingURL=abort.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/auth/reauth-coalescer.js
+
+// src/auth/reauth-coalescer.ts
+/**
+* Coalesces concurrent reauthorization requests into one in-flight refresh.
+* Each caller waits independently with its own abort signal. The shared
+* refresh receives a coalescer-owned signal and is aborted only when every
+* active waiter has stopped waiting before the refresh settles. A successful,
+* failed, or aborted refresh clears the in-flight slot so the next call can
+* start a new refresh.
+*
+* @internal
+*/
+var ReauthCoalescer = class {
+	#refresh;
+	#inflight = null;
+	/**
+	* Creates a new reauthorization coalescer.
+	*
+	* @param refresh - The callback that performs one shared refresh.
+	*/
+	constructor(refresh) {
+		this.#refresh = refresh;
+	}
+	/**
+	* Runs or joins the current refresh. If `signal` is already aborted, the
+	* refresh callback is not called. If this waiter aborts while other waiters
+	* remain, only this call rejects; the shared refresh continues for the
+	* remaining waiters.
+	*
+	* @param signal - Optional abort signal for this waiter.
+	*
+	* @returns The shared refresh result.
+	*/
+	run(signal) {
+		throwIfSignalAborted(signal);
+		const inflight = this.#inflight ?? this.start();
+		inflight.waiters += 1;
+		return raceWithAbort(inflight.promise, signal).finally(() => {
+			inflight.waiters -= 1;
+			if (inflight.waiters === 0 && !inflight.settled && !inflight.controller.signal.aborted)
+ /* v8 ignore next -- waiters can only leave an unsettled refresh by aborting their signal */
+			inflight.controller.abort(signal?.aborted === true ? abortReason(signal) : void 0);
+		});
+	}
+	start() {
+		const controller = new AbortController();
+		const inflight = {
+			controller,
+			promise: raceWithAbort(this.#refresh(controller.signal), controller.signal).finally(() => {
+				/* v8 ignore next -- defensive: callers cannot start a replacement while this is current */
+				if (this.#inflight?.controller !== controller) return;
+				this.#inflight.settled = true;
+				this.#inflight = null;
+			}),
+			waiters: 0,
+			settled: false
+		};
+		this.#inflight = inflight;
+		return inflight;
+	}
+};
+
+
+//# sourceMappingURL=reauth-coalescer.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/types/file.js
+// src/types/file.ts
+/**
+* Named constants for the action that created a file version.
+*
+* @example
+* ```ts
+* if (file.action === FileAction.Hide) { ... }
+* ```
+*/
+var FileAction = {
+	/** Large file upload started but not yet finished. */
+	Start: "start",
+	/** Normal upload (small or finished large file). */
+	Upload: "upload",
+	/** Hide marker (soft delete). */
+	Hide: "hide",
+	/** Virtual folder marker. */
+	Folder: "folder",
+	/** Created via server-side copy. */
+	Copy: "copy"
+};
+/** MIME type B2 returns for hide-marker rows in `b2_list_file_versions`. */
+var HIDE_MARKER_CONTENT_TYPE = "application/x-bz-hide-marker";
+/**
+* Named constants for how metadata is handled during a file copy.
+*
+* @example
+* ```ts
+* await bucket.copyFile({ ..., metadataDirective: MetadataDirective.Replace })
+* ```
+*/
+var MetadataDirective = {
+	/** Preserve the source file's contentType and fileInfo. */
+	Copy: "COPY",
+	/** Use the values provided in the copy request. */
+	Replace: "REPLACE"
+};
+
+
+//# sourceMappingURL=file.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/types/ids.js
+// src/types/ids.ts
+/**
+* Creates a branded {@link AccountId} from a raw string.
+* @param raw - The raw account ID string from the B2 API.
+*
+* @returns A branded AccountId value.
+*/
+function accountId(raw) {
+	return raw;
+}
+/**
+* Creates a branded {@link BucketId} from a raw string.
+* @param raw - The raw bucket ID string from the B2 API.
+*
+* @returns A branded BucketId value.
+*/
+function bucketId(raw) {
+	return raw;
+}
+/**
+* Creates a branded {@link FileId} from a raw string.
+* @param raw - The raw file ID string from the B2 API.
+*
+* @returns A branded FileId value.
+*/
+function fileId(raw) {
+	return raw;
+}
+/**
+* Creates a branded {@link KeyId} from a raw string.
+* @param raw - The raw key ID string from the B2 API.
+*
+* @returns A branded KeyId value.
+*/
+function keyId(raw) {
+	return raw;
+}
+/**
+* Creates a branded {@link ApplicationKeyId} from a raw string.
+* @param raw - The raw application key ID string from the B2 API.
+*
+* @returns A branded ApplicationKeyId value.
+*/
+function applicationKeyId(raw) {
+	return raw;
+}
+/**
+* Creates a branded {@link GroupId} from a raw string.
+* @param raw - The raw group ID string from the Partner API.
+*
+* @returns A branded GroupId value.
+*/
+function groupId(raw) {
+	return raw;
+}
+/**
+* Creates a branded {@link ComputerId} from a raw string.
+* @param raw - The raw computer ID string from the Computer Backup API.
+*
+* @returns A branded ComputerId value.
+*/
+function computerId(raw) {
+	return raw;
+}
+/**
+* Creates a branded {@link PartnerToken} from a raw authorization token string.
+* @param raw - The raw Partner/Backup authorization token from the B2 API.
+*
+* @returns A branded PartnerToken value.
+*/
+function partnerToken(raw) {
+	return raw;
+}
+/**
+* Creates a branded {@link LargeFileId} from a raw string.
+*
+* `LargeFileId` is the same wire-level shape as `FileId` but is a
+* distinct brand so that "ID of an in-progress multipart upload" and
+* "ID of a committed file version" don't get mixed up by accident.
+* `b2_start_large_file` returns one; `b2_finish_large_file` consumes it
+* and produces a regular `FileId`.
+*
+* @param raw - The raw large-file ID string from the B2 API.
+*
+* @returns A branded LargeFileId value.
+*/
+function largeFileId(raw) {
+	return raw;
+}
+
+
+//# sourceMappingURL=ids.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/abort-scope.js
+// src/upload/abort-scope.ts
+/**
+* Creates an abort scope linked to an optional upstream signal.
+* Task failures can abort the same scope so sibling tasks stop promptly.
+* @param upstream - Caller-provided abort signal, if any.
+*
+* @returns A linked abort scope.
+*/
+function createAbortScope(upstream) {
+	const controller = new AbortController();
+	let upstreamAbort;
+	const abort = (reason) => {
+		if (!controller.signal.aborted) controller.abort(reason);
+	};
+	if (upstream?.aborted === true) abort(upstream.reason);
+	else if (upstream !== void 0) {
+		upstreamAbort = () => abort(upstream.reason);
+		upstream.addEventListener("abort", upstreamAbort, { once: true });
+	}
+	return {
+		signal: controller.signal,
+		abort,
+		dispose() {
+			if (upstreamAbort !== void 0) upstream?.removeEventListener("abort", upstreamAbort);
+		}
+	};
+}
+/**
+* Throws the abort reason or first task rejection from a settled task set.
+* @param settled - Results from `Promise.allSettled`.
+* @param abortScope - Scope that coordinated the tasks.
+*
+* @throws The abort reason or first rejected task reason.
+*/
+function throwRejectedOrAbortReason(settled, abortScope) {
+	const rejected = settled.find((result) => result.status === "rejected");
+	if (rejected === void 0) return;
+	if (abortScope.signal.aborted && abortScope.signal.reason !== void 0) throw abortScope.signal.reason;
+	/* v8 ignore next -- Defensive fallback for unexpected task rejections outside the abort scope. */
+	throw rejected.reason;
+}
+
+
+//# sourceMappingURL=abort-scope.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/util/best-effort.js
+// src/util/best-effort.ts
 /**
 * Runs an async cleanup operation and swallows any rejection.
 *
@@ -33037,14 +33624,13 @@ async function bestEffort(fn, onError) {
 		} catch {}
 	}
 }
-//#endregion
 
 
 //# sourceMappingURL=best-effort.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/cancel.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/cancel.js
 
 
-//#region src/upload/cancel.ts
+// src/upload/cancel.ts
 /** Default wall-clock bound for best-effort cleanup calls after upload failure. */
 var DEFAULT_CLEANUP_TIMEOUT_MS = 3e4;
 var fallbackCleanupDisposers = /* @__PURE__ */ new WeakMap();
@@ -33217,124 +33803,93 @@ async function resolveLargeFileErrorAfterCleanup(err, raw, accountInfo, context,
 async function cleanupAfterLargeFileError(err, raw, accountInfo, context, options) {
 	throw await resolveLargeFileErrorAfterCleanup(err, raw, accountInfo, context, options);
 }
-//#endregion
 
 
 //# sourceMappingURL=cancel.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/util/abort.js
-//#region src/util/abort.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/concurrency.js
+// src/upload/concurrency.ts
 /**
-* Abort-signal and cancellation-error helpers shared across SDK operations.
+* Bounded concurrency primitive.
 *
-* @packageDocumentation
+* Limits the number of concurrent operations to a fixed maximum. Callers
+* {@link acquire} a slot before starting work and {@link release} it when done.
+* If all slots are taken, `acquire` returns a promise that resolves when a slot
+* becomes available.
 */
-/**
-* Resolves the abort reason for a signal, defaulting to a standard `AbortError`.
-*
-* @param signal - The aborted signal whose reason should be resolved.
-*
-* @returns The signal's `reason`, or a fresh `AbortError` DOMException when unset.
-*/
-function abortReason(signal) {
-	return signal.reason ?? new DOMException("Aborted", "AbortError");
-}
-/**
-* Returns whether an error represents an abort.
-*
-* @param err - Unknown thrown value.
-*
-* @returns True for `Error` or `DOMException` instances named `AbortError`.
-*/
-function isAbortError(err) {
-	return isNamedError(err, "AbortError");
-}
-/**
-* Returns whether an error should be treated as the given signal's abort.
-*
-* @param signal - Controlling signal for the operation.
-* @param err - Unknown thrown value.
-*
-* @returns True when the signal is aborted and `err` is either the signal's
-* reason or a trusted `AbortError` instance.
-*/
-function isSignalAbortError(signal, err) {
-	if (signal?.aborted !== true) return false;
-	if (signal.reason !== void 0 && Object.is(err, signal.reason)) return true;
-	return isAbortError(err);
-}
-/**
-* Returns whether an error represents a timeout.
-*
-* @param err - Unknown thrown value.
-*
-* @returns True for `Error` or `DOMException` instances named `TimeoutError`.
-*/
-function isTimeoutError(err) {
-	return isNamedError(err, "TimeoutError");
-}
-/**
-* Throws the abort reason if the signal is already aborted; otherwise returns.
-*
-* @param signal - The signal to check, or undefined to skip the check.
-*
-* @throws The signal's abort reason when the signal is already aborted.
-*/
-function throwIfSignalAborted(signal) {
-	if (signal?.aborted === true) throw abortReason(signal);
-}
-/**
-* Races a promise against an abort signal. Rejects with the signal's abort
-* reason if the signal fires first, detaching the listener and suppressing the
-* losing promise's rejection so it never surfaces as an unhandled rejection.
-*
-* The underlying work must still receive the same signal so transports can
-* cancel their network activity. This helper only makes callers stop waiting
-* promptly even when a test double or custom transport ignores the signal.
-*
-* @param promise - The work to await.
-* @param signal - Abort signal, or undefined to await the promise directly.
-*
-* @returns The resolved value of `promise` when it settles before the signal aborts.
-*
-* @throws The abort reason if the signal aborts first, or the promise's rejection.
-*/
-async function raceWithAbort(promise, signal) {
-	if (signal === void 0) return promise;
-	if (signal.aborted) {
-		promise.catch(() => {});
-		throw abortReason(signal);
+var Semaphore = class {
+	limit;
+	current = 0;
+	queue = [];
+	/**
+	* @param limit - Maximum number of concurrent acquisitions. Must be a
+	*   positive integer; values `<= 0` would create a semaphore that
+	*   never lets anything through (all `acquire()` calls would queue
+	*   forever), so the constructor throws fast instead.
+	*
+	* @throws `RangeError` when `limit` is not a positive integer.
+	*/
+	constructor(limit) {
+		this.limit = limit;
+		if (!Number.isInteger(limit) || limit <= 0) throw new RangeError(`Semaphore limit must be a positive integer; received ${limit}. A non-positive limit produces a deadlocked semaphore — fail fast at construction instead.`);
 	}
-	let removeAbortListener;
-	const aborted = new Promise((_, reject) => {
-		const onAbort = () => {
-			promise.catch(() => {});
-			reject(abortReason(signal));
-		};
-		signal.addEventListener("abort", onAbort, { once: true });
-		removeAbortListener = () => signal.removeEventListener("abort", onAbort);
-		if (signal.aborted) onAbort();
+	/**
+	* Acquires a slot, waiting if the limit has been reached.
+	* @returns A promise that resolves when a slot is available.
+	*/
+	async acquire() {
+		if (this.current < this.limit) {
+			this.current++;
+			return;
+		}
+		return new Promise((resolve) => {
+			this.queue.push(resolve);
+		});
+	}
+	/** Releases a slot, unblocking the next queued caller if any. */
+	release() {
+		const next = this.queue.shift();
+		if (next) next();
+		else this.current--;
+	}
+	/**
+	* Number of slots currently available.
+	*
+	* @returns The count of free concurrency slots.
+	*/
+	get available() {
+		return this.limit - this.current;
+	}
+};
+/**
+* Maps over an array with bounded concurrency.
+*
+* @param items - Input items to process.
+* @param concurrency - Maximum number of items processed in parallel.
+* @param fn - Async function applied to each item.
+*
+* @returns Results in the same order as the input items.
+*/
+async function mapConcurrent(items, concurrency, fn) {
+	const sem = new Semaphore(concurrency);
+	const results = new Array(items.length);
+	const tasks = items.map(async (item, i) => {
+		await sem.acquire();
+		try {
+			results[i] = await fn(item, i);
+		} finally {
+			sem.release();
+		}
 	});
-	try {
-		return await Promise.race([promise, aborted]);
-	} finally {
-		removeAbortListener?.();
-	}
+	await Promise.all(tasks);
+	return results;
 }
-function isNamedError(err, name) {
-	try {
-		return (err instanceof DOMException || err instanceof Error) && err.name === name;
-	} catch {
-		return false;
-	}
-}
-//#endregion
 
 
-//# sourceMappingURL=abort.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/finish.js
+//# sourceMappingURL=concurrency.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/finish.js
 
 
-//#region src/upload/finish.ts
+// src/upload/finish.ts
 /**
 * Calls `b2_finish_large_file` and classifies failures after dispatch that can
 * hide an already-committed file as ambiguous finish failures.
@@ -33382,12 +33937,11 @@ function isAmbiguousFinishDispatchFailure(err, signal) {
 	if (signal.reason !== void 0 && Object.is(err, signal.reason)) return true;
 	return isAbortError(err);
 }
-//#endregion
 
 
 //# sourceMappingURL=finish.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/util/plan-ranges.js
-//#region src/util/plan-ranges.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/util/plan-ranges.js
+// src/util/plan-ranges.ts
 /**
 * Lays out a sequence of contiguous, non-overlapping byte ranges over
 * `[0, totalSize)`. Every produced range is at most `chunkSize` bytes
@@ -33435,11 +33989,10 @@ function planRanges(totalSize, chunkSize) {
 function byteRangeHeader(start, end) {
 	return `bytes=${start}-${end}`;
 }
-//#endregion
 
 
 //# sourceMappingURL=plan-ranges.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/copy/large.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/copy/large.js
 
 
 
@@ -33449,7 +34002,7 @@ function byteRangeHeader(start, end) {
 
 
 
-//#region src/copy/large.ts
+// src/copy/large.ts
 /**
 * Performs a server-side copy of a file using the multipart `b2_copy_part` protocol.
 * The source bytes never traverse the client; B2 copies each range internally.
@@ -33555,12 +34108,11 @@ async function copyLargeFile(raw, accountInfo, options) {
 function cancelLargeFileAfterStart(started, raw, accountInfo, onCleanupFailure) {
 	started.then((resp) => cancelLargeFileBestEffort(raw, accountInfo, resp.fileId, onCleanupFailure === void 0 ? void 0 : { onCleanupFailure })).catch(() => {});
 }
-//#endregion
 
 
 //# sourceMappingURL=large.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/util/text-codec.js
-//#region src/util/text-codec.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/util/text-codec.js
+// src/util/text-codec.ts
 /**
 * Shared UTF-8 codec singletons.
 *
@@ -33586,13 +34138,12 @@ var utf8Encoder = new TextEncoder();
 * `new TextDecoder()` for any bytes → string conversion in the SDK.
 */
 var utf8Decoder = new TextDecoder();
-//#endregion
 
 
 //# sourceMappingURL=text-codec.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/raw/encoding.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/raw/encoding.js
 
-//#region src/raw/encoding.ts
+// src/raw/encoding.ts
 /**
 * Characters that B2 treats as safe (not percent-encoded) in file names.
 *
@@ -33600,6 +34151,16 @@ var utf8Decoder = new TextDecoder();
 * must be percent-encoded using UTF-8 byte values.
 */
 var SAFE_CHARS = new Set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-._~!$&'()*+,;=:@/".split(""));
+var FILE_INFO_VALUE_SAFE_CHARS = new Set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-._~".split(""));
+function encodeWithSafeChars(value, safeChars) {
+	const encoded = [];
+	for (const char of value) if (safeChars.has(char)) encoded.push(char);
+	else {
+		const bytes = utf8Encoder.encode(char);
+		for (const byte of bytes) encoded.push(`%${byte.toString(16).toUpperCase().padStart(2, "0")}`);
+	}
+	return encoded.join("");
+}
 /**
 * Percent-encodes a file name using the B2-specific encoding rules.
 *
@@ -33612,13 +34173,21 @@ var SAFE_CHARS = new Set("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ01
 * @returns The percent-encoded file name suitable for `X-Bz-File-Name` headers.
 */
 function encoding_encodeFileName(name) {
-	const encoded = [];
-	for (const char of name) if (SAFE_CHARS.has(char)) encoded.push(char);
-	else {
-		const bytes = utf8Encoder.encode(char);
-		for (const byte of bytes) encoded.push(`%${byte.toString(16).toUpperCase().padStart(2, "0")}`);
-	}
-	return encoded.join("");
+	return encodeWithSafeChars(name, SAFE_CHARS);
+}
+/**
+* Percent-encodes a file-info value using the stricter B2 metadata value rules.
+*
+* File-info values must be decoded by B2 before storage. Live B2 rejects comma
+* and other RFC punctuation when left raw in these values, so only RFC 3986
+* unreserved characters are passed through.
+*
+* @param value - The raw (unencoded) file-info value.
+*
+* @returns The percent-encoded value suitable for `X-Bz-Info-*` header values.
+*/
+function encodeFileInfoValue(value) {
+	return encodeWithSafeChars(value, FILE_INFO_VALUE_SAFE_CHARS);
 }
 /**
 * Decodes a B2 percent-encoded file name back to a plain string.
@@ -33636,8 +34205,9 @@ function decodeFileName(encoded) {
 /**
 * Converts a file-info map into `X-Bz-Info-*` HTTP headers.
 *
-* Both keys and values are percent-encoded with {@link encodeFileName}
-* to satisfy B2 header requirements.
+* Keys use B2 file-name encoding. Values use stricter B2 file-info value
+* encoding so punctuation such as commas is percent-encoded before B2 decodes
+* and validates stored metadata.
 *
 * @param fileInfo - Key/value pairs to attach as custom file info, or `undefined`.
 *
@@ -33646,7 +34216,7 @@ function decodeFileName(encoded) {
 function buildFileInfoHeaders(fileInfo) {
 	if (!fileInfo) return {};
 	const headers = {};
-	for (const [key, value] of Object.entries(fileInfo)) headers[`X-Bz-Info-${encoding_encodeFileName(key)}`] = encoding_encodeFileName(value);
+	for (const [key, value] of Object.entries(fileInfo)) headers[`X-Bz-Info-${encoding_encodeFileName(key)}`] = encodeFileInfoValue(value);
 	return headers;
 }
 /**
@@ -33670,12 +34240,10 @@ function parseFileInfoHeaders(headers) {
 	});
 	return info;
 }
-//#endregion
 
 
 //# sourceMappingURL=encoding.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/streams/progress.js
-//#region src/streams/progress.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/streams/progress.js
 /**
 * Accumulates byte and part counts and emits {@link ProgressEvent}s to a listener.
 *
@@ -33696,30 +34264,90 @@ var ProgressTracker = class {
 	partsCompleted = 0;
 	/** Timestamp when tracking began. */
 	startTime;
+	/** Minimum milliseconds between byte-only emissions. */
+	minIntervalMs;
+	/** Timestamp of the most recent emitted snapshot. */
+	lastEmitTime = null;
+	/** Timer scheduled for a coalesced byte-only emission. */
+	pendingEmitTimer;
+	/** Listener error captured from a detached timer callback. */
+	listenerError;
 	/**
 	* Creates a new ProgressTracker.
 	* @param listener - Callback to receive progress events, or undefined to disable.
 	* @param totalBytes - Expected total bytes, or null if unknown.
 	* @param totalParts - Expected total parts, or null if not a multipart transfer.
+	* @param options - Optional emission controls.
 	*/
-	constructor(listener, totalBytes, totalParts) {
+	constructor(listener, totalBytes, totalParts, options = {}) {
 		this.listener = listener;
 		this.totalBytes = totalBytes;
 		this.totalParts = totalParts;
 		this.startTime = Date.now();
+		this.minIntervalMs = Math.max(0, options.minIntervalMs ?? 100);
 	}
 	/**
-	* Record that additional bytes have been transferred and notify the listener.
+	* Record that additional bytes have been transferred and schedule listener notification.
 	* @param count - The number of additional bytes that were transferred.
 	*/
 	addBytes(count) {
+		this.throwPendingListenerError();
 		this.bytesTransferred += count;
-		this.emit();
+		this.emitThrottled();
 	}
 	/** Record that a multipart part has completed and notify the listener. */
 	completePart() {
+		this.throwPendingListenerError();
+		this.flushPendingEmit();
 		this.partsCompleted++;
+		this.emitNow();
+	}
+	/** Cancel any pending coalesced progress emission. */
+	dispose() {
+		this.clearPendingEmit();
+		this.listenerError = void 0;
+	}
+	emitThrottled() {
+		if (this.listener === void 0) return;
+		if (this.minIntervalMs === 0) {
+			this.emitNow();
+			return;
+		}
+		const now = Date.now();
+		if (this.lastEmitTime === null || now - this.lastEmitTime >= this.minIntervalMs) {
+			this.emitNow(now);
+			return;
+		}
+		if (this.pendingEmitTimer !== void 0) return;
+		const delay = Math.max(0, this.minIntervalMs - (now - this.lastEmitTime));
+		this.pendingEmitTimer = setTimeout(() => {
+			this.pendingEmitTimer = void 0;
+			try {
+				this.emitNow();
+			} catch (err) {
+				this.listenerError = err;
+			}
+		}, delay);
+		this.pendingEmitTimer.unref?.();
+	}
+	flushPendingEmit() {
+		if (this.pendingEmitTimer !== void 0) this.emitNow();
+	}
+	clearPendingEmit() {
+		if (this.pendingEmitTimer === void 0) return;
+		clearTimeout(this.pendingEmitTimer);
+		this.pendingEmitTimer = void 0;
+	}
+	emitNow(now = Date.now()) {
+		this.clearPendingEmit();
+		this.lastEmitTime = now;
 		this.emit();
+	}
+	throwPendingListenerError() {
+		if (this.listenerError === void 0) return;
+		const err = this.listenerError;
+		this.listenerError = void 0;
+		throw err;
 	}
 	/** Emit the current progress snapshot to the listener, if one is registered. */
 	emit() {
@@ -33732,12 +34360,11 @@ var ProgressTracker = class {
 		});
 	}
 };
-//#endregion
 
 
 //# sourceMappingURL=progress.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/types/download.js
-//#region src/types/download.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/types/download.js
+// src/types/download.ts
 /** HTTP response header names returned by B2 download endpoints. */
 var DownloadHeaderName = {
 	/** Header carrying the response content disposition. */
@@ -33794,13 +34421,12 @@ var DownloadClientUnauthorizedToReadMarker = {
 	/** Object Lock legal-hold metadata is hidden. */
 	FileLegalHold: DownloadHeaderName.FileLegalHold
 };
-//#endregion
 
 
 //# sourceMappingURL=download.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/types/encryption.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/types/encryption.js
 
-//#region src/types/encryption.ts
+// src/types/encryption.ts
 /** Named constants for the supported server-side encryption algorithms. */
 var EncryptionAlgorithm = { 
 /** AES with a 256-bit key. The only algorithm B2 currently supports. */
@@ -33941,6 +34567,16 @@ var EncryptionKey = class EncryptionKey {
 		this.customerKeyMd5 = customerKeyMd5;
 	}
 	/**
+	* Generates a random 32-byte (256-bit) SSE-C key.
+	*
+	* @returns A safely-wrapped EncryptionKey ready for upload/download.
+	*/
+	static async generate() {
+		const rawKey = /* @__PURE__ */ new Uint8Array(32);
+		getRandomValues(rawKey);
+		return EncryptionKey.fromBytes(rawKey);
+	}
+	/**
 	* Builds an EncryptionKey from a raw 32-byte (256-bit) key. Computes the
 	* required base64 MD5 digest internally.
 	*
@@ -33997,12 +34633,19 @@ var EncryptionKey = class EncryptionKey {
 		return this.toString();
 	}
 };
-//#endregion
+function getRandomValues(bytes) {
+	const cryptoLike = globalThis.crypto;
+	if (cryptoLike !== void 0) {
+		cryptoLike.getRandomValues(bytes);
+		return;
+	}
+	throw new Error("EncryptionKey.generate requires crypto.getRandomValues.");
+}
 
 
 //# sourceMappingURL=encryption.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/types/lock.js
-//#region src/types/lock.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/types/lock.js
+// src/types/lock.ts
 /**
 * Named constants for the file-level Object Lock retention mode.
 *
@@ -34034,12 +34677,11 @@ var LegalHoldValue = {
 	/** Remove the legal hold. */
 	Off: "off"
 };
-//#endregion
 
 
 //# sourceMappingURL=lock.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/util/normalize.js
-//#region src/util/normalize.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/util/normalize.js
+// src/util/normalize.ts
 /**
 * Wire-shape → SDK-shape normalization helpers.
 *
@@ -34108,14 +34750,13 @@ function normalizeFileVersionListSha1(resp) {
 		files: resp.files.map(normalizeFileVersionSha1)
 	};
 }
-//#endregion
 
 
 //# sourceMappingURL=normalize.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/streams/hash.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/streams/hash.js
 
 
-//#region src/streams/hash.ts
+// src/streams/hash.ts
 var nodeCreateHash;
 /**
 * Lazily loads `node:crypto` and caches the factory. Returns null in non-Node runtimes.
@@ -34144,24 +34785,20 @@ async function getNodeCreateHash() {
 	}
 	return nodeCreateHash;
 }
-/**
-* Incrementally computes SHA-1 hashes over streaming data.
-* Uses Node.js `crypto` when available, falling back to a dependency-free
-* incremental JavaScript implementation.
-*/
-var IncrementalSha1 = class {
+var IncrementalHash = class {
+	algorithm;
+	jsHash;
 	/** Total bytes fed into the hash so far. */
 	totalLength = 0;
 	/** Node.js hash instance, or null if using the JavaScript fallback. */
 	nodeHash = null;
-	/** Streaming JavaScript fallback used when Node crypto is unavailable. */
-	jsHash = new JsSha1Hasher();
 	/** Resolves once the crypto backend has been loaded. */
 	initPromise;
-	/** Creates a new IncrementalSha1 and lazily initializes the crypto backend. */
-	constructor() {
+	constructor(algorithm, jsHash) {
+		this.algorithm = algorithm;
+		this.jsHash = jsHash;
 		this.initPromise = getNodeCreateHash().then((factory) => {
-			if (factory) this.nodeHash = factory("sha1");
+			if (factory) this.nodeHash = factory(this.algorithm);
 		});
 	}
 	/**
@@ -34179,8 +34816,8 @@ var IncrementalSha1 = class {
 		this.totalLength += data.byteLength;
 	}
 	/**
-	* Finalize the hash and return the hex-encoded SHA-1 digest.
-	* @returns The lowercase hex-encoded SHA-1 digest of all data fed so far.
+	* Finalize the hash and return the hex-encoded digest.
+	* @returns The lowercase hex-encoded digest of all data fed so far.
 	*/
 	async digest() {
 		await this.initPromise;
@@ -34195,6 +34832,28 @@ var IncrementalSha1 = class {
 	*/
 	get bytesProcessed() {
 		return this.totalLength;
+	}
+};
+/**
+* Incrementally computes SHA-1 hashes over streaming data.
+* Uses Node.js `crypto` when available, falling back to a dependency-free
+* incremental JavaScript implementation.
+*/
+var IncrementalSha1 = class extends IncrementalHash {
+	/** Creates a new IncrementalSha1 and lazily initializes the crypto backend. */
+	constructor() {
+		super("sha1", new JsSha1Hasher());
+	}
+};
+/**
+* Incrementally computes SHA-256 hashes over streaming data.
+* Uses Node.js `crypto` when available, falling back to a dependency-free
+* incremental JavaScript implementation.
+*/
+var IncrementalSha256 = class extends IncrementalHash {
+	/** Creates a new IncrementalSha256 and lazily initializes the crypto backend. */
+	constructor() {
+		super("sha256", new JsSha256Hasher());
 	}
 };
 /* v8 ignore start -- JavaScript fallback path, exercised by browser-mode tests */
@@ -34304,6 +34963,210 @@ function rotateLeft(value, bits) {
 function wordToHex(word) {
 	return word.toString(16).padStart(8, "0");
 }
+var SHA256_INITIAL_STATE = [
+	1779033703,
+	3144134277,
+	1013904242,
+	2773480762,
+	1359893119,
+	2600822924,
+	528734635,
+	1541459225
+];
+var SHA256_K = [
+	1116352408,
+	1899447441,
+	3049323471,
+	3921009573,
+	961987163,
+	1508970993,
+	2453635748,
+	2870763221,
+	3624381080,
+	310598401,
+	607225278,
+	1426881987,
+	1925078388,
+	2162078206,
+	2614888103,
+	3248222580,
+	3835390401,
+	4022224774,
+	264347078,
+	604807628,
+	770255983,
+	1249150122,
+	1555081692,
+	1996064986,
+	2554220882,
+	2821834349,
+	2952996808,
+	3210313671,
+	3336571891,
+	3584528711,
+	113926993,
+	338241895,
+	666307205,
+	773529912,
+	1294757372,
+	1396182291,
+	1695183700,
+	1986661051,
+	2177026350,
+	2456956037,
+	2730485921,
+	2820302411,
+	3259730800,
+	3345764771,
+	3516065817,
+	3600352804,
+	4094571909,
+	275423344,
+	430227734,
+	506948616,
+	659060556,
+	883997877,
+	958139571,
+	1322822218,
+	1537002063,
+	1747873779,
+	1955562222,
+	2024104815,
+	2227730452,
+	2361852424,
+	2428436474,
+	2756734187,
+	3204031479,
+	3329325298
+];
+var JsSha256Hasher = class {
+	h0 = SHA256_INITIAL_STATE[0];
+	h1 = SHA256_INITIAL_STATE[1];
+	h2 = SHA256_INITIAL_STATE[2];
+	h3 = SHA256_INITIAL_STATE[3];
+	h4 = SHA256_INITIAL_STATE[4];
+	h5 = SHA256_INITIAL_STATE[5];
+	h6 = SHA256_INITIAL_STATE[6];
+	h7 = SHA256_INITIAL_STATE[7];
+	block = /* @__PURE__ */ new Uint8Array(64);
+	blockLength = 0;
+	bytesProcessed = 0;
+	digested = false;
+	words = /* @__PURE__ */ new Uint32Array(64);
+	update(data) {
+		if (this.digested) throw new Error("SHA-256 digest has already been finalized");
+		this.bytesProcessed += data.byteLength;
+		let offset = 0;
+		if (this.blockLength > 0) {
+			const toCopy = Math.min(64 - this.blockLength, data.byteLength);
+			this.block.set(data.subarray(0, toCopy), this.blockLength);
+			this.blockLength += toCopy;
+			offset = toCopy;
+			if (this.blockLength === 64) {
+				this.processBlock(this.block, 0);
+				this.blockLength = 0;
+			}
+		}
+		while (offset + 64 <= data.byteLength) {
+			this.processBlock(data, offset);
+			offset += 64;
+		}
+		if (offset < data.byteLength) {
+			this.block.set(data.subarray(offset), 0);
+			this.blockLength = data.byteLength - offset;
+		}
+	}
+	digest() {
+		if (this.digested) throw new Error("SHA-256 digest has already been finalized");
+		this.digested = true;
+		const bitLengthHigh = Math.floor(this.bytesProcessed / 536870912);
+		const bitLengthLow = this.bytesProcessed << 3 >>> 0;
+		this.block[this.blockLength] = 128;
+		this.blockLength++;
+		if (this.blockLength > 56) {
+			this.block.fill(0, this.blockLength, 64);
+			this.processBlock(this.block, 0);
+			this.blockLength = 0;
+		}
+		this.block.fill(0, this.blockLength, 56);
+		writeUint32(this.block, 56, bitLengthHigh);
+		writeUint32(this.block, 60, bitLengthLow);
+		this.processBlock(this.block, 0);
+		return [
+			this.h0,
+			this.h1,
+			this.h2,
+			this.h3,
+			this.h4,
+			this.h5,
+			this.h6,
+			this.h7
+		].map(wordToHex).join("");
+	}
+	processBlock(block, offset) {
+		const words = this.words;
+		for (let i = 0; i < 16; i++) {
+			const j = offset + i * 4;
+			words[i] = (block[j] ?? 0) << 24 | (block[j + 1] ?? 0) << 16 | (block[j + 2] ?? 0) << 8 | (block[j + 3] ?? 0);
+		}
+		for (let i = 16; i < 64; i++) words[i] = smallSigma1(words[i - 2] ?? 0) + (words[i - 7] ?? 0) + smallSigma0(words[i - 15] ?? 0) + (words[i - 16] ?? 0) >>> 0;
+		let a = this.h0;
+		let b = this.h1;
+		let c = this.h2;
+		let d = this.h3;
+		let e = this.h4;
+		let f = this.h5;
+		let g = this.h6;
+		let h = this.h7;
+		for (let i = 0; i < 64; i++) {
+			const t1 = h + bigSigma1(e) + sha256Choose(e, f, g) + (SHA256_K[i] ?? 0) + (words[i] ?? 0) >>> 0;
+			const t2 = bigSigma0(a) + sha256Majority(a, b, c) >>> 0;
+			h = g;
+			g = f;
+			f = e;
+			e = d + t1 >>> 0;
+			d = c;
+			c = b;
+			b = a;
+			a = t1 + t2 >>> 0;
+		}
+		this.h0 = this.h0 + a >>> 0;
+		this.h1 = this.h1 + b >>> 0;
+		this.h2 = this.h2 + c >>> 0;
+		this.h3 = this.h3 + d >>> 0;
+		this.h4 = this.h4 + e >>> 0;
+		this.h5 = this.h5 + f >>> 0;
+		this.h6 = this.h6 + g >>> 0;
+		this.h7 = this.h7 + h >>> 0;
+	}
+};
+function writeUint32(block, offset, value) {
+	block[offset] = value >>> 24 & 255;
+	block[offset + 1] = value >>> 16 & 255;
+	block[offset + 2] = value >>> 8 & 255;
+	block[offset + 3] = value & 255;
+}
+function rotateRight(value, bits) {
+	return (value >>> bits | value << 32 - bits) >>> 0;
+}
+function smallSigma0(value) {
+	return rotateRight(value, 7) ^ rotateRight(value, 18) ^ value >>> 3;
+}
+function smallSigma1(value) {
+	return rotateRight(value, 17) ^ rotateRight(value, 19) ^ value >>> 10;
+}
+function bigSigma0(value) {
+	return rotateRight(value, 2) ^ rotateRight(value, 13) ^ rotateRight(value, 22);
+}
+function bigSigma1(value) {
+	return rotateRight(value, 6) ^ rotateRight(value, 11) ^ rotateRight(value, 25);
+}
+function sha256Choose(x, y, z) {
+	return x & y ^ ~x & z;
+}
+function sha256Majority(x, y, z) {
+	return x & y ^ x & z ^ y & z;
+}
 /* v8 ignore stop */
 /**
 * Compute the SHA-1 hex digest of a complete byte array in one shot.
@@ -34323,12 +35186,20 @@ async function sha1Hex(data) {
 	return hexEncode(new Uint8Array(hashBuffer));
 	/* v8 ignore stop */
 }
-//#endregion
+/**
+* Compute the SHA-256 hex digest of a complete byte array in one shot.
+* @param data - The byte array to hash.
+*
+* @returns The lowercase hex-encoded SHA-256 digest of the input.
+*/
+async function sha256Hex(data) {
+	return sha256Hex$1(data);
+}
 
 
 //# sourceMappingURL=hash.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/util/sha1.js
-//#region src/util/sha1.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/util/sha1.js
+// src/util/sha1.ts
 var sha1HexPattern = /^[0-9a-f]{40}$/i;
 /**
 * Returns whether a value is a verifiable 40-character hexadecimal SHA-1 digest.
@@ -34350,15 +35221,14 @@ function isVerifiableSha1(sha1) {
 function normalizeVerifiableSha1(sha1) {
 	return isVerifiableSha1(sha1) ? sha1.toLowerCase() : null;
 }
-//#endregion
 
 
 //# sourceMappingURL=sha1.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/download/checksum.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/download/checksum.js
 
 
 
-//#region src/download/checksum.ts
+// src/download/checksum.ts
 /**
 * Client-side checksum helpers for download streams.
 *
@@ -34442,11 +35312,10 @@ function verifyDownloadStream(body, expectedSha1) {
 function formatSha1ForMessage(sha1) {
 	return sha1 === null ? "missing or unverifiable" : sha1.toLowerCase();
 }
-//#endregion
 
 
 //# sourceMappingURL=checksum.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/download/single.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/download/single.js
 
 
 
@@ -34456,7 +35325,7 @@ function formatSha1ForMessage(sha1) {
 
 
 
-//#region src/download/single.ts
+// src/download/single.ts
 /**
 * Downloads a file by its unique ID in a single HTTP request.
 *
@@ -34603,12 +35472,11 @@ function emptyStream() {
 * @returns A stream wrapped for checksum verification and progress reporting.
 */
 function prepareDownloadBody(body, headers, options) {
-	return instrumentProgress(options.method !== "HEAD" && options.range === void 0 ? verifyDownloadStream(body, headers.contentSha1) : body, headers.contentLength, options.onProgress);
+	return instrumentProgress(options.method !== "HEAD" && options.range === void 0 ? verifyDownloadStream(body, headers.contentSha1) : body, headers.contentLength, options.onProgress, options.progressIntervalMillis);
 }
 /**
-* Wraps a body stream with a `TransformStream` that increments a
-* {@link ProgressTracker} for each chunk and reports `partsCompleted: 1`
-* when the stream finishes.
+* Wraps a body stream so the SDK increments a {@link ProgressTracker} for
+* each chunk and reports `partsCompleted: 1` when the stream finishes.
 *
 * When `listener` is undefined the function short-circuits and returns
 * the original stream, so unobserved downloads pay no overhead.
@@ -34616,22 +35484,48 @@ function prepareDownloadBody(body, headers, options) {
 * @param body - The download response body to wrap.
 * @param totalBytes - Expected total bytes (response `Content-Length`).
 * @param listener - Caller-supplied progress callback, or undefined.
+* @param progressIntervalMillis - Optional byte-progress throttle interval.
 *
 * @returns A stream that emits the same bytes and reports progress.
 */
-function instrumentProgress(body, totalBytes, listener) {
+function instrumentProgress(body, totalBytes, listener, progressIntervalMillis) {
 	if (listener === void 0) return body;
-	const tracker = new ProgressTracker(listener, totalBytes, 1);
-	const transform = new TransformStream({
-		transform(chunk, controller) {
-			tracker.addBytes(chunk.byteLength);
-			controller.enqueue(chunk);
+	const tracker = new ProgressTracker(listener, totalBytes, 1, { ...progressIntervalMillis !== void 0 ? { minIntervalMs: progressIntervalMillis } : {} });
+	const reader = body.getReader();
+	let released = false;
+	function releaseReader() {
+		if (released) return;
+		released = true;
+		reader.releaseLock();
+	}
+	return new ReadableStream({
+		async pull(controller) {
+			try {
+				const { done, value } = await reader.read();
+				if (done) {
+					tracker.completePart();
+					tracker.dispose();
+					releaseReader();
+					controller.close();
+					return;
+				}
+				tracker.addBytes(value.byteLength);
+				controller.enqueue(value);
+			} catch (err) {
+				tracker.dispose();
+				releaseReader();
+				throw err;
+			}
 		},
-		flush() {
-			tracker.completePart();
+		async cancel(reason) {
+			tracker.dispose();
+			try {
+				await reader.cancel(reason);
+			} finally {
+				releaseReader();
+			}
 		}
 	});
-	return body.pipeThrough(transform);
 }
 /**
 * Extracts B2-specific download headers into a structured object.
@@ -34783,12 +35677,11 @@ function parseClientUnauthorizedToRead(headers, headerParseIssues) {
 function isDownloadClientUnauthorizedToReadMarker(headerName) {
 	return Object.values(DownloadClientUnauthorizedToReadMarker).includes(headerName);
 }
-//#endregion
 
 
 //# sourceMappingURL=single.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/internal/upload-retry-options.js
-//#region src/internal/upload-retry-options.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/internal/upload-retry-options.js
+// src/internal/upload-retry-options.ts
 /**
 * Merges client upload retry defaults with a per-call override.
 * @param defaults - Resolved client upload retry defaults.
@@ -34805,15 +35698,395 @@ function mergeUploadRetryOptions(defaults, override) {
 		...override
 	};
 }
-//#endregion
 
 
 //# sourceMappingURL=upload-retry-options.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/streams/source.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/http/retry.js
+// src/http/retry.ts
+/** Default retry settings: 5 retries, 1s initial delay, 64s max delay, 15 minute timeout. */
+var DEFAULT_RETRY_OPTIONS = {
+	maxRetries: 5,
+	maxRetryDelayMs: 64e3,
+	initialRetryDelayMs: 1e3,
+	requestTimeoutMs: 9e5
+};
+/**
+* Computes the delay before the next retry using exponential backoff with jitter.
+* If a `Retry-After` value is provided by the server, it takes precedence over
+* the calculated backoff (still capped at {@link RetryOptions.maxRetryDelayMs}).
+*
+* @param attempt - Zero-based retry attempt index.
+* @param options - Retry configuration with delay bounds.
+* @param retryAfter - Server-provided retry delay in seconds, if any.
+*
+* @returns The delay in milliseconds before the next retry attempt.
+*/
+function computeBackoff(attempt, options, retryAfter) {
+	if (retryAfter !== void 0 && retryAfter > 0) return Math.min(retryAfter * 1e3, options.maxRetryDelayMs);
+	const base = options.initialRetryDelayMs * 2 ** attempt;
+	const jitter = Math.random() * base * .5;
+	return Math.min(base + jitter, options.maxRetryDelayMs);
+}
+/**
+* Returns a promise that resolves after the given delay. Supports cancellation
+* via an optional AbortSignal.
+*
+* @param ms - Delay in milliseconds.
+* @param signal - Optional abort signal to cancel the sleep early.
+*
+* @returns A promise that resolves when the delay elapses or rejects if aborted.
+*/
+function sleep(ms, signal) {
+	return new Promise((resolve, reject) => {
+		if (signal?.aborted) {
+			reject(signal.reason ?? new DOMException("Aborted", "AbortError"));
+			return;
+		}
+		const timer = setTimeout(resolve, ms);
+		signal?.addEventListener("abort", () => {
+			clearTimeout(timer);
+			reject(signal.reason ?? new DOMException("Aborted", "AbortError"));
+		}, { once: true });
+	});
+}
+
+
+//# sourceMappingURL=retry.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/streams/collect.js
+// src/streams/collect.ts
+/**
+* Drain a `ReadableStream<Uint8Array>` into a single contiguous
+* `Uint8Array`. Releases the reader lock on both the happy and error
+* paths so the underlying stream can propagate close / error events to
+* the upstream producer.
+*
+* Used by both `createParallelDownloadStream` (per-range fetch) and
+* `StreamSource.toArrayBuffer` (whole-source materialisation). The two
+* code paths previously hand-rolled the same accumulate-then-concat
+* loop; consolidating here removes ~25 duplicated lines and a class of
+* lock-leak bugs.
+*
+* @param stream - Readable stream to consume. Will be fully drained.
+* @param options - Optional abort signal used to stop a pending read.
+*
+* @returns A new `Uint8Array` containing every byte the stream produced.
+*/
+async function collect_collectStream(stream, options = {}) {
+	const reader = stream.getReader();
+	try {
+		const chunks = [];
+		let total = 0;
+		while (true) {
+			const { done, value } = await readStreamChunkWithSignal(reader, options.signal);
+			if (done) break;
+			chunks.push(value);
+			total += value.byteLength;
+		}
+		const result = new Uint8Array(total);
+		let offset = 0;
+		for (const chunk of chunks) {
+			result.set(chunk, offset);
+			offset += chunk.byteLength;
+		}
+		return result;
+	} finally {
+		reader.releaseLock();
+	}
+}
+/**
+* Reads one chunk and rejects when the supplied signal aborts.
+* @param reader - Stream reader to read from.
+* @param signal - Optional abort signal that cancels the read.
+*
+* @returns The next stream read result.
+*
+* @internal
+*/
+async function readStreamChunkWithSignal(reader, signal) {
+	if (signal === void 0) return reader.read();
+	signal.throwIfAborted();
+	let removeAbortListener;
+	const abortPromise = new Promise((_, reject) => {
+		const onAbort = () => {
+			const reason = collect_abortReason(signal);
+			reject(reason);
+			reader.cancel(reason).catch(() => {});
+		};
+		signal.addEventListener("abort", onAbort, { once: true });
+		removeAbortListener = () => signal.removeEventListener("abort", onAbort);
+	});
+	try {
+		return await Promise.race([reader.read(), abortPromise]);
+	} finally {
+		removeAbortListener?.();
+	}
+}
+function collect_abortReason(signal) {
+	return signal.reason ?? new DOMException("The operation was aborted.", "AbortError");
+}
+
+
+//# sourceMappingURL=collect.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/download/parallel.js
 
 
 
-//#region src/streams/source.ts
+
+
+
+
+
+
+
+
+// src/download/parallel.ts
+/**
+* Creates a readable stream that downloads a file using parallel byte-range requests.
+*
+* The file is split into fixed-size ranges fetched in a **sliding
+* window** keyed off the consumer's read pace. The window size is
+* `concurrency * 2`: up to `concurrency` ranges are in flight at once,
+* plus up to `concurrency` completed-but-not-yet-emitted ranges buffered
+* ahead of the read head. New fetches kick off only when the consumer
+* reads a chunk, so a slow downstream pipe (e.g. a saturated network
+* sink or a `pipeTo` consumer that drains slowly) backpressures into
+* the SDK and bounds peak memory to `(concurrency * 2) * rangeSize`.
+*
+* The previous eager implementation scheduled every range into
+* `Promise.all` up front; a slow head-of-line range could hold the
+* entire file in memory while later ranges finished and waited.
+*
+* @param raw - Low-level B2 API client.
+* @param accountInfo - Authorized account state.
+* @param options - Parallel download parameters (file ID, size, concurrency).
+*
+* @returns A `ReadableStream` that yields file bytes in order.
+*/
+function createParallelDownloadStream(raw, accountInfo, options) {
+	const rangeSize = options.rangeSize ?? 10485760;
+	const concurrency = options.concurrency ?? 4;
+	const totalSize = options.totalSize;
+	const serverSideEncryption = options.serverSideEncryption !== void 0 ? redactSseCKeyMaterial(options.serverSideEncryption, { label: "SseCDownloadKey" }) : void 0;
+	const retryOptions = {
+		...DEFAULT_RETRY_OPTIONS,
+		maxRetries: options.maxRetries ?? 0
+	};
+	const internalAbort = new AbortController();
+	const abort = internalAbort.signal;
+	let removeCallerAbortListener;
+	if (options.signal !== void 0) {
+		if (options.signal.aborted) internalAbort.abort(options.signal.reason);
+		else {
+			const callerSignal = options.signal;
+			const abortFromCaller = () => internalAbort.abort(callerSignal.reason);
+			callerSignal.addEventListener("abort", abortFromCaller, { once: true });
+			removeCallerAbortListener = () => callerSignal.removeEventListener("abort", abortFromCaller);
+		}
+	}
+	const ranges = planRanges(totalSize, rangeSize);
+	const windowSize = concurrency * 2;
+	const inflight = /* @__PURE__ */ new Map();
+	const buffer = /* @__PURE__ */ new Map();
+	let assembledSha1 = null;
+	let nextToSchedule = 0;
+	let nextToEmit = 0;
+	let expectedSha1;
+	let firstError = null;
+	function abortInflight(reason) {
+		if (!abort.aborted) internalAbort.abort(reason);
+	}
+	function cleanupCallerAbortListener() {
+		removeCallerAbortListener?.();
+		removeCallerAbortListener = void 0;
+	}
+	function scheduleNext() {
+		while (firstError === null && abort?.aborted !== true && nextToSchedule < ranges.length && inflight.size + buffer.size < windowSize) {
+			const range = ranges[nextToSchedule];
+			if (range === void 0) break;
+			const idx = nextToSchedule;
+			nextToSchedule++;
+			const task = (async () => {
+				try {
+					const result = await fetchRangeWithRetry({
+						raw,
+						accountInfo,
+						fileId: options.fileId,
+						start: range.start,
+						end: range.end,
+						totalSize,
+						serverSideEncryption,
+						retryOptions,
+						signal: abort
+					});
+					buffer.set(idx, result);
+				} catch (err) {
+					if (firstError === null) {
+						firstError = err;
+						abortInflight(err);
+					}
+				} finally {
+					inflight.delete(idx);
+				}
+			})();
+			inflight.set(idx, task);
+		}
+	}
+	return new ReadableStream({
+		start(controller) {
+			try {
+				abort?.throwIfAborted();
+				scheduleNext();
+			} catch (err) {
+				cleanupCallerAbortListener();
+				controller.error(err);
+			}
+		},
+		async pull(controller) {
+			try {
+				while (!buffer.has(nextToEmit)) {
+					abort?.throwIfAborted();
+					if (firstError !== null) throw firstError;
+					if (inflight.size === 0) {
+						cleanupCallerAbortListener();
+						controller.close();
+						return;
+					}
+					await Promise.race(inflight.values());
+				}
+				const result = buffer.get(nextToEmit);
+				if (result !== void 0) {
+					buffer.delete(nextToEmit);
+					nextToEmit++;
+					const rangeSha1 = normalizeVerifiableSha1(result.contentSha1);
+					if (expectedSha1 === void 0) expectedSha1 = rangeSha1;
+					else assertDownloadSha1HeaderAgreement(expectedSha1, rangeSha1);
+					if (expectedSha1 !== null) {
+						assembledSha1 ??= new IncrementalSha1();
+						await assembledSha1.update(result.data);
+					}
+					controller.enqueue(result.data);
+				}
+				scheduleNext();
+				if (nextToEmit >= ranges.length && buffer.size === 0 && inflight.size === 0 && firstError === null) {
+					if (expectedSha1 !== void 0 && expectedSha1 !== null && assembledSha1 !== null) assertDownloadSha1(expectedSha1, await assembledSha1.digest());
+					cleanupCallerAbortListener();
+					controller.close();
+				}
+			} catch (err) {
+				abortInflight(err);
+				cleanupCallerAbortListener();
+				controller.error(err);
+			}
+		},
+		cancel(reason) {
+			abortInflight(reason);
+			cleanupCallerAbortListener();
+			buffer.clear();
+		}
+	});
+}
+/**
+* Fetches a single byte range with bounded retry on transient failures.
+* @param params - Range request parameters, retry settings, and cancellation.
+*
+* @returns The range's bytes, or throws after exhausting all retry attempts.
+*/
+async function fetchRangeWithRetry(params) {
+	const { raw, accountInfo, fileId, start, end, totalSize, serverSideEncryption, retryOptions, signal } = params;
+	let lastError;
+	for (let attempt = 0; attempt <= retryOptions.maxRetries; attempt++) {
+		if (attempt > 0) {
+			const retryAfter = lastError instanceof B2Error && lastError.retryAfter !== void 0 ? lastError.retryAfter : void 0;
+			const delay = computeBackoff(attempt - 1, retryOptions, retryAfter);
+			await sleep(delay, signal);
+		}
+		try {
+			signal?.throwIfAborted();
+			const resp = await raw.downloadFileById(accountInfo.getDownloadUrl(), accountInfo.getAuthToken(), fileId, {
+				range: byteRangeHeader(start, end),
+				...serverSideEncryption !== void 0 ? { serverSideEncryption } : {},
+				...signal !== void 0 ? { signal } : {}
+			});
+			if (resp.status < 200 || resp.status >= 300) throw await classifyDownloadResponseError(resp);
+			if (!resp.body) throw new Error("Download chunk has no body");
+			const data = await collect_collectStream(resp.body);
+			validateRangeResponse(resp, start, end, totalSize, data.byteLength);
+			return {
+				data,
+				contentSha1: normalizeSha1(resp.headers.get("X-Bz-Content-Sha1"))
+			};
+		} catch (err) {
+			lastError = err;
+			if (signal?.aborted) throw err;
+			if (err instanceof DOMException && err.name === "AbortError") throw err;
+			if (!isRetryableRangeError(err) || attempt === retryOptions.maxRetries) throw err;
+		}
+	}
+	throw lastError instanceof Error ? lastError : /* @__PURE__ */ new Error("Range download failed after retries");
+}
+var RangeValidationError = class extends Error {
+	retryable = false;
+	constructor(message) {
+		super(message);
+		this.name = "RangeValidationError";
+	}
+};
+function validateRangeResponse(response, start, end, totalSize, byteLength) {
+	const expectedLength = end - start + 1;
+	if (response.status !== 206) throw new RangeValidationError(`Expected HTTP 206 Partial Content for range ${start}-${end}, got ${response.status}`);
+	const contentRange = response.headers.get("Content-Range");
+	if (contentRange === null) throw new RangeValidationError(`Missing Content-Range for range ${start}-${end}`);
+	const match = contentRange.match(/^bytes (\d+)-(\d+)\/(\d+|\*)$/);
+	if (match === null) throw new RangeValidationError(`Invalid Content-Range for range ${start}-${end}: ${contentRange}`);
+	const actualStart = Number.parseInt(match[1] ?? "", 10);
+	const actualEnd = Number.parseInt(match[2] ?? "", 10);
+	const actualTotal = match[3] ?? "";
+	if (actualStart !== start || actualEnd !== end) throw new RangeValidationError(`Content-Range ${contentRange} does not match requested range ${start}-${end}`);
+	if (actualTotal === "*") throw new RangeValidationError(`Content-Range ${contentRange} does not include total size`);
+	if (Number.parseInt(actualTotal, 10) !== totalSize) throw new RangeValidationError(`Content-Range ${contentRange} does not match expected total size ${totalSize}`);
+	if (byteLength !== expectedLength) throw new RangeValidationError(`Expected ${expectedLength} bytes for range ${start}-${end}, got ${byteLength}`);
+}
+async function classifyDownloadResponseError(response) {
+	let errorBody = {
+		status: response.status,
+		code: "internal_error",
+		message: `HTTP ${response.status}`
+	};
+	if (response.body !== null) {
+		const bytes = await collect_collectStream(response.body);
+		try {
+			const parsed = JSON.parse(utf8Decoder.decode(bytes));
+			errorBody = {
+				status: response.status,
+				code: parsed.code ?? "internal_error",
+				message: parsed.message ?? `HTTP ${response.status}`
+			};
+		} catch {}
+	}
+	const retryAfterHeader = response.headers.get("Retry-After");
+	const retryAfter = retryAfterHeader !== null ? Number.parseInt(retryAfterHeader, 10) : void 0;
+	const requestId = response.headers.get("X-Bz-Request-Id") ?? void 0;
+	return classifyError(errorBody, {
+		...retryAfter !== void 0 ? { retryAfter } : {},
+		...requestId !== void 0 ? { requestId } : {}
+	});
+}
+function isRetryableRangeError(err) {
+	if (err instanceof B2Error || err instanceof NetworkError) return err.retryable;
+	if (hasRetryableFlag(err)) return err.retryable;
+	return err instanceof TypeError;
+}
+function hasRetryableFlag(err) {
+	return typeof err === "object" && err !== null && "retryable" in err && typeof err.retryable === "boolean";
+}
+
+
+//# sourceMappingURL=parallel.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/streams/source.js
+
+
+
+// src/streams/source.ts
 var READABLE_STREAM_SIZE_REQUIRED_ERROR = "size is required when using a ReadableStream as input.";
 var FORWARD_ONLY_SIZE_REQUIRED_ERROR = "size is required when using a forward-only content source as input.";
 var STREAM_SOURCE_ENDED_EARLY_ERROR = "StreamSource ended before the advertised byte count.";
@@ -35125,18 +36398,13 @@ function toContentSource(input, size) {
 	}
 	throw new TypeError("Unsupported content source input.");
 }
-//#endregion
 
 
 //# sourceMappingURL=source.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/types/bucket.js
-//#region src/types/bucket.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/types/bucket.js
+// src/types/bucket.ts
 /**
-* Named constants for the bucket access level.
-*
-* The {@link BucketType} type alias is derived from the values of this
-* object, so the const is the single source of truth: adding a key here
-* automatically widens the type union.
+* Named constants for bucket types accepted by create/update bucket requests.
 *
 * @example
 * ```ts
@@ -35153,6 +36421,34 @@ var BucketType = {
 	/** B2-restricted bucket (e.g., for S3-compatible workflows). */
 	Restricted: "restricted"
 };
+/** Named constants for documented bucket response types known to the SDK. */
+var KnownBucketResponseType = {
+	...BucketType,
+	/** Response-only bucket type for buckets shared with the account. */
+	Shared: "shared"
+};
+/**
+* Named constants for option flags returned on buckets and application keys.
+*
+* B2 currently documents only the S3-compatible API option.
+*/
+var BucketKeyOption = { 
+/** Enables the S3-compatible API surface for the bucket or key. */
+S3: "s3" };
+/** Minimum UTF-8 byte length for each bucketInfo key. */
+var BUCKET_INFO_KEY_MIN_BYTES = 1;
+/** Maximum UTF-8 byte length for each bucketInfo key. */
+var BUCKET_INFO_KEY_MAX_BYTES = 50;
+/** Maximum aggregate UTF-8 byte length of all bucketInfo values. */
+var BUCKET_INFO_VALUES_MAX_BYTES = 1e4;
+/** Reserved bucketInfo key prefix used by Backblaze. */
+var BUCKET_INFO_RESERVED_PREFIX = "b2-";
+/**
+* BucketInfo keys must match this regular-expression source. B2 accepts
+* letters, digits, and these characters: `. _ ~ ! # $ % ^ & * ' | + -` plus the
+* backtick.
+*/
+var BUCKET_INFO_KEY_PATTERN = "^[A-Za-z0-9._`~!#$%^&*'|+-]+$";
 /**
 * Named constants for the B2 + S3 operations a CORS rule can permit.
 *
@@ -35179,17 +36475,48 @@ var CorsOperation = {
 	B2UploadFile: "b2_upload_file",
 	/** Native B2 multipart-part upload. */
 	B2UploadPart: "b2_upload_part",
-	/** S3-compatible DELETE. */
-	S3Delete: "s3_delete",
 	/** S3-compatible GET. */
 	S3Get: "s3_get",
-	/** S3-compatible HEAD. */
-	S3Head: "s3_head",
-	/** S3-compatible POST. */
+	/**
+	* S3-compatible POST.
+	*
+	* @deprecated B2 bucket CORS rules do not accept `s3_post`. This member is
+	* preserved so existing imports continue to compile. Use one of
+	* {@link CORS_ALLOWED_OPERATIONS} for newly validated bucket CORS rules.
+	*/
 	S3Post: "s3_post",
 	/** S3-compatible PUT. */
-	S3Put: "s3_put"
+	S3Put: "s3_put",
+	/** S3-compatible HEAD. */
+	S3Head: "s3_head",
+	/** S3-compatible DELETE. */
+	S3Delete: "s3_delete"
 };
+/** All CORS operations accepted by B2 bucket CORS rules. */
+var CORS_ALLOWED_OPERATIONS = [
+	CorsOperation.B2DownloadFileByName,
+	CorsOperation.B2DownloadFileById,
+	CorsOperation.B2UploadFile,
+	CorsOperation.B2UploadPart,
+	CorsOperation.S3Get,
+	CorsOperation.S3Put,
+	CorsOperation.S3Head,
+	CorsOperation.S3Delete
+];
+/** Maximum number of CORS rules allowed on a bucket. */
+var CORS_RULES_MAX_COUNT = 100;
+/** Minimum character length for a CORS rule name. */
+var CORS_RULE_NAME_MIN_LENGTH = 6;
+/** Maximum character length for a CORS rule name. */
+var CORS_RULE_NAME_MAX_LENGTH = 63;
+/** CORS rule names must match this regular-expression source. */
+var CORS_RULE_NAME_PATTERN = "^[A-Za-z0-9-]+$";
+/** Reserved CORS rule-name prefix used by Backblaze. */
+var CORS_RULE_NAME_RESERVED_PREFIX = "b2-";
+/** Exclusive UTF-8 byte-size ceiling for each CORS rule definition. */
+var CORS_RULE_MAX_BYTES = 1e3;
+/** Maximum accepted CORS preflight cache duration in seconds. */
+var CORS_MAX_AGE_SECONDS_MAX = 86400;
 /**
 * Named constants for the bucket-level Object Lock retention mode.
 *
@@ -35204,16 +36531,15 @@ var BucketRetentionMode = {
 	/** No default retention is applied to new uploads. */
 	None: "none"
 };
-//#endregion
 
 
 //# sourceMappingURL=bucket.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/resume.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/resume.js
 
 
 
 
-//#region src/upload/resume.ts
+// src/upload/resume.ts
 /** Compatibility-only file-info key read from legacy unfinished uploads; new uploads do not write it. */
 var RESUME_SOURCE_SIZE_INFO_KEY = "b2_sdk_resume_source_size";
 /** Compatibility-only file-info key read from legacy unfinished uploads; new uploads do not write it. */
@@ -35360,11 +36686,13 @@ function candidateMetadataRejectReason(candidate, fileName, criteria) {
 	if (criteria.contentType === "b2/x-auto" && criteria.resumeFileId === void 0 && candidate.contentType !== "b2/x-auto") return "content-type-mismatch";
 	if (criteria.contentType !== "b2/x-auto" && candidate.contentType !== criteria.contentType) return "content-type-mismatch";
 	const candidateInfo = splitResumeFileInfo(candidate.fileInfo ?? {});
-	if (!recordEquals(candidateInfo.fileInfo, criteria.fileInfo)) return "file-info-mismatch";
+	const criteriaInfo = splitResumeFileInfo(criteria.fileInfo);
+	if (candidateInfo.largeFileSha1 !== void 0 && criteriaInfo.largeFileSha1 !== void 0 && candidateInfo.largeFileSha1 !== criteriaInfo.largeFileSha1) return "file-info-mismatch";
+	if (!recordEquals(candidateInfo.fileInfo, criteriaInfo.fileInfo)) return "file-info-mismatch";
 	if (candidateInfo.sourceSize !== void 0 && candidateInfo.sourceSize !== String(criteria.sourceSize)) return "source-size-mismatch";
 	if (candidateInfo.partSize !== void 0 && candidateInfo.partSize !== String(criteria.partSize)) return "part-size-mismatch";
 	if (criteria.customUploadTimestamp !== void 0 && candidate.uploadTimestamp !== criteria.customUploadTimestamp) return "upload-timestamp-mismatch";
-	const encryptionRejectReason = serverSideEncryptionRejectReason(candidate.serverSideEncryption, criteria.serverSideEncryption);
+	const encryptionRejectReason = serverSideEncryptionRejectReason(candidate.serverSideEncryption, criteria.serverSideEncryption, criteria.defaultServerSideEncryptionUnreadable === true);
 	if (encryptionRejectReason !== null) return encryptionRejectReason;
 	if (!fileRetentionMatches(candidate.fileRetention, criteria.fileRetention, criteria.defaultFileRetention, criteria.defaultFileRetentionUnreadable === true, candidate.uploadTimestamp)) return "retention-mismatch";
 	if (!legalHoldMatches(candidate.legalHold, criteria.legalHold)) return "legal-hold-mismatch";
@@ -35408,19 +36736,22 @@ function splitResumeFileInfo(fileInfo) {
 	const userFileInfo = Object.create(null);
 	let sourceSize;
 	let partSize;
+	let largeFileSha1;
 	for (const [key, value] of Object.entries(fileInfo)) if (key === "b2_sdk_resume_source_size") sourceSize = value;
 	else if (key === "b2_sdk_resume_part_size") partSize = value;
+	else if (key === "large_file_sha1") largeFileSha1 = value;
 	else userFileInfo[key] = value;
 	return {
 		fileInfo: userFileInfo,
 		...sourceSize !== void 0 ? { sourceSize } : {},
-		...partSize !== void 0 ? { partSize } : {}
+		...partSize !== void 0 ? { partSize } : {},
+		...largeFileSha1 !== void 0 ? { largeFileSha1 } : {}
 	};
 }
 function fileRetentionMatches(candidate, expected, defaultExpected, defaultUnreadable, uploadTimestamp) {
 	if (expected === void 0 && defaultUnreadable) return false;
 	if (expected === void 0 && defaultExpected !== void 0) {
-		if (defaultExpected.mode === BucketRetentionMode.None) {
+		if (defaultExpected.mode === null || defaultExpected.mode === BucketRetentionMode.None) {
 			if (candidate === void 0) return true;
 			if (!candidate.isClientAuthorizedToRead) return false;
 			return fileRetentionValueEquals(candidate.value, null);
@@ -35508,8 +36839,9 @@ function resumeDiscoveryTimeoutReason(timeoutMs) {
 	error.name = "TimeoutError";
 	return error;
 }
-function serverSideEncryptionRejectReason(candidate, expected) {
+function serverSideEncryptionRejectReason(candidate, expected, defaultUnreadable) {
 	if (expected?.mode === EncryptionMode.SseC) return "sse-c-unsupported";
+	if (expected === void 0 && defaultUnreadable) return "encryption-mismatch";
 	const actual = normalizeEncryption(candidate);
 	if (expected === void 0) {
 		if (candidate === void 0) return null;
@@ -35537,18 +36869,19 @@ function normalizeEncryption(encryption) {
 function assertAdvancingPartCursor(fileId, previous, next) {
 	if (!Number.isInteger(next) || next < 1 || previous !== void 0 && next <= previous) throw new Error(`uploadLargeFile: listParts returned a non-advancing nextPartNumber for ${fileId}; aborting resume.`);
 }
-//#endregion
 
 
 //# sourceMappingURL=resume.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/retry.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/retry.js
 
 
-//#region src/upload/retry.ts
+
+// src/upload/retry.ts
 var freshUrlRetryOverride = { maxRetries: 0 };
 /**
-* Resolves the public default for `retryResponseBodyFailures`. Callers must
-* opt into replaying ambiguous upload POST failures for every upload mode.
+* Resolves the public default for `retryResponseBodyFailures`. Replaying an
+* unreadable success response body is opt-in for every upload mode; upload
+* POST connection failures retry by default with a fresh URL.
 *
 * @param value - Caller-provided override, if any.
 *
@@ -35556,6 +36889,18 @@ var freshUrlRetryOverride = { maxRetries: 0 };
 */
 function resolveRetryResponseBodyFailures(value) {
 	return value ?? false;
+}
+/**
+* Resolves the public default for `retryUploadConnectionFaults`. Connection
+* faults retry by default; false disables only single-file POST connection
+* retries, leaving multipart and upload-URL acquisition retries unchanged.
+*
+* @param value - Caller-provided override, if any.
+*
+* @returns The boolean value passed to the upload retry helper.
+*/
+function resolveRetryUploadConnectionFaults(value) {
+	return value ?? true;
 }
 /**
 * Fetches a small-file upload URL, bypassing the pool.
@@ -35597,6 +36942,9 @@ async function fetchFreshPartUploadUrl(raw, accountInfo, fileId, signal) {
 		authorizationToken: resp.authorizationToken
 	};
 }
+function uploadPartEncryption(encryption) {
+	return encryption?.mode === EncryptionMode.SseC ? encryption : void 0;
+}
 /**
 * Uploads one multipart part with fresh-URL retry.
 *
@@ -35615,32 +36963,33 @@ function uploadPartWithFreshUrl(raw, accountInfo, fileId, options) {
 		signal: options.signal,
 		onUploadRetry: options.onUploadRetry,
 		retryResponseBodyFailures: options.retryResponseBodyFailures,
+		retryUploadConnectionFaults: options.retryUploadConnectionFaults,
 		checkout: () => accountInfo.checkoutPartUploadUrl(fileId),
 		fetchFresh: () => fetchFreshPartUploadUrl(raw, accountInfo, fileId, options.signal),
 		returnEntry: (entry) => accountInfo.returnPartUploadUrl(fileId, entry),
 		evictEntry: (entry) => accountInfo.evictPartUploadUrl(fileId, entry),
-		upload: (entry) => raw.uploadPart(entry.uploadUrl, {
-			authorization: entry.authorizationToken,
-			partNumber: options.partNumber,
-			contentLength: options.contentLength,
-			contentSha1: options.contentSha1,
-			...options.serverSideEncryption !== void 0 ? { serverSideEncryption: options.serverSideEncryption } : {}
-		}, options.data, {
-			...options.signal !== void 0 ? { signal: options.signal } : {},
-			...options.retry !== void 0 ? { retry: options.retry } : {}
-		})
+		upload: (entry) => {
+			const serverSideEncryption = uploadPartEncryption(options.serverSideEncryption);
+			return raw.uploadPart(entry.uploadUrl, {
+				authorization: entry.authorizationToken,
+				partNumber: options.partNumber,
+				contentLength: options.contentLength,
+				contentSha1: options.contentSha1,
+				...serverSideEncryption !== void 0 ? { serverSideEncryption } : {}
+			}, options.data, {
+				...options.signal !== void 0 ? { signal: options.signal } : {},
+				...options.retry !== void 0 ? { retry: options.retry } : {}
+			});
+		}
 	});
 }
 /**
 * Runs an upload operation with B2's documented retry flow: evict the failed
 * upload URL, back off, fetch a fresh upload URL, and retry there.
 *
-* For single-request file uploads, sending the POST again after a lost success
-* response can create a duplicate file version. Multipart retries re-send the
-* same part number instead. Response-body retry defaults are caller-specific:
-* single-request uploads keep them off by default, while multipart callers can
-* opt in with `retryResponseBodyFailures: true` when replaying the same part
-* number is acceptable.
+* A repeated single-file POST can create a duplicate file version; a repeated
+* multipart POST replaces the same part number. Unreadable success response
+* bodies remain opt-in with `retryResponseBodyFailures: true` for both modes.
 *
 * @param options - URL checkout, upload, eviction, and retry callbacks.
 *
@@ -35653,12 +37002,13 @@ async function withFreshUploadUrlRetry(options) {
 	};
 	for (let attempt = 0; attempt <= retryOptions.maxRetries; attempt++) {
 		let uploadEntry;
-		let uploadStarted = false;
+		let uploadInProgress = false;
 		try {
 			options.signal?.throwIfAborted();
 			uploadEntry = attempt === 0 ? options.checkout() ?? await options.fetchFresh() : await options.fetchFresh();
-			uploadStarted = true;
+			uploadInProgress = true;
 			const result = await options.upload(uploadEntry);
+			uploadInProgress = false;
 			options.returnEntry(uploadEntry);
 			return result;
 		} catch (err) {
@@ -35669,10 +37019,7 @@ async function withFreshUploadUrlRetry(options) {
 			}
 			if (options.signal?.aborted) throw err;
 			if (isUploadRateLimitError(retryError) && uploadEntry !== void 0) throw retryError;
-			if (!isUploadRetryable(retryError, {
-				...options,
-				uploadStarted
-			}) || attempt === retryOptions.maxRetries) throw retryError;
+			if (!isUploadRetryable(retryError, options, uploadInProgress && options.partNumber === null) || attempt === retryOptions.maxRetries) throw retryError;
 			const retryAttempt = attempt + 1;
 			const retryAfter = retryError instanceof B2Error ? retryError.retryAfter : void 0;
 			const delayMs = computeBackoff(attempt, retryOptions, retryAfter);
@@ -35695,11 +37042,11 @@ function notifyUploadRetry(options, event) {
 		options.onUploadRetry?.(event);
 	} catch {}
 }
-function isUploadRetryable(err, options) {
+function isUploadRetryable(err, options, singleFilePostFault) {
 	if (err instanceof NetworkError) {
 		if (err.cause instanceof B2SsrfError) return false;
-		if (!options.uploadStarted) return true;
-		return options.retryResponseBodyFailures === true;
+		if (err.cause instanceof UploadResponseBodyError) return options.retryResponseBodyFailures;
+		return !singleFilePostFault || options.retryUploadConnectionFaults;
 	}
 	if (err instanceof BadAuthTokenError) return true;
 	if (isUploadUrlInvalidationError(err)) return true;
@@ -35725,11 +37072,10 @@ function isUploadUrlInvalidationError(err) {
 	if (err instanceof BadUploadUrlError) return true;
 	return err instanceof BadRequestError && /upload url/i.test(err.message);
 }
-//#endregion
 
 
 //# sourceMappingURL=retry.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/large.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/large.js
 
 
 
@@ -35743,7 +37089,7 @@ function isUploadUrlInvalidationError(err) {
 
 
 
-//#region src/upload/large.ts
+// src/upload/large.ts
 var MAX_CONSECUTIVE_EMPTY_STREAM_CHUNKS = 1024;
 function createResumeCandidateCriteria(options, request, totalSize, partSize, parts) {
 	return {
@@ -35754,7 +37100,7 @@ function createResumeCandidateCriteria(options, request, totalSize, partSize, pa
 		parts,
 		...options.customUploadTimestamp !== void 0 ? { customUploadTimestamp: options.customUploadTimestamp } : {},
 		...options.signal !== void 0 ? { signal: options.signal } : {},
-		...request.serverSideEncryption !== void 0 ? { serverSideEncryption: request.serverSideEncryption } : options.bucketDefaultServerSideEncryption !== void 0 ? { serverSideEncryption: options.bucketDefaultServerSideEncryption } : {},
+		...request.serverSideEncryption !== void 0 ? { serverSideEncryption: request.serverSideEncryption } : options.bucketDefaultServerSideEncryption !== void 0 ? { serverSideEncryption: options.bucketDefaultServerSideEncryption } : options.bucketDefaultServerSideEncryptionUnreadable === true ? { defaultServerSideEncryptionUnreadable: true } : {},
 		...request.fileRetention !== void 0 ? { fileRetention: request.fileRetention } : options.bucketDefaultRetention !== void 0 ? { defaultFileRetention: options.bucketDefaultRetention } : options.bucketDefaultRetentionUnreadable === true ? { defaultFileRetentionUnreadable: true } : {},
 		...request.legalHold !== void 0 ? { legalHold: request.legalHold } : {},
 		...options.resumeDiscoveryTimeoutMs !== void 0 ? { discoveryTimeoutMs: options.resumeDiscoveryTimeoutMs } : {},
@@ -35790,6 +37136,16 @@ async function uploadLargeFile(raw, accountInfo, options) {
 	const fileInfo = Object.create(null);
 	if (options.fileInfo !== void 0) for (const [key, value] of Object.entries(options.fileInfo)) fileInfo[key] = value;
 	if (options.lastModifiedMillis !== void 0) fileInfo["src_last_modified_millis"] = String(options.lastModifiedMillis);
+	if (fileInfo["large_file_sha1"] === void 0 && options.source.canSlice) {
+		const wholeFileSha1 = new IncrementalSha1();
+		for (const part of parts) {
+			options.signal?.throwIfAborted();
+			const data = new Uint8Array(await options.source.slice(part.offset, part.offset + part.length).toArrayBuffer(options.signal !== void 0 ? { signal: options.signal } : {}));
+			await wholeFileSha1.update(data);
+		}
+		fileInfo["large_file_sha1"] = await wholeFileSha1.digest();
+	}
+	const resumeFileInfo = { ...fileInfo };
 	const startLargeFileRequest = {
 		bucketId: options.bucketId,
 		fileName: options.fileName,
@@ -35800,11 +37156,15 @@ async function uploadLargeFile(raw, accountInfo, options) {
 		...options.fileRetention !== void 0 ? { fileRetention: options.fileRetention } : {},
 		...options.legalHold !== void 0 ? { legalHold: options.legalHold } : {}
 	};
-	const resumeCandidateCriteria = createResumeCandidateCriteria(options, startLargeFileRequest, totalSize, partSize, parts);
+	const resumeCandidateCriteria = createResumeCandidateCriteria(options, {
+		...startLargeFileRequest,
+		fileInfo: resumeFileInfo
+	}, totalSize, partSize, parts);
 	if (!options.source.canSlice && options.resumeFileId !== void 0) throw new Error("uploadLargeFile: resume is not supported on non-sliceable sources.");
 	let largeFileId;
 	let preUploaded = /* @__PURE__ */ new Map();
 	let createdLargeFile = false;
+	let tracker;
 	const abortScope = createAbortScope(options.signal);
 	const startFreshLargeFile = async () => {
 		if (abortScope.signal.aborted && !options.source.canSlice) await cancelForwardOnlySource(options.source, abortScope.signal.reason);
@@ -35846,10 +37206,11 @@ async function uploadLargeFile(raw, accountInfo, options) {
 		const activeLargeFileId = largeFileId;
 		if (activeLargeFileId === void 0) throw new Error("uploadLargeFile: start did not return a large file ID.");
 		const partSha1s = new Array(parts.length);
-		const tracker = new ProgressTracker(options.onProgress, totalSize, parts.length);
+		const uploadTracker = new ProgressTracker(options.onProgress, totalSize, parts.length, { ...options.progressIntervalMillis !== void 0 ? { minIntervalMs: options.progressIntervalMillis } : {} });
+		tracker = uploadTracker;
 		const sem = new Semaphore(concurrency);
 		if (!options.source.canSlice) {
-			await uploadPartsSequentially(raw, accountInfo, options, activeLargeFileId, parts, partSha1s, tracker, abortScope.signal);
+			await uploadPartsSequentially(raw, accountInfo, options, activeLargeFileId, parts, partSha1s, uploadTracker, abortScope.signal);
 			return await finishLargeFileWithAbortReconciliation(raw, accountInfo, {
 				fileId: activeLargeFileId,
 				bucketId: options.bucketId,
@@ -35880,8 +37241,8 @@ async function uploadLargeFile(raw, accountInfo, options) {
 						contentSha1: serverSha1
 					});
 					partSha1s[part.partNumber - 1] = serverSha1;
-					tracker.addBytes(data.byteLength);
-					tracker.completePart();
+					uploadTracker.addBytes(data.byteLength);
+					uploadTracker.completePart();
 					return;
 				}
 				const result = await uploadPartWithFreshUrl(raw, accountInfo, activeLargeFileId, {
@@ -35894,11 +37255,12 @@ async function uploadLargeFile(raw, accountInfo, options) {
 					signal: abortScope.signal,
 					onUploadRetry: options.onUploadRetry,
 					retryResponseBodyFailures: resolveRetryResponseBodyFailures(options.retryResponseBodyFailures),
+					retryUploadConnectionFaults: resolveRetryUploadConnectionFaults(options.retryUploadConnectionFaults),
 					...options.serverSideEncryption !== void 0 ? { serverSideEncryption: options.serverSideEncryption } : {}
 				});
 				partSha1s[part.partNumber - 1] = result.contentSha1;
-				tracker.addBytes(data.byteLength);
-				tracker.completePart();
+				uploadTracker.addBytes(data.byteLength);
+				uploadTracker.completePart();
 			} catch (err) {
 				abortScope.abort(err);
 				throw err;
@@ -35920,6 +37282,7 @@ async function uploadLargeFile(raw, accountInfo, options) {
 		if (largeFileId === void 0) throw err;
 		return await cleanupAfterUploadLargeFileError(err, raw, accountInfo, options, largeFileId, createdLargeFile);
 	} finally {
+		tracker?.dispose();
 		abortScope.dispose();
 	}
 }
@@ -35997,6 +37360,7 @@ async function uploadPartsSequentially(raw, accountInfo, options, largeFileId, p
 				signal,
 				onUploadRetry: options.onUploadRetry,
 				retryResponseBodyFailures: resolveRetryResponseBodyFailures(options.retryResponseBodyFailures),
+				retryUploadConnectionFaults: resolveRetryUploadConnectionFaults(options.retryUploadConnectionFaults),
 				...options.serverSideEncryption !== void 0 ? { serverSideEncryption: options.serverSideEncryption } : {}
 			});
 			partSha1s[planned.partNumber - 1] = result.contentSha1;
@@ -36035,12 +37399,11 @@ function notifyResumePartReused(listener, event) {
 		listener?.(event);
 	} catch {}
 }
-//#endregion
 
 
 //# sourceMappingURL=large.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/options.js
-//#region src/upload/options.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/options.js
+// src/upload/options.ts
 /**
 * Explicit resume targets are multipart-only and must fail closed on small uploads.
 *
@@ -36063,17 +37426,16 @@ function stripResumeOnlyOptions(options) {
 	const { resume: _resume, resumeFileId: _resumeFileId, onResumeCandidateRejected: _onResumeCandidateRejected, onResumePartReused: _onResumePartReused, resumeDiscoveryTimeoutMs: _resumeDiscoveryTimeoutMs, resumeMaxListPages: _resumeMaxListPages, resumeMaxPartCandidates: _resumeMaxPartCandidates, resumeMaxPartPages: _resumeMaxPartPages, ...smallOptions } = options;
 	return smallOptions;
 }
-//#endregion
 
 
 //# sourceMappingURL=options.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/single.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/single.js
 
 
 
 
 
-//#region src/upload/single.ts
+// src/upload/single.ts
 /**
 * Uploads a file in a single HTTP request (suitable for files up to ~100 MB).
 *
@@ -36096,38 +37458,43 @@ async function uploadSmallFile(raw, accountInfo, options) {
 	const sha1 = new IncrementalSha1();
 	await sha1.update(data);
 	const sha1Hex = await sha1.digest();
-	const tracker = new ProgressTracker(options.onProgress, data.byteLength, 1);
-	const result = await withFreshUploadUrlRetry({
-		fileName: options.fileName,
-		partNumber: null,
-		retry: options.retry,
-		signal: options.signal,
-		onUploadRetry: options.onUploadRetry,
-		retryResponseBodyFailures: resolveRetryResponseBodyFailures(options.retryResponseBodyFailures),
-		checkout: () => accountInfo.checkoutUploadUrl(options.bucketId),
-		fetchFresh: () => fetchFreshUploadUrl(raw, accountInfo, options.bucketId, options.signal),
-		returnEntry: (entry) => accountInfo.returnUploadUrl(options.bucketId, entry),
-		evictEntry: (entry) => accountInfo.evictUploadUrl(options.bucketId, entry),
-		upload: (entry) => raw.uploadFile(entry.uploadUrl, {
-			authorization: entry.authorizationToken,
+	const tracker = new ProgressTracker(options.onProgress, data.byteLength, 1, { ...options.progressIntervalMillis !== void 0 ? { minIntervalMs: options.progressIntervalMillis } : {} });
+	try {
+		const result = await withFreshUploadUrlRetry({
 			fileName: options.fileName,
-			contentType: options.contentType ?? "b2/x-auto",
-			contentLength: data.byteLength,
-			contentSha1: sha1Hex,
-			...options.fileInfo !== void 0 ? { fileInfo: options.fileInfo } : {},
-			...options.serverSideEncryption !== void 0 ? { serverSideEncryption: options.serverSideEncryption } : {},
-			...options.fileRetention !== void 0 ? { fileRetention: options.fileRetention } : {},
-			...options.legalHold !== void 0 ? { legalHold: options.legalHold } : {},
-			...options.lastModifiedMillis !== void 0 ? { lastModifiedMillis: options.lastModifiedMillis } : {},
-			...options.customUploadTimestamp !== void 0 ? { customUploadTimestamp: options.customUploadTimestamp } : {}
-		}, data, {
-			...options.signal !== void 0 ? { signal: options.signal } : {},
-			...options.retry !== void 0 ? { retry: options.retry } : {}
-		})
-	});
-	tracker.addBytes(data.byteLength);
-	tracker.completePart();
-	return result;
+			partNumber: null,
+			retry: options.retry,
+			signal: options.signal,
+			onUploadRetry: options.onUploadRetry,
+			retryUploadConnectionFaults: resolveRetryUploadConnectionFaults(options.retryUploadConnectionFaults),
+			retryResponseBodyFailures: resolveRetryResponseBodyFailures(options.retryResponseBodyFailures),
+			checkout: () => accountInfo.checkoutUploadUrl(options.bucketId),
+			fetchFresh: () => fetchFreshUploadUrl(raw, accountInfo, options.bucketId, options.signal),
+			returnEntry: (entry) => accountInfo.returnUploadUrl(options.bucketId, entry),
+			evictEntry: (entry) => accountInfo.evictUploadUrl(options.bucketId, entry),
+			upload: (entry) => raw.uploadFile(entry.uploadUrl, {
+				authorization: entry.authorizationToken,
+				fileName: options.fileName,
+				contentType: options.contentType ?? "b2/x-auto",
+				contentLength: data.byteLength,
+				contentSha1: sha1Hex,
+				...options.fileInfo !== void 0 ? { fileInfo: options.fileInfo } : {},
+				...options.serverSideEncryption !== void 0 ? { serverSideEncryption: options.serverSideEncryption } : {},
+				...options.fileRetention !== void 0 ? { fileRetention: options.fileRetention } : {},
+				...options.legalHold !== void 0 ? { legalHold: options.legalHold } : {},
+				...options.lastModifiedMillis !== void 0 ? { lastModifiedMillis: options.lastModifiedMillis } : {},
+				...options.customUploadTimestamp !== void 0 ? { customUploadTimestamp: options.customUploadTimestamp } : {}
+			}, data, {
+				...options.signal !== void 0 ? { signal: options.signal } : {},
+				...options.retry !== void 0 ? { retry: options.retry } : {}
+			})
+		});
+		tracker.addBytes(data.byteLength);
+		tracker.completePart();
+		return result;
+	} finally {
+		tracker.dispose();
+	}
 }
 async function readSmallFileSource(source, signal) {
 	signal?.throwIfAborted();
@@ -36136,12 +37503,11 @@ async function readSmallFileSource(source, signal) {
 	signal?.throwIfAborted();
 	return data;
 }
-//#endregion
 
 
 //# sourceMappingURL=single.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/util/to-error.js
-//#region src/util/to-error.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/util/to-error.js
+// src/util/to-error.ts
 /**
 * Coerce an unknown caught value to a real error instance.
 *
@@ -36158,87 +37524,10 @@ async function readSmallFileSource(source, signal) {
 function toError(value) {
 	return value instanceof Error ? value : new Error(String(value));
 }
-//#endregion
 
 
 //# sourceMappingURL=to-error.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/streams/collect.js
-//#region src/streams/collect.ts
-/**
-* Drain a `ReadableStream<Uint8Array>` into a single contiguous
-* `Uint8Array`. Releases the reader lock on both the happy and error
-* paths so the underlying stream can propagate close / error events to
-* the upstream producer.
-*
-* Used by both `createParallelDownloadStream` (per-range fetch) and
-* `StreamSource.toArrayBuffer` (whole-source materialisation). The two
-* code paths previously hand-rolled the same accumulate-then-concat
-* loop; consolidating here removes ~25 duplicated lines and a class of
-* lock-leak bugs.
-*
-* @param stream - Readable stream to consume. Will be fully drained.
-* @param options - Optional abort signal used to stop a pending read.
-*
-* @returns A new `Uint8Array` containing every byte the stream produced.
-*/
-async function collect_collectStream(stream, options = {}) {
-	const reader = stream.getReader();
-	try {
-		const chunks = [];
-		let total = 0;
-		while (true) {
-			const { done, value } = await readStreamChunkWithSignal(reader, options.signal);
-			if (done) break;
-			chunks.push(value);
-			total += value.byteLength;
-		}
-		const result = new Uint8Array(total);
-		let offset = 0;
-		for (const chunk of chunks) {
-			result.set(chunk, offset);
-			offset += chunk.byteLength;
-		}
-		return result;
-	} finally {
-		reader.releaseLock();
-	}
-}
-/**
-* Reads one chunk and rejects when the supplied signal aborts.
-* @param reader - Stream reader to read from.
-* @param signal - Optional abort signal that cancels the read.
-*
-* @returns The next stream read result.
-*
-* @internal
-*/
-async function readStreamChunkWithSignal(reader, signal) {
-	if (signal === void 0) return reader.read();
-	signal.throwIfAborted();
-	let removeAbortListener;
-	const abortPromise = new Promise((_, reject) => {
-		const onAbort = () => {
-			const reason = collect_abortReason(signal);
-			reject(reason);
-			reader.cancel(reason).catch(() => {});
-		};
-		signal.addEventListener("abort", onAbort, { once: true });
-		removeAbortListener = () => signal.removeEventListener("abort", onAbort);
-	});
-	try {
-		return await Promise.race([reader.read(), abortPromise]);
-	} finally {
-		removeAbortListener?.();
-	}
-}
-function collect_abortReason(signal) {
-	return signal.reason ?? new DOMException("The operation was aborted.", "AbortError");
-}
-//#endregion
-
-
-//# sourceMappingURL=collect.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/download/parallel.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/stream.js
 
 
 
@@ -36249,263 +37538,7 @@ function collect_abortReason(signal) {
 
 
 
-
-//#region src/download/parallel.ts
-/**
-* Creates a readable stream that downloads a file using parallel byte-range requests.
-*
-* The file is split into fixed-size ranges fetched in a **sliding
-* window** keyed off the consumer's read pace. The window size is
-* `concurrency * 2`: up to `concurrency` ranges are in flight at once,
-* plus up to `concurrency` completed-but-not-yet-emitted ranges buffered
-* ahead of the read head. New fetches kick off only when the consumer
-* reads a chunk, so a slow downstream pipe (e.g. a saturated network
-* sink or a `pipeTo` consumer that drains slowly) backpressures into
-* the SDK and bounds peak memory to `(concurrency * 2) * rangeSize`.
-*
-* The previous eager implementation scheduled every range into
-* `Promise.all` up front; a slow head-of-line range could hold the
-* entire file in memory while later ranges finished and waited.
-*
-* @param raw - Low-level B2 API client.
-* @param accountInfo - Authorized account state.
-* @param options - Parallel download parameters (file ID, size, concurrency).
-*
-* @returns A `ReadableStream` that yields file bytes in order.
-*/
-function createParallelDownloadStream(raw, accountInfo, options) {
-	const rangeSize = options.rangeSize ?? 10485760;
-	const concurrency = options.concurrency ?? 4;
-	const totalSize = options.totalSize;
-	const serverSideEncryption = options.serverSideEncryption !== void 0 ? redactSseCKeyMaterial(options.serverSideEncryption, { label: "SseCDownloadKey" }) : void 0;
-	const retryOptions = {
-		...DEFAULT_RETRY_OPTIONS,
-		maxRetries: options.maxRetries ?? 0
-	};
-	const internalAbort = new AbortController();
-	const abort = internalAbort.signal;
-	let removeCallerAbortListener;
-	if (options.signal !== void 0) {
-		if (options.signal.aborted) internalAbort.abort(options.signal.reason);
-		else {
-			const callerSignal = options.signal;
-			const abortFromCaller = () => internalAbort.abort(callerSignal.reason);
-			callerSignal.addEventListener("abort", abortFromCaller, { once: true });
-			removeCallerAbortListener = () => callerSignal.removeEventListener("abort", abortFromCaller);
-		}
-	}
-	const ranges = planRanges(totalSize, rangeSize);
-	const windowSize = concurrency * 2;
-	const inflight = /* @__PURE__ */ new Map();
-	const buffer = /* @__PURE__ */ new Map();
-	let assembledSha1 = null;
-	let nextToSchedule = 0;
-	let nextToEmit = 0;
-	let expectedSha1;
-	let firstError = null;
-	function abortInflight(reason) {
-		if (!abort.aborted) internalAbort.abort(reason);
-	}
-	function cleanupCallerAbortListener() {
-		removeCallerAbortListener?.();
-		removeCallerAbortListener = void 0;
-	}
-	function scheduleNext() {
-		while (firstError === null && abort?.aborted !== true && nextToSchedule < ranges.length && inflight.size + buffer.size < windowSize) {
-			const range = ranges[nextToSchedule];
-			if (range === void 0) break;
-			const idx = nextToSchedule;
-			nextToSchedule++;
-			const task = (async () => {
-				try {
-					const result = await fetchRangeWithRetry({
-						raw,
-						accountInfo,
-						fileId: options.fileId,
-						start: range.start,
-						end: range.end,
-						totalSize,
-						serverSideEncryption,
-						retryOptions,
-						signal: abort
-					});
-					buffer.set(idx, result);
-				} catch (err) {
-					if (firstError === null) {
-						firstError = err;
-						abortInflight(err);
-					}
-				} finally {
-					inflight.delete(idx);
-				}
-			})();
-			inflight.set(idx, task);
-		}
-	}
-	return new ReadableStream({
-		start(controller) {
-			try {
-				abort?.throwIfAborted();
-				scheduleNext();
-			} catch (err) {
-				cleanupCallerAbortListener();
-				controller.error(err);
-			}
-		},
-		async pull(controller) {
-			try {
-				while (!buffer.has(nextToEmit)) {
-					abort?.throwIfAborted();
-					if (firstError !== null) throw firstError;
-					if (inflight.size === 0) {
-						cleanupCallerAbortListener();
-						controller.close();
-						return;
-					}
-					await Promise.race(inflight.values());
-				}
-				const result = buffer.get(nextToEmit);
-				if (result !== void 0) {
-					buffer.delete(nextToEmit);
-					nextToEmit++;
-					const rangeSha1 = normalizeVerifiableSha1(result.contentSha1);
-					if (expectedSha1 === void 0) expectedSha1 = rangeSha1;
-					else assertDownloadSha1HeaderAgreement(expectedSha1, rangeSha1);
-					if (expectedSha1 !== null) {
-						assembledSha1 ??= new IncrementalSha1();
-						await assembledSha1.update(result.data);
-					}
-					controller.enqueue(result.data);
-				}
-				scheduleNext();
-				if (nextToEmit >= ranges.length && buffer.size === 0 && inflight.size === 0 && firstError === null) {
-					if (expectedSha1 !== void 0 && expectedSha1 !== null && assembledSha1 !== null) assertDownloadSha1(expectedSha1, await assembledSha1.digest());
-					cleanupCallerAbortListener();
-					controller.close();
-				}
-			} catch (err) {
-				abortInflight(err);
-				cleanupCallerAbortListener();
-				controller.error(err);
-			}
-		},
-		cancel(reason) {
-			abortInflight(reason);
-			cleanupCallerAbortListener();
-			buffer.clear();
-		}
-	});
-}
-/**
-* Fetches a single byte range with bounded retry on transient failures.
-* @param params - Range request parameters, retry settings, and cancellation.
-*
-* @returns The range's bytes, or throws after exhausting all retry attempts.
-*/
-async function fetchRangeWithRetry(params) {
-	const { raw, accountInfo, fileId, start, end, totalSize, serverSideEncryption, retryOptions, signal } = params;
-	let lastError;
-	for (let attempt = 0; attempt <= retryOptions.maxRetries; attempt++) {
-		if (attempt > 0) {
-			const retryAfter = lastError instanceof B2Error && lastError.retryAfter !== void 0 ? lastError.retryAfter : void 0;
-			const delay = computeBackoff(attempt - 1, retryOptions, retryAfter);
-			await sleep(delay, signal);
-		}
-		try {
-			signal?.throwIfAborted();
-			const resp = await raw.downloadFileById(accountInfo.getDownloadUrl(), accountInfo.getAuthToken(), fileId, {
-				range: byteRangeHeader(start, end),
-				...serverSideEncryption !== void 0 ? { serverSideEncryption } : {},
-				...signal !== void 0 ? { signal } : {}
-			});
-			if (resp.status < 200 || resp.status >= 300) throw await classifyDownloadResponseError(resp);
-			if (!resp.body) throw new Error("Download chunk has no body");
-			const data = await collect_collectStream(resp.body);
-			validateRangeResponse(resp, start, end, totalSize, data.byteLength);
-			return {
-				data,
-				contentSha1: normalizeSha1(resp.headers.get("X-Bz-Content-Sha1"))
-			};
-		} catch (err) {
-			lastError = err;
-			if (signal?.aborted) throw err;
-			if (err instanceof DOMException && err.name === "AbortError") throw err;
-			if (!isRetryableRangeError(err) || attempt === retryOptions.maxRetries) throw err;
-		}
-	}
-	throw lastError instanceof Error ? lastError : /* @__PURE__ */ new Error("Range download failed after retries");
-}
-var RangeValidationError = class extends Error {
-	retryable = false;
-	constructor(message) {
-		super(message);
-		this.name = "RangeValidationError";
-	}
-};
-function validateRangeResponse(response, start, end, totalSize, byteLength) {
-	const expectedLength = end - start + 1;
-	if (response.status !== 206) throw new RangeValidationError(`Expected HTTP 206 Partial Content for range ${start}-${end}, got ${response.status}`);
-	const contentRange = response.headers.get("Content-Range");
-	if (contentRange === null) throw new RangeValidationError(`Missing Content-Range for range ${start}-${end}`);
-	const match = contentRange.match(/^bytes (\d+)-(\d+)\/(\d+|\*)$/);
-	if (match === null) throw new RangeValidationError(`Invalid Content-Range for range ${start}-${end}: ${contentRange}`);
-	const actualStart = Number.parseInt(match[1] ?? "", 10);
-	const actualEnd = Number.parseInt(match[2] ?? "", 10);
-	const actualTotal = match[3] ?? "";
-	if (actualStart !== start || actualEnd !== end) throw new RangeValidationError(`Content-Range ${contentRange} does not match requested range ${start}-${end}`);
-	if (actualTotal === "*") throw new RangeValidationError(`Content-Range ${contentRange} does not include total size`);
-	if (Number.parseInt(actualTotal, 10) !== totalSize) throw new RangeValidationError(`Content-Range ${contentRange} does not match expected total size ${totalSize}`);
-	if (byteLength !== expectedLength) throw new RangeValidationError(`Expected ${expectedLength} bytes for range ${start}-${end}, got ${byteLength}`);
-}
-async function classifyDownloadResponseError(response) {
-	let errorBody = {
-		status: response.status,
-		code: "internal_error",
-		message: `HTTP ${response.status}`
-	};
-	if (response.body !== null) {
-		const bytes = await collect_collectStream(response.body);
-		try {
-			const parsed = JSON.parse(utf8Decoder.decode(bytes));
-			errorBody = {
-				status: response.status,
-				code: parsed.code ?? "internal_error",
-				message: parsed.message ?? `HTTP ${response.status}`
-			};
-		} catch {}
-	}
-	const retryAfterHeader = response.headers.get("Retry-After");
-	const retryAfter = retryAfterHeader !== null ? Number.parseInt(retryAfterHeader, 10) : void 0;
-	const requestId = response.headers.get("X-Bz-Request-Id") ?? void 0;
-	return classifyError(errorBody, {
-		...retryAfter !== void 0 ? { retryAfter } : {},
-		...requestId !== void 0 ? { requestId } : {}
-	});
-}
-function isRetryableRangeError(err) {
-	if (err instanceof B2Error || err instanceof NetworkError) return err.retryable;
-	if (hasRetryableFlag(err)) return err.retryable;
-	return err instanceof TypeError;
-}
-function hasRetryableFlag(err) {
-	return typeof err === "object" && err !== null && "retryable" in err && typeof err.retryable === "boolean";
-}
-//#endregion
-
-
-//# sourceMappingURL=parallel.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/upload/stream.js
-
-
-
-
-
-
-
-
-
-
-//#region src/upload/stream.ts
+// src/upload/stream.ts
 /**
 * Creates a {@link WritableStream} that streams data into a B2 multipart upload.
 *
@@ -36527,7 +37560,7 @@ function createWriteStream(raw, accountInfo, options) {
 	const recommendedPartSize = accountInfo.getRecommendedPartSize();
 	const partSize = Math.max(options.partSize ?? recommendedPartSize, minPartSize);
 	const concurrency = options.concurrency ?? 4;
-	const tracker = new ProgressTracker(options.onProgress, null, null);
+	const tracker = new ProgressTracker(options.onProgress, null, null, { ...options.progressIntervalMillis !== void 0 ? { minIntervalMs: options.progressIntervalMillis } : {} });
 	const sem = new Semaphore(concurrency);
 	const abortScope = createAbortScope(options.signal);
 	let largeFileId = null;
@@ -36584,6 +37617,7 @@ function createWriteStream(raw, accountInfo, options) {
 			signal: abortScope.signal,
 			onUploadRetry: options.onUploadRetry,
 			retryResponseBodyFailures: resolveRetryResponseBodyFailures(options.retryResponseBodyFailures),
+			retryUploadConnectionFaults: resolveRetryUploadConnectionFaults(options.retryUploadConnectionFaults),
 			...options.serverSideEncryption !== void 0 ? { serverSideEncryption: options.serverSideEncryption } : {}
 		});
 		partSha1s[partNumber - 1] = result.contentSha1;
@@ -36593,6 +37627,7 @@ function createWriteStream(raw, accountInfo, options) {
 	function markErrored(err) {
 		const error = toError(err);
 		errored = error;
+		tracker.dispose();
 		abortScope.abort(error);
 		return error;
 	}
@@ -36647,6 +37682,7 @@ function createWriteStream(raw, accountInfo, options) {
 		}
 	}
 	async function waitForInflightPartsToSettle(timeoutMs = DEFAULT_CLEANUP_TIMEOUT_MS) {
+		/* v8 ignore next -- only called after a large file exists, which requires at least one part */
 		if (inflight.length === 0) return;
 		let timeout;
 		try {
@@ -36654,15 +37690,18 @@ function createWriteStream(raw, accountInfo, options) {
 				timeout = setTimeout(resolve, timeoutMs);
 			})]);
 		} finally {
+			/* v8 ignore next -- setTimeout is assigned synchronously when the race promise is built */
 			if (timeout !== void 0) clearTimeout(timeout);
 		}
 	}
 	async function dispatchPart() {
+		/* v8 ignore next -- callers guard on pendingBytes before dispatching the final part */
 		if (pending.length === 0) return;
 		await acquirePartSlot();
 		let data;
 		if (pending.length === 1) {
 			const head = pending[0];
+			/* v8 ignore next -- pending is never sparse; this narrows noUncheckedIndexedAccess */
 			if (!head) {
 				sem.release();
 				return;
@@ -36719,11 +37758,13 @@ function createWriteStream(raw, accountInfo, options) {
 						signal: abortScope.signal,
 						...options.retry !== void 0 ? { retry: options.retry } : {}
 					});
+					tracker.dispose();
 					abortScope.dispose();
 					resolveDone(result);
 				} catch (err) {
 					const closeError = toError(err);
 					if (errored === null) errored = closeError;
+					tracker.dispose();
 					abortScope.abort(errored);
 					const observedError = errored;
 					const fileIdToCancel = largeFileId;
@@ -36757,6 +37798,7 @@ function createWriteStream(raw, accountInfo, options) {
 					await waitForInflightPartsToSettle();
 					await cancelLargeFileBestEffort(raw, accountInfo, fileIdToCancel, cleanupWriteStreamOptions(options));
 				}
+				tracker.dispose();
 				abortScope.dispose();
 				rejectDone(abortError);
 			}
@@ -36785,6 +37827,7 @@ function carveExact(chunks, size) {
 	let written = 0;
 	while (written < size && chunks.length > 0) {
 		const head = chunks[0];
+		/* v8 ignore next -- chunks is never sparse; this narrows noUncheckedIndexedAccess */
 		if (!head) break;
 		const need = size - written;
 		if (head.byteLength <= need) {
@@ -36800,6 +37843,7 @@ function carveExact(chunks, size) {
 	return out;
 }
 function waitForAbort(signal) {
+	/* v8 ignore next -- callers check abort before entering the start/close wait race */
 	if (signal.aborted) return {
 		promise: Promise.resolve(abortReason(signal)),
 		dispose() {}
@@ -36811,15 +37855,15 @@ function waitForAbort(signal) {
 			signal.addEventListener("abort", onAbort, { once: true });
 		}),
 		dispose() {
+			/* v8 ignore next -- listener is assigned synchronously with promise construction */
 			if (onAbort !== void 0) signal.removeEventListener("abort", onAbort);
 		}
 	};
 }
-//#endregion
 
 
 //# sourceMappingURL=stream.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/object.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/object.js
 
 
 
@@ -36827,13 +37871,22 @@ function waitForAbort(signal) {
 
 
 
-//#region src/object.ts
+// src/object.ts
 function bucketDefaultRetentionSnapshot(info) {
 	const fileLock = info.fileLockConfiguration;
 	if (!fileLock.isClientAuthorizedToRead) return { unreadable: true };
 	if (fileLock.value === null) return { unreadable: false };
 	return {
 		retention: fileLock.value.defaultRetention,
+		unreadable: false
+	};
+}
+function bucketDefaultServerSideEncryptionSnapshot(info) {
+	const encryption = info.defaultServerSideEncryption;
+	if (!encryption.isClientAuthorizedToRead) return { unreadable: true };
+	if (encryption.value === null) return { unreadable: false };
+	return {
+		encryption: encryption.value,
 		unreadable: false
 	};
 }
@@ -36856,22 +37909,25 @@ function resumeNeedsFreshBucketDefaults(options) {
 var B2Object = class {
 	/** The file name (path) within the bucket. */
 	fileName;
-	client;
+	#client;
 	bucket;
 	uploadRetryOptions;
+	#retryUploadConnectionFaults;
 	/**
 	* @param client - The parent B2Client instance.
 	* @param bucket - The parent Bucket this object belongs to.
 	* @param fileName - The file path within the bucket.
 	* @param uploadRetryOptions - Resolved client upload retry defaults.
+	* @param retryUploadConnectionFaults - Client default for single-file POST connection retries.
 	*
 	* @internal
 	*/
-	constructor(client, bucket, fileName, uploadRetryOptions) {
-		this.client = client;
+	constructor(client, bucket, fileName, uploadRetryOptions, retryUploadConnectionFaults = true) {
+		this.#client = client;
 		this.bucket = bucket;
 		this.fileName = fileName;
 		this.uploadRetryOptions = uploadRetryOptions;
+		this.#retryUploadConnectionFaults = retryUploadConnectionFaults;
 	}
 	/**
 	* Uploads data to this file name. Automatically uses multipart upload for large files.
@@ -36880,33 +37936,36 @@ var B2Object = class {
 	* @returns Metadata for the uploaded file version.
 	*/
 	async upload(options) {
-		const recommendedPartSize = this.client.accountInfo.getRecommendedPartSize();
+		const recommendedPartSize = this.#client.accountInfo.getRecommendedPartSize();
 		const isLarge = options.source.size > recommendedPartSize;
 		const uploadRetryOptions = mergeUploadRetryOptions(this.uploadRetryOptions, options.retry);
 		if (isLarge) {
 			const bucketInfo = resumeNeedsFreshBucketDefaults(options) ? await this.fetchFreshBucketInfo() : this.bucket.info;
 			const bucketDefaultRetention = bucketDefaultRetentionSnapshot(bucketInfo);
-			return uploadLargeFile(this.client.raw, this.client.accountInfo, {
+			const bucketDefaultSse = bucketDefaultServerSideEncryptionSnapshot(bucketInfo);
+			return uploadLargeFile(this.#client.raw, this.#client.accountInfo, {
 				...options,
 				bucketId: this.bucket.id,
 				fileName: this.fileName,
 				retry: uploadRetryOptions,
-				bucketDefaultServerSideEncryption: bucketInfo.defaultServerSideEncryption,
+				...bucketDefaultSse.encryption !== void 0 ? { bucketDefaultServerSideEncryption: bucketDefaultSse.encryption } : {},
+				...bucketDefaultSse.unreadable ? { bucketDefaultServerSideEncryptionUnreadable: true } : {},
 				...bucketDefaultRetention.retention !== void 0 ? { bucketDefaultRetention: bucketDefaultRetention.retention } : {},
 				...bucketDefaultRetention.unreadable ? { bucketDefaultRetentionUnreadable: true } : {}
 			});
 		}
 		rejectSmallResumeFileId(options, "B2Object.upload");
 		const smallOptions = stripResumeOnlyOptions(options);
-		return uploadSmallFile(this.client.raw, this.client.accountInfo, {
+		return uploadSmallFile(this.#client.raw, this.#client.accountInfo, {
 			...smallOptions,
 			bucketId: this.bucket.id,
 			fileName: this.fileName,
-			retry: uploadRetryOptions
+			retry: uploadRetryOptions,
+			retryUploadConnectionFaults: options.retryUploadConnectionFaults ?? this.#retryUploadConnectionFaults
 		});
 	}
 	async fetchFreshBucketInfo() {
-		const found = (await this.client.listBuckets({ bucketId: this.bucket.id }))[0];
+		const found = (await this.#client.listBuckets({ bucketId: this.bucket.id }))[0];
 		if (!found) throw new Error(`Bucket ${this.bucket.id} not found`);
 		return found.info;
 	}
@@ -36918,7 +37977,7 @@ var B2Object = class {
 	* @returns The download result with response headers and body stream.
 	*/
 	async download(options) {
-		return downloadByName(this.client.raw, this.client.accountInfo, {
+		return downloadByName(this.#client.raw, this.#client.accountInfo, {
 			bucketName: this.bucket.name,
 			fileName: this.fileName,
 			...options
@@ -36936,7 +37995,7 @@ var B2Object = class {
 	* @returns Parsed download headers (content type, SHA-1, file info, etc.).
 	*/
 	async head(options) {
-		return headByName(this.client.raw, this.client.accountInfo, {
+		return headByName(this.#client.raw, this.#client.accountInfo, {
 			bucketName: this.bucket.name,
 			fileName: this.fileName,
 			...options
@@ -36951,7 +38010,7 @@ var B2Object = class {
 	* @returns The download result with response headers and body stream.
 	*/
 	async downloadById(fileId, options) {
-		return downloadById(this.client.raw, this.client.accountInfo, {
+		return downloadById(this.#client.raw, this.#client.accountInfo, {
 			fileId,
 			...options
 		});
@@ -36968,7 +38027,7 @@ var B2Object = class {
 	* @returns Parsed download headers.
 	*/
 	async headById(fileId, options) {
-		return headById(this.client.raw, this.client.accountInfo, {
+		return headById(this.#client.raw, this.#client.accountInfo, {
 			fileId,
 			...options
 		});
@@ -36982,7 +38041,7 @@ var B2Object = class {
 	* @returns A Web ReadableStream of file data in sequential order.
 	*/
 	createReadStream(fileId, totalSize, options) {
-		return createParallelDownloadStream(this.client.raw, this.client.accountInfo, {
+		return createParallelDownloadStream(this.#client.raw, this.#client.accountInfo, {
 			fileId,
 			totalSize,
 			...options
@@ -37003,7 +38062,7 @@ var B2Object = class {
 	*/
 	createWriteStream(options) {
 		const uploadRetryOptions = mergeUploadRetryOptions(this.uploadRetryOptions, options?.retry);
-		return createWriteStream(this.client.raw, this.client.accountInfo, {
+		return createWriteStream(this.#client.raw, this.#client.accountInfo, {
 			...options ?? {},
 			bucketId: this.bucket.id,
 			fileName: this.fileName,
@@ -37017,7 +38076,7 @@ var B2Object = class {
 	* @returns The file version metadata.
 	*/
 	async getFileInfo(fileId) {
-		return this.client.raw.getFileInfo(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), { fileId });
+		return this.#client.raw.getFileInfo(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), { fileId });
 	}
 	/**
 	* Hides this file by creating a hide marker at this file name.
@@ -37071,11 +38130,84 @@ var B2Object = class {
 		return this.bucket.updateFileLegalHold(this.fileName, fileId, legalHold);
 	}
 };
-//#endregion
 
 
 //# sourceMappingURL=object.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/bucket.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/util/paginator.js
+// src/util/paginator.ts
+function isPrimitiveCursor(cursor) {
+	return cursor === null || typeof cursor !== "object" && typeof cursor !== "function";
+}
+/**
+* Async-iterates one page at a time. Stops when `fetcher` returns
+* `nextCursor: undefined` or a primitive cursor that is identical to the
+* cursor just used, which prevents non-advancing server cursors from looping
+* forever.
+*
+* @typeParam Page - The per-page response shape.
+* @typeParam Cursor - The cursor type used to request the next page.
+*
+* @param fetcher - Function that fetches one page given the current cursor.
+* @param signal - Optional abort signal. Checked before each fetch.
+*
+* @returns An async iterable of pages.
+*
+* @throws DOMException When `signal` is aborted between fetches.
+*
+* @example
+* ```ts
+* for await (const page of paginatePages(
+*   async (cursor) => {
+*     const resp = await bucket.listFileNames({ startFileName: cursor })
+*     return { page: resp, nextCursor: resp.nextFileName ?? undefined }
+*   },
+*   abortSignal,
+* )) {
+*   for (const file of page.files) { ... }
+* }
+* ```
+*/
+async function* paginatePages(fetcher, signal) {
+	let cursor;
+	while (true) {
+		signal?.throwIfAborted();
+		const { page, nextCursor } = await fetcher(cursor);
+		yield page;
+		if (nextCursor === void 0) return;
+		if (cursor !== void 0 && isPrimitiveCursor(cursor) && isPrimitiveCursor(nextCursor) && Object.is(nextCursor, cursor)) return;
+		cursor = nextCursor;
+	}
+}
+/**
+* Async-iterates items by flattening pages. The `extractItems` function
+* pulls the relevant array out of each page (e.g. `page.files`,
+* `page.keys`, `page.parts`). Each item is yielded individually so the
+* caller can `for await (const item of paginator)` rather than nest loops.
+*
+* Aborts between **pages**, not between items: if `signal` is aborted while
+* the caller is processing the items of page N, the iterator will still
+* yield all of page N's remaining items before checking the signal before
+* fetching page N+1.
+*
+* @typeParam Page - The per-page response shape.
+* @typeParam Cursor - The cursor type used to request the next page.
+* @typeParam Item - The item type the caller wants to iterate.
+*
+* @param fetcher - Function that fetches one page given the current cursor.
+* @param extractItems - Pulls the iterable items out of a page.
+* @param signal - Optional abort signal. Checked before each fetch.
+*
+* @returns An async iterable of individual items.
+*
+* @throws DOMException When `signal` is aborted between fetches.
+*/
+async function* paginateItems(fetcher, extractItems, signal) {
+	for await (const page of paginatePages(fetcher, signal)) yield* extractItems(page);
+}
+
+
+//# sourceMappingURL=paginator.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/bucket.js
 
 
 
@@ -37088,7 +38220,16 @@ var B2Object = class {
 
 
 
-//#region src/bucket.ts
+
+// src/bucket.ts
+var EMPTY_REPLICATION_CONFIGURATION = {
+	asReplicationSource: null,
+	asReplicationDestination: null
+};
+function readableReplicationConfigurationOrEmpty(response, operation) {
+	if (!response.isClientAuthorizedToRead) throw new Error(`${operation}: replication configuration is not readable; grant readBucketReplications before composing replication updates`);
+	return response.value ?? EMPTY_REPLICATION_CONFIGURATION;
+}
 function bucket_bucketDefaultRetentionSnapshot(info) {
 	const fileLock = info.fileLockConfiguration;
 	if (!fileLock.isClientAuthorizedToRead) return { unreadable: true };
@@ -37098,8 +38239,68 @@ function bucket_bucketDefaultRetentionSnapshot(info) {
 		unreadable: false
 	};
 }
+function bucket_bucketDefaultServerSideEncryptionSnapshot(info) {
+	const encryption = info.defaultServerSideEncryption;
+	if (!encryption.isClientAuthorizedToRead) return { unreadable: true };
+	if (encryption.value === null) return { unreadable: false };
+	return {
+		encryption: encryption.value,
+		unreadable: false
+	};
+}
 function bucket_resumeNeedsFreshBucketDefaults(options) {
 	return (options.resume === true || options.resumeFileId !== void 0) && (options.serverSideEncryption === void 0 || options.fileRetention === void 0);
+}
+function listedVersionFileIdOrThrow(version) {
+	const fileId = version.fileId;
+	if (typeof fileId === "string") return fileId;
+	throw new Error(`deleteAll: listFileVersions returned a row without a fileId for ${JSON.stringify(version.fileName)}; delimiter folder rows are invalid because deleteAll does not request delimiter grouping`);
+}
+function listedFileIdOrThrow(version, operation) {
+	if (typeof version.fileId === "string") return version.fileId;
+	throw new Error(`${operation}: list response returned a row without a string fileId for ${JSON.stringify(version.fileName)}`);
+}
+function assertNotFolderListEntry(version, operation) {
+	if (version.action !== FileAction.Folder) return;
+	throw new Error(`${operation}: list response returned a delimiter folder row for ${JSON.stringify(version.fileName)} without requesting delimiter grouping`);
+}
+function validateListedConcreteEntry(version, operation) {
+	assertNotFolderListEntry(version, operation);
+	listedFileIdOrThrow(version, operation);
+	return version;
+}
+function validateListedNameEntry(version, operation, options) {
+	if (version.action === FileAction.Folder) {
+		if (options.allowFolder) return version;
+		throw new Error(`${operation}: list response returned a delimiter folder row for ${JSON.stringify(version.fileName)} without requesting delimiter grouping`);
+	}
+	if (version.action === FileAction.Hide) throw new Error(`${operation}: list response returned a hide marker for ${JSON.stringify(version.fileName)}; b2_list_file_names only returns visible file versions`);
+	listedFileIdOrThrow(version, operation);
+	return version;
+}
+function validateListFileNamesResponse(response, options) {
+	const files = response.files.map((version) => validateListedNameEntry(version, "listFileNames", options));
+	return {
+		...response,
+		files
+	};
+}
+function validateListFileVersionsResponse(response, options) {
+	if (options.allowFolder) {
+		const files = response.files.map((version) => {
+			if (version.action === FileAction.Folder) return version;
+			return validateListedConcreteEntry(version, "listFileVersions");
+		});
+		return {
+			...response,
+			files
+		};
+	}
+	const files = response.files.map((version) => validateListedConcreteEntry(version, "listFileVersions"));
+	return {
+		...response,
+		files
+	};
 }
 /**
 * Handle to a B2 bucket providing upload, download, listing, and management operations.
@@ -37119,21 +38320,24 @@ var Bucket = class {
 	name;
 	/** Full bucket metadata as returned by the B2 API. */
 	info;
-	client;
+	#client;
 	uploadRetryOptions;
+	#retryUploadConnectionFaults;
 	/**
 	* @param client - The parent B2Client instance.
 	* @param info - The bucket metadata from the API.
 	* @param uploadRetryOptions - Resolved client upload retry defaults.
+	* @param retryUploadConnectionFaults - Client default for single-file POST connection retries.
 	*
 	* @internal
 	*/
-	constructor(client, info, uploadRetryOptions) {
-		this.client = client;
+	constructor(client, info, uploadRetryOptions, retryUploadConnectionFaults = true) {
+		this.#client = client;
 		this.info = info;
 		this.id = info.bucketId;
 		this.name = info.bucketName;
 		this.uploadRetryOptions = uploadRetryOptions;
+		this.#retryUploadConnectionFaults = retryUploadConnectionFaults;
 	}
 	/**
 	* Returns a {@link B2Object} handle for a specific file name in this bucket.
@@ -37142,7 +38346,7 @@ var Bucket = class {
 	* @returns A B2Object handle bound to this bucket and file name.
 	*/
 	file(fileName) {
-		return new B2Object(this.client, this, fileName, this.uploadRetryOptions);
+		return new B2Object(this.#client, this, fileName, this.uploadRetryOptions, this.#retryUploadConnectionFaults);
 	}
 	/**
 	* Uploads a file to this bucket. Automatically uses multipart upload for files
@@ -37152,27 +38356,30 @@ var Bucket = class {
 	* @returns Metadata for the uploaded file version.
 	*/
 	async upload(options) {
-		const recommendedPartSize = this.client.accountInfo.getRecommendedPartSize();
+		const recommendedPartSize = this.#client.accountInfo.getRecommendedPartSize();
 		const isLarge = options.source.size > recommendedPartSize;
 		const uploadRetryOptions = mergeUploadRetryOptions(this.uploadRetryOptions, options.retry);
 		if (isLarge) {
 			const bucketInfo = bucket_resumeNeedsFreshBucketDefaults(options) ? await this.refresh() : this.info;
 			const bucketDefaultRetention = bucket_bucketDefaultRetentionSnapshot(bucketInfo);
-			return uploadLargeFile(this.client.raw, this.client.accountInfo, {
+			const bucketDefaultSse = bucket_bucketDefaultServerSideEncryptionSnapshot(bucketInfo);
+			return uploadLargeFile(this.#client.raw, this.#client.accountInfo, {
 				...options,
 				bucketId: this.id,
 				retry: uploadRetryOptions,
-				bucketDefaultServerSideEncryption: bucketInfo.defaultServerSideEncryption,
+				...bucketDefaultSse.encryption !== void 0 ? { bucketDefaultServerSideEncryption: bucketDefaultSse.encryption } : {},
+				...bucketDefaultSse.unreadable ? { bucketDefaultServerSideEncryptionUnreadable: true } : {},
 				...bucketDefaultRetention.retention !== void 0 ? { bucketDefaultRetention: bucketDefaultRetention.retention } : {},
 				...bucketDefaultRetention.unreadable ? { bucketDefaultRetentionUnreadable: true } : {}
 			});
 		}
 		rejectSmallResumeFileId(options, "Bucket.upload");
 		const smallOptions = stripResumeOnlyOptions(options);
-		return uploadSmallFile(this.client.raw, this.client.accountInfo, {
+		return uploadSmallFile(this.#client.raw, this.#client.accountInfo, {
 			...smallOptions,
 			bucketId: this.id,
-			retry: uploadRetryOptions
+			retry: uploadRetryOptions,
+			retryUploadConnectionFaults: options.retryUploadConnectionFaults ?? this.#retryUploadConnectionFaults
 		});
 	}
 	/**
@@ -37185,7 +38392,7 @@ var Bucket = class {
 	* @returns The download result containing response headers and a readable body stream.
 	*/
 	async download(fileName, options) {
-		return downloadByName(this.client.raw, this.client.accountInfo, {
+		return downloadByName(this.#client.raw, this.#client.accountInfo, {
 			bucketName: this.name,
 			fileName,
 			...options
@@ -37214,35 +38421,24 @@ var Bucket = class {
 	* ```
 	*/
 	async head(fileName, options) {
-		return headByName(this.client.raw, this.client.accountInfo, {
+		return headByName(this.#client.raw, this.#client.accountInfo, {
 			bucketName: this.name,
 			fileName,
 			...options
 		});
 	}
-	/**
-	* Lists file names in this bucket (most recent versions only).
-	* @param options - Optional filtering and pagination settings.
-	*
-	* @returns A page of file versions with an optional continuation token.
-	*/
 	async listFileNames(options) {
-		return this.client.raw.listFileNames(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
+		const response = await this.#client.raw.listFileNames(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
 			bucketId: this.id,
 			...options?.startFileName !== void 0 ? { startFileName: options.startFileName } : {},
 			...options?.pageSize !== void 0 ? { maxFileCount: options.pageSize } : {},
 			...options?.prefix !== void 0 ? { prefix: options.prefix } : {},
 			...options?.delimiter !== void 0 ? { delimiter: options.delimiter } : {}
 		}, { ...options?.signal !== void 0 ? { signal: options.signal } : {} });
+		return options?.delimiter !== void 0 ? validateListFileNamesResponse(response, { allowFolder: true }) : validateListFileNamesResponse(response, { allowFolder: false });
 	}
-	/**
-	* Lists all file versions in this bucket, including hidden files.
-	* @param options - Optional filtering and pagination settings.
-	*
-	* @returns A page of file versions with an optional continuation token.
-	*/
 	async listFileVersions(options) {
-		return this.client.raw.listFileVersions(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
+		const response = await this.#client.raw.listFileVersions(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
 			bucketId: this.id,
 			...options?.startFileName !== void 0 ? { startFileName: options.startFileName } : {},
 			...options?.startFileId !== void 0 ? { startFileId: options.startFileId } : {},
@@ -37250,65 +38446,39 @@ var Bucket = class {
 			...options?.prefix !== void 0 ? { prefix: options.prefix } : {},
 			...options?.delimiter !== void 0 ? { delimiter: options.delimiter } : {}
 		}, { ...options?.signal !== void 0 ? { signal: options.signal } : {} });
+		return options?.delimiter !== void 0 ? validateListFileVersionsResponse(response, { allowFolder: true }) : validateListFileVersionsResponse(response, { allowFolder: false });
 	}
-	/**
-	* Async iterator that yields the latest visible version of every file in
-	* the bucket, automatically handling pagination via `listFileNames`.
-	*
-	* Hidden files (those whose latest version is a hide marker) are NOT
-	* yielded by this iterator. Use {@link paginateFileVersions} when you
-	* need full version history.
-	*
-	* @param options - Filter + pagination + abort options. `pageSize` is
-	*   forwarded to `b2_list_file_names`'s `maxFileCount` (default 1000,
-	*   B2-capped at 10000).
-	*
-	* @returns An async iterable of {@link FileVersion} entries.
-	*
-	* @example
-	* ```ts
-	* for await (const file of bucket.paginateFileNames({ prefix: 'photos/' })) {
-	*   console.log(file.fileName, file.contentLength)
-	* }
-	* ```
-	*/
 	paginateFileNames(options) {
 		return paginateItems(async (cursor) => {
-			const resp = await this.listFileNames({
+			const request = {
 				pageSize: options?.pageSize ?? 1e3,
 				...cursor !== void 0 ? { startFileName: cursor } : {},
 				...options?.prefix !== void 0 ? { prefix: options.prefix } : {},
-				...options?.delimiter !== void 0 ? { delimiter: options.delimiter } : {},
 				...options?.signal !== void 0 ? { signal: options.signal } : {}
-			});
+			};
+			const resp = options?.delimiter !== void 0 ? await this.listFileNames({
+				...request,
+				delimiter: options.delimiter
+			}) : await this.listFileNames(request);
 			return {
 				page: resp,
 				nextCursor: resp.nextFileName ?? void 0
 			};
-		}, (page) => page.files.filter((f) => f.action !== "hide"), options?.signal);
+		}, (page) => page.files, options?.signal);
 	}
-	/**
-	* Async iterator that yields every version of every file in the bucket,
-	* including hidden files and historical versions, automatically handling
-	* pagination via `listFileVersions`.
-	*
-	* The two-cursor `(nextFileName, nextFileId)` continuation that the raw
-	* endpoint exposes is threaded internally; callers iterate flat.
-	*
-	* @param options - Filter + pagination + abort options.
-	*
-	* @returns An async iterable of {@link FileVersion} entries.
-	*/
 	paginateFileVersions(options) {
 		return paginateItems(async (cursor) => {
-			const resp = await this.listFileVersions({
+			const request = {
 				pageSize: options?.pageSize ?? 1e3,
 				...cursor !== void 0 ? { startFileName: cursor.fileName } : {},
 				...cursor?.fileId !== void 0 ? { startFileId: cursor.fileId } : {},
 				...options?.prefix !== void 0 ? { prefix: options.prefix } : {},
-				...options?.delimiter !== void 0 ? { delimiter: options.delimiter } : {},
 				...options?.signal !== void 0 ? { signal: options.signal } : {}
-			});
+			};
+			const resp = options?.delimiter !== void 0 ? await this.listFileVersions({
+				...request,
+				delimiter: options.delimiter
+			}) : await this.listFileVersions(request);
 			return {
 				page: resp,
 				nextCursor: resp.nextFileName !== null ? {
@@ -37357,7 +38527,7 @@ var Bucket = class {
 	*/
 	paginateParts(largeFileId, options) {
 		return paginateItems(async (cursor) => {
-			const resp = await this.client.raw.listParts(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
+			const resp = await this.#client.raw.listParts(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
 				fileId: largeFileId,
 				maxPartCount: options?.pageSize ?? 1e3,
 				...cursor !== void 0 ? { startPartNumber: cursor } : {}
@@ -37371,7 +38541,7 @@ var Bucket = class {
 	/**
 	* Looks up the latest visible version of a file by name.
 	* Uses `listFileNames` under the hood; returns `null` when the file does not
-	* exist or its latest version is a hide marker.
+	* exist or is hidden.
 	* @param fileName - The exact file path to look up.
 	*
 	* @returns The latest {@link FileVersion}, or `null` if not found.
@@ -37381,7 +38551,7 @@ var Bucket = class {
 			prefix: fileName,
 			pageSize: 1
 		})).files.find((f) => f.fileName === fileName);
-		if (!match || match.action === "hide") return null;
+		if (!match) return null;
 		return match;
 	}
 	/**
@@ -37390,7 +38560,7 @@ var Bucket = class {
 	* no hide marker to remove (file is already visible or does not exist).
 	* @param fileName - The file path to unhide.
 	*
-	* @returns The deleted hide marker version, or `null` if nothing was hidden.
+	* @returns The deleted listed hide-marker row, or `null` if nothing was hidden.
 	*/
 	async unhideFile(fileName) {
 		const versions = (await this.listFileVersions({
@@ -37399,8 +38569,10 @@ var Bucket = class {
 		})).files.filter((f) => f.fileName === fileName);
 		if (versions.length === 0) return null;
 		const latest = versions[0];
-		if (latest?.action !== "hide") return null;
-		await this.deleteFileVersion(fileName, latest.fileId);
+		if (latest?.action !== FileAction.Hide) return null;
+		const latestFileId = latest.fileId;
+		if (typeof latestFileId !== "string") throw new Error(`unhideFile: listFileVersions returned a hide marker without a fileId for ${JSON.stringify(fileName)}`);
+		await this.deleteFileVersion(fileName, latestFileId);
 		return latest;
 	}
 	/**
@@ -37411,7 +38583,7 @@ var Bucket = class {
 	* @returns Metadata for the newly created hide marker.
 	*/
 	async hideFile(fileName, options) {
-		return this.client.raw.hideFile(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
+		return this.#client.raw.hideFile(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
 			bucketId: this.id,
 			fileName
 		}, options);
@@ -37430,7 +38602,7 @@ var Bucket = class {
 	* @param options - Optional governance and abort controls.
 	*/
 	async deleteFileVersion(fileName, fileId, options) {
-		await this.client.raw.deleteFileVersion(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
+		await this.#client.raw.deleteFileVersion(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
 			fileName,
 			fileId,
 			...options?.bypassGovernance !== void 0 ? { bypassGovernance: options.bypassGovernance } : {}
@@ -37445,7 +38617,7 @@ var Bucket = class {
 	* @returns Metadata about the cancelled large file.
 	*/
 	async cancelLargeFile(fileId) {
-		return this.client.raw.cancelLargeFile(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), { fileId });
+		return this.#client.raw.cancelLargeFile(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), { fileId });
 	}
 	/**
 	* Lists large files in this bucket that were started but never finished or
@@ -37455,7 +38627,7 @@ var Bucket = class {
 	* @returns The page of unfinished large files plus a continuation token.
 	*/
 	async listUnfinishedLargeFiles(options) {
-		return this.client.raw.listUnfinishedLargeFiles(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
+		return this.#client.raw.listUnfinishedLargeFiles(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
 			bucketId: this.id,
 			...options?.namePrefix !== void 0 ? { namePrefix: options.namePrefix } : {},
 			...options?.startFileId !== void 0 ? { startFileId: options.startFileId } : {},
@@ -37533,26 +38705,27 @@ var Bucket = class {
 				...startFileId !== void 0 ? { startFileId } : {}
 			});
 			for (const version of page.files) {
+				const fileId = listedVersionFileIdOrThrow(version);
 				if (dryRun) {
 					yield {
 						type: "skip",
 						fileName: version.fileName,
-						fileId: version.fileId
+						fileId
 					};
 					continue;
 				}
 				try {
-					await this.deleteFileVersion(version.fileName, version.fileId);
+					await this.deleteFileVersion(version.fileName, fileId);
 					yield {
 						type: "delete",
 						fileName: version.fileName,
-						fileId: version.fileId
+						fileId
 					};
 				} catch (err) {
 					yield {
 						type: "error",
 						fileName: version.fileName,
-						fileId: version.fileId,
+						fileId,
 						message: toError(err).message
 					};
 				}
@@ -37571,7 +38744,7 @@ var Bucket = class {
 	async copyFile(options) {
 		const { serverSideEncryption, destinationServerSideEncryption, signal, ...copyOptions } = options;
 		const destinationEncryption = destinationServerSideEncryption ?? serverSideEncryption;
-		return this.client.raw.copyFile(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
+		return this.#client.raw.copyFile(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
 			...copyOptions,
 			...destinationEncryption !== void 0 ? { destinationServerSideEncryption: destinationEncryption } : {}
 		}, signal !== void 0 ? { signal } : void 0);
@@ -37585,7 +38758,7 @@ var Bucket = class {
 	* @returns Metadata for the newly created destination file version.
 	*/
 	async copyLargeFile(options) {
-		return copyLargeFile(this.client.raw, this.client.accountInfo, {
+		return copyLargeFile(this.#client.raw, this.#client.accountInfo, {
 			sourceFileId: options.sourceFileId,
 			fileName: options.fileName,
 			...options.destinationBucketId !== void 0 ? { destinationBucketId: options.destinationBucketId } : { destinationBucketId: this.id },
@@ -37606,10 +38779,18 @@ var Bucket = class {
 	* @returns Updated bucket metadata.
 	*/
 	async update(options) {
-		return this.client.raw.updateBucket(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
-			accountId: accountId(this.client.accountInfo.getAccountId()),
-			bucketId: this.id,
-			...options
+		const { bucketInfo, bucketType, corsRules, defaultRetention, defaultServerSideEncryption, ifRevisionIs, lifecycleRules, replicationConfiguration } = options;
+		return this.#client.raw.updateBucket(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
+			...bucketType !== void 0 ? { bucketType } : {},
+			...bucketInfo !== void 0 ? { bucketInfo } : {},
+			...corsRules !== void 0 ? { corsRules } : {},
+			...defaultServerSideEncryption !== void 0 ? { defaultServerSideEncryption } : {},
+			...defaultRetention !== void 0 ? { defaultRetention } : {},
+			...lifecycleRules !== void 0 ? { lifecycleRules } : {},
+			...replicationConfiguration !== void 0 ? { replicationConfiguration } : {},
+			...ifRevisionIs !== void 0 ? { ifRevisionIs } : {},
+			accountId: accountId(this.#client.accountInfo.getAccountId()),
+			bucketId: this.id
 		});
 	}
 	/**
@@ -37618,17 +38799,18 @@ var Bucket = class {
 	* @returns The deleted bucket metadata.
 	*/
 	async delete() {
-		return this.client.deleteBucket(this.id);
+		return this.#client.deleteBucket(this.id);
 	}
 	/**
 	* Gets a download authorization token scoped to a file name prefix in this bucket.
 	* @param fileNamePrefix - Only authorize downloads of files starting with this prefix.
 	* @param validDurationInSeconds - How long the authorization is valid (1-604800 seconds).
 	*
-	* @returns The download authorization response containing a time-limited token.
+	* @returns The download authorization response containing a time-limited token. Use
+	* `downloadAuthorizationResponseForPersistence` before trusted serialization.
 	*/
 	async getDownloadAuthorization(fileNamePrefix, validDurationInSeconds) {
-		return this.client.raw.getDownloadAuthorization(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
+		return this.#client.raw.getDownloadAuthorization(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
 			bucketId: this.id,
 			fileNamePrefix,
 			validDurationInSeconds
@@ -37640,7 +38822,7 @@ var Bucket = class {
 	* @returns The current notification rules for this bucket.
 	*/
 	async getNotificationRules() {
-		return this.client.raw.getBucketNotificationRules(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), { bucketId: this.id });
+		return this.#client.raw.getBucketNotificationRules(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), { bucketId: this.id });
 	}
 	/**
 	* Replaces the event notification rules for this bucket.
@@ -37649,7 +38831,7 @@ var Bucket = class {
 	* @returns The updated notification rules for this bucket.
 	*/
 	async setNotificationRules(rules) {
-		return this.client.raw.setBucketNotificationRules(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
+		return this.#client.raw.setBucketNotificationRules(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
 			bucketId: this.id,
 			eventNotificationRules: rules
 		});
@@ -37664,7 +38846,7 @@ var Bucket = class {
 	* @returns The updated file retention metadata.
 	*/
 	async updateFileRetention(fileName, fileId, retention, options) {
-		return this.client.raw.updateFileRetention(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
+		return this.#client.raw.updateFileRetention(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
 			fileName,
 			fileId,
 			fileRetention: retention,
@@ -37680,7 +38862,7 @@ var Bucket = class {
 	* @returns The updated legal hold metadata.
 	*/
 	async updateFileLegalHold(fileName, fileId, legalHold) {
-		return this.client.raw.updateFileLegalHold(this.client.accountInfo.getApiUrl(), this.client.accountInfo.getAuthToken(), {
+		return this.#client.raw.updateFileLegalHold(this.#client.accountInfo.getApiUrl(), this.#client.accountInfo.getAuthToken(), {
 			fileName,
 			fileId,
 			legalHold
@@ -37704,7 +38886,7 @@ var Bucket = class {
 	* @throws If the bucket no longer exists.
 	*/
 	async refresh() {
-		const found = (await this.client.listBuckets({ bucketId: this.id }))[0];
+		const found = (await this.#client.listBuckets({ bucketId: this.id }))[0];
 		if (!found) throw new Error(`Bucket ${this.id} not found`);
 		return found.info;
 	}
@@ -37716,7 +38898,9 @@ var Bucket = class {
 	* write. For add/remove flows the helper methods below handle the
 	* refresh-then-set sequence for you.
 	*
-	* @returns The current {@link ReplicationConfiguration}.
+	* @returns The current readable replication wrapper. Its `value` is null
+	*   when no replication is configured or when the caller is not authorized
+	*   to read replication settings.
 	*/
 	async getReplication() {
 		return (await this.refresh()).replicationConfiguration;
@@ -37750,9 +38934,10 @@ var Bucket = class {
 	*
 	* @throws If no source-side replication exists yet and the caller did
 	*   not supply `sourceApplicationKeyId`.
+	* @throws If the caller is not authorized to read current replication settings.
 	*/
 	async addReplicationRule(rule, options) {
-		const current = (await this.refresh()).replicationConfiguration;
+		const current = readableReplicationConfigurationOrEmpty((await this.refresh()).replicationConfiguration, "addReplicationRule");
 		const existingSource = current.asReplicationSource;
 		const sourceKey = options?.sourceApplicationKeyId ?? existingSource?.sourceApplicationKeyId;
 		if (!sourceKey) throw new Error("addReplicationRule: no existing source-side replication; pass options.sourceApplicationKeyId");
@@ -37772,9 +38957,11 @@ var Bucket = class {
 	* @param replicationRuleName - Name of the rule to remove.
 	*
 	* @returns The updated bucket metadata.
+	*
+	* @throws If the caller is not authorized to read current replication settings.
 	*/
 	async removeReplicationRule(replicationRuleName) {
-		const current = (await this.refresh()).replicationConfiguration;
+		const current = readableReplicationConfigurationOrEmpty((await this.refresh()).replicationConfiguration, "removeReplicationRule");
 		const existingSource = current.asReplicationSource;
 		if (!existingSource) return this.setReplication(current);
 		const filtered = existingSource.replicationRules.filter((r) => r.replicationRuleName !== replicationRuleName);
@@ -37837,12 +39024,12 @@ var Bucket = class {
 	* Returns the current default Object Lock retention policy for new
 	* uploads to this bucket, refetched from B2.
 	*
-	* @returns The default {@link BucketRetentionPolicy} (which may be
-	*   `{ mode: 'none', period: null }` when Object Lock is enabled on the
-	*   bucket but no default is set).
+	* @returns The default {@link BucketDefaultRetention}, or `undefined` if
+	*   the file lock configuration is not readable. B2 represents no bucket
+	*   default retention as `{ mode: null, period: null }`.
 	*/
 	async getDefaultRetention() {
-		return (await this.refresh()).defaultRetention;
+		return bucket_bucketDefaultRetentionSnapshot(await this.refresh()).retention;
 	}
 	/**
 	* Sets (or clears, by passing `{ mode: 'none', period: null }`) the
@@ -37860,97 +39047,47 @@ var Bucket = class {
 		return this.update({ defaultRetention: policy });
 	}
 };
-//#endregion
 
 
 //# sourceMappingURL=bucket.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/auth/realms.js
-
-
-//#region src/auth/realms.ts
-var VERIFIED_REALM_URLS = {
-	/** Public production B2 Native API authorize endpoint. */
-	production: "https://api.backblazeb2.com",
-	/** Backblaze staging authorize endpoint from the official Python SDK realm map. */
-	staging: "https://api.backblaze.net"
-};
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/http/non-idempotent-mutations.js
+// src/http/non-idempotent-mutations.ts
+/** Partner API endpoints that must not be automatically replayed. */
+var PARTNER_NON_IDEMPOTENT_MUTATION_ENDPOINTS = [
+	"b2_create_group_member",
+	"b2_eject_group_member",
+	"b2_reserve_trial_create_account"
+];
+/** Computer Backup API endpoints that must not be automatically replayed. */
+var BACKUP_NON_IDEMPOTENT_MUTATION_ENDPOINTS = ["bz_delete_computer"];
+var PARTNER_NON_IDEMPOTENT_MUTATION_ENDPOINT_SET = new Set(PARTNER_NON_IDEMPOTENT_MUTATION_ENDPOINTS);
+var BACKUP_NON_IDEMPOTENT_MUTATION_ENDPOINT_SET = new Set(BACKUP_NON_IDEMPOTENT_MUTATION_ENDPOINTS);
 /**
-* Built-in realm aliases to their `b2_authorize_account` base API URLs.
-* The object remains a mutable `Record<string, string>` for source
-* compatibility with earlier SDK versions that let applications add local
-* aliases. SDK internals validate only the built-in aliases in
-* `VERIFIED_REALM_URLS`; pass direct custom realm URLs to `B2Client` instead
-* of relying on mutation for new code.
+* Checks whether a Partner endpoint name is a non-idempotent mutation.
+*
+* @param endpoint - Partner endpoint name parsed from the request URL.
+*
+* @returns Whether the endpoint must opt out of automatic replay.
 */
-var REALM_URLS = { ...VERIFIED_REALM_URLS };
-var HTTP_REALM_URL_WITH_HOST = /^https?:\/\/[^/?#]/i;
-function parseAbsoluteRealmUrl(realmUrl) {
-	try {
-		return new URL(realmUrl);
-	} catch {
-		return null;
-	}
-}
-function realmUrlForError(realmUrl, url = parseAbsoluteRealmUrl(realmUrl)) {
-	return url_redaction_redactUrlForError(url ?? realmUrl, { invalidUrlLabel: "<invalid realm URL>" });
-}
-function isLoopbackHost(hostname) {
-	const host = hostname.toLowerCase();
-	if (host === "[::1]" || host === "::1") return true;
-	const parts = host.split(".");
-	return parts.length === 4 && parts[0] === "127" && parts.every((part) => /^\d+$/.test(part) && Number(part) <= 255);
-}
-function assertAuthorizableRealmScheme(realmUrl, url) {
-	if ((url.protocol === "https:" || url.protocol === "http:") && (!HTTP_REALM_URL_WITH_HOST.test(realmUrl) || url.hostname === "")) throw new B2RealmConfigurationError(`realm URL must be an absolute HTTP(S) URL with a hostname for authorization: ${realmUrlForError(realmUrl, url)}`);
-	if (url.protocol === "https:") return;
-	if (url.protocol === "http:" && isLoopbackHost(url.hostname)) return;
-	if (url.protocol === "http:") throw new B2RealmConfigurationError(`refusing to send credentials over plaintext HTTP realm: ${realmUrlForError(realmUrl, url)}`);
-	throw new B2RealmConfigurationError(`realm URL must use HTTPS or loopback IP HTTP for authorization: ${realmUrlForError(realmUrl, url)}`);
-}
-function assertRealmBaseUrl(realmUrl, url) {
-	if (url.username === "" && url.password === "" && url.search === "" && url.hash === "") return;
-	throw new B2RealmConfigurationError(`realm URL must not include credentials, query, or fragment for authorization: ${realmUrlForError(realmUrl, url)}`);
+function isPartnerNonIdempotentMutationEndpoint(endpoint) {
+	return endpoint !== void 0 && PARTNER_NON_IDEMPOTENT_MUTATION_ENDPOINT_SET.has(endpoint);
 }
 /**
-* Validate a realm URL before it is used for credential-bearing authorization.
-* Any accepted custom HTTPS host receives the application key during authorize;
-* do not derive custom realm URLs from untrusted input. Realm URLs must be base
-* URLs without userinfo, query strings, or fragments.
+* Checks whether a Computer Backup endpoint name is a non-idempotent mutation.
 *
-* @param realmUrl - The resolved realm URL to validate.
+* @param endpoint - Computer Backup endpoint name parsed from the request URL.
 *
-* @throws B2RealmConfigurationError when the realm URL is not absolute, is not
-* a base URL, uses an unsupported scheme, or uses non-loopback plaintext HTTP.
-* Loopback IP HTTP is accepted only for local testing and sends the application
-* key unencrypted to whichever process is listening on that address and port.
+* @returns Whether the endpoint must opt out of automatic replay.
 */
-function assertSecureRealmUrl(realmUrl) {
-	const url = parseAbsoluteRealmUrl(realmUrl);
-	if (url === null) throw new B2RealmConfigurationError(`realm URL must be absolute for authorization: ${realmUrlForError(realmUrl, url)}`);
-	assertRealmBaseUrl(realmUrl, url);
-	assertAuthorizableRealmScheme(realmUrl, url);
+function isBackupNonIdempotentMutationEndpoint(endpoint) {
+	return endpoint !== void 0 && BACKUP_NON_IDEMPOTENT_MUTATION_ENDPOINT_SET.has(endpoint);
 }
-function isRealmName(realm) {
-	return Object.hasOwn(VERIFIED_REALM_URLS, realm);
-}
-/**
-* Resolve a realm name to its base API URL. Unknown strings are returned
-* unchanged so callers can resolve custom aliases before authorization.
-*
-* @param realm - The realm name or direct URL to resolve.
-*
-* @returns The mapped base API URL for a known realm, otherwise `realm`.
-*/
-function getRealmUrl(realm) {
-	return isRealmName(realm) ? VERIFIED_REALM_URLS[realm] : realm;
-}
-//#endregion
 
 
-//# sourceMappingURL=realms.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/http/url-guard.js
+//# sourceMappingURL=non-idempotent-mutations.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/http/url-guard.js
 
-//#region src/http/url-guard.ts
+// src/http/url-guard.ts
 /**
 * URL allow-list guard. Defends against SSRF / URL-substitution attacks where
 * a compromised or hostile B2 endpoint returns an upload URL pointing at an
@@ -37970,6 +39107,7 @@ function getRealmUrl(realm) {
 *   2. Well-known internal hostnames (`localhost`, `metadata`,
 *      `metadata.google.internal`, `.internal`, `.local`).
 *   3. Hosts not matching any allowed suffix once the SDK is locked.
+*   4. Non-HTTPS URLs on otherwise allowed hosts.
 *
 * Users supplying a custom `transport` to `B2Client` bypass the guard. That
 * is their responsibility to document for their threat model.
@@ -38014,9 +39152,9 @@ var UrlGuard = class {
 	}
 	/**
 	* Validate `rawUrl` against the allow-list. Throws {@link B2SsrfError} if
-	* the URL points at a literal IP, a known-internal hostname, or a host
-	* outside the allowed suffixes. Permissive (no-op) when no suffixes have
-	* been configured yet.
+	* the URL points at a literal IP, a known-internal hostname, a host outside
+	* the allowed suffixes, or a non-HTTPS URL. Permissive (no-op) when no
+	* suffixes have been configured yet.
 	*
 	* @param rawUrl - The URL the caller is about to fetch.
 	*
@@ -38033,8 +39171,8 @@ var UrlGuard = class {
 		const host = parsed.hostname.toLowerCase();
 		if (isLiteralIp(host)) throw new B2SsrfError(`literal IP host not allowed by SSRF guard (use a hostname): ${host}`, rawUrl);
 		if (isInternalHostname(host)) throw new B2SsrfError(`internal hostname not allowed by SSRF guard: ${host}`, rawUrl);
-		if (hostMatchesAnyAllowedSuffix(host, this.allowedSuffixes)) return;
-		throw new B2SsrfError(`host outside allowed B2 realm: ${host} (allowed suffixes: ${this.allowedSuffixes.join(", ")})`, rawUrl);
+		if (!hostMatchesAnyAllowedSuffix(host, this.allowedSuffixes)) throw new B2SsrfError(`host outside allowed B2 realm: ${host} (allowed suffixes: ${this.allowedSuffixes.join(", ")})`, rawUrl);
+		if (parsed.protocol !== "https:") throw new B2SsrfError(`non-HTTPS URL not allowed by SSRF guard: ${parsed.protocol} on ${host}; use an HTTPS URL or a custom transport.`, rawUrl);
 	}
 };
 /**
@@ -38104,39 +39242,83 @@ function isInternalHostname(host) {
 	if (host.endsWith(".local")) return true;
 	return false;
 }
-//#endregion
 
 
 //# sourceMappingURL=url-guard.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/_virtual/_b2-sdk-version-json.js
-//#region \0b2-sdk-version-json
-var _b2_sdk_version_json_default = { "version": "0.3.0" };
-//#endregion
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/_virtual/_b2-sdk-version-json.js
+// \0b2-sdk-version-json
+var _b2_sdk_version_json_default = { "version": "0.6.0" };
 
 
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/version.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/version.js
 
-//#region src/version.ts
+// src/version.ts
 /**
 * Current SDK version. Read directly from package.json so there is no
 * second-source-of-truth to keep in sync — bumping `version` in package.json
-* automatically propagates here, into the SDK's User-Agent header, and into
-* the published artifact.
+* automatically propagates here and into the published artifact. The outbound
+* SDK User-Agent uses the resolved product version segment so source, CI,
+* `npm pack`, and prerelease builds advertise `dev` instead of a real-looking
+* release number.
 *
 * Works in every runtime the SDK targets:
 *   - Node 22.3+, Bun, Deno: native JSON import attributes.
-*   - Vite builds: the JSON import is replaced with a version-only shim so
-*     published runtime chunks do not carry unrelated package metadata.
+*   - Vite builds: the JSON import is replaced with a version-only shim, and
+*     the publish path injects the release-channel define as `published`.
+*     Other builds leave the define absent, so runtime chunks do not carry
+*     unrelated package metadata.
 *   - Vitest browser mode: Vite handles the import the same way as build.
 */
 var VERSION = _b2_sdk_version_json_default.version;
-//#endregion
+var configuredReleaseSignal = "published";
+function isStableSemver(version) {
+	return !(version.split("+", 1)[0] ?? version).includes("-");
+}
+/**
+* Resolve build version metadata from a version and positive release signal.
+*
+* @param version - Build semver read from package.json.
+* @param releaseSignal - Build-time release signal. Only `published` enables
+* the published channel, and prerelease semvers still resolve to `dev`.
+*
+* @returns The release-channel decision and User-Agent version segment.
+*/
+function resolveVersion(version, releaseSignal = "dev") {
+	const isStableVersion = isStableSemver(version);
+	const isRelease = releaseSignal === "published" && isStableVersion;
+	return {
+		version,
+		releaseChannel: isRelease ? "published" : "dev",
+		isPublishedRelease: isRelease,
+		productVersion: isRelease ? version : "dev"
+	};
+}
+var resolvedVersion = resolveVersion(VERSION, configuredReleaseSignal);
+/**
+* Current release channel. Defaults to `dev` unless the publish path injected
+* the positive release signal for a stable semver.
+*/
+var RELEASE_CHANNEL = resolvedVersion.releaseChannel;
+/**
+* Whether the current artifact is a stable package built through the publish path.
+*/
+var isPublishedRelease = resolvedVersion.isPublishedRelease;
+/**
+* Version segment for the SDK User-Agent product token.
+* Kept as a function because it is derived resolver output consumed by the
+* User-Agent builder, not a second version constant for callers to maintain.
+*
+* @returns The package semver for stable published releases, otherwise `dev`.
+*/
+function productVersion() {
+	return resolvedVersion.productVersion;
+}
 
 
 //# sourceMappingURL=version.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/http/user-agent.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/http/user-agent.js
 
-//#region src/http/user-agent.ts
+// src/http/user-agent.ts
 /**
 * Stable identifier Backblaze can grep server logs for to find every request
 * issued by this SDK regardless of how the User-Agent comment evolves.
@@ -38148,6 +39330,16 @@ var SDK_PRODUCT = "b2-sdk-typescript";
 * {@link SDK_PRODUCT} so log queries that grep on either token work.
 */
 var SDK_PACKAGE = "@backblaze-labs/b2-sdk";
+/**
+* Build the stable SDK product token for the User-Agent header.
+*
+* @param version - Version segment resolved by {@link productVersion}.
+*
+* @returns The `b2-sdk-typescript/<version-or-dev>` product token.
+*/
+function sdkProductToken(version = productVersion()) {
+	return `${SDK_PRODUCT}/${version}`;
+}
 /**
 * Best-effort detection of the JS runtime and host OS. Used to populate the
 * User-Agent comment so server-side logs can spot Bun/Deno adoption and
@@ -38217,20 +39409,20 @@ function getUserAgent(custom) {
 	];
 	if (os !== void 0) parts.push(os);
 	if (arch !== void 0) parts.push(arch);
-	const base = `${SDK_PRODUCT}/${VERSION} (${parts.join("; ")})`;
+	const base = `${sdkProductToken()} (${parts.join("; ")})`;
 	return custom ? `${custom} ${base}` : base;
 }
-//#endregion
 
 
 //# sourceMappingURL=user-agent.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/http/transport.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/http/transport.js
 
 
 
 
 
-//#region src/http/transport.ts
+
+// src/http/transport.ts
 var REDIRECT_STATUSES = /* @__PURE__ */ new Set([
 	301,
 	302,
@@ -38522,15 +39714,14 @@ function isAuthorizeEndpoint(url) {
 function isStartLargeFileEndpoint(url) {
 	return b2ApiEndpointName(url) === "b2_start_large_file";
 }
-function isPartnerMutationEndpoint(url) {
-	const endpoint = b2ApiEndpointName(url);
-	return endpoint === "b2_create_group_member" || endpoint === "b2_eject_group_member" || endpoint === "b2_reserve_trial_create_account";
+function isKnownPartnerNonIdempotentMutationEndpoint(url) {
+	return isPartnerNonIdempotentMutationEndpoint(b2ApiEndpointName(url));
 }
-function isBackupMutationEndpoint(url) {
-	return backupApiEndpointName(url) === "bz_delete_computer";
+function isKnownBackupNonIdempotentMutationEndpoint(url) {
+	return isBackupNonIdempotentMutationEndpoint(backupApiEndpointName(url));
 }
 function isNonIdempotentMutationRequest(request) {
-	return request.method === "POST" && (isPartnerMutationEndpoint(request.url) || isBackupMutationEndpoint(request.url));
+	return request.idempotent === false || request.method === "POST" && (isKnownPartnerNonIdempotentMutationEndpoint(request.url) || isKnownBackupNonIdempotentMutationEndpoint(request.url));
 }
 function b2ApiEndpointName(url) {
 	const segments = new URL(url).pathname.split("/").filter((segment) => segment.length > 0);
@@ -38545,7 +39736,8 @@ function backupApiEndpointName(url) {
 	if (!/^v\d+$/.test(segments[apiRootIndex + 2] ?? "")) return void 0;
 	return segments[apiRootIndex + 3];
 }
-function isReplayUnsafePostRequest(request) {
+function isReplayUnsafeRequest(request) {
+	if (request.idempotent === false) return true;
 	if (request.method !== "POST") return false;
 	return isUploadEndpoint(request.url) || isStartLargeFileEndpoint(request.url) || isFinishLargeFileEndpoint(request.url) || isNonIdempotentMutationRequest(request);
 }
@@ -38682,7 +39874,7 @@ var RetryTransport = class {
 				throwIfSignalAborted(request.signal);
 				if (isTerminalTransportError(err)) throw err;
 				const networkErr = new NetworkError(err instanceof Error ? err.message : "Network error", err);
-				if (isReplayUnsafePostRequest(request) || attempt === retryOptions.maxRetries) throw networkErr;
+				if (isReplayUnsafeRequest(request) || attempt === retryOptions.maxRetries) throw networkErr;
 				lastError = networkErr;
 				attempt += 1;
 			}
@@ -38698,12 +39890,129 @@ async function throwIfSignalAbortedAfterResponse(signal, response) {
 	} catch {}
 	throw reason;
 }
-//#endregion
 
 
 //# sourceMappingURL=transport.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/raw/url.js
-//#region src/raw/url.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/partner/redaction-placeholders.js
+// src/partner/redaction-placeholders.ts
+/** Placeholder used when a Partner token is serialized for logs or inspection. */
+var PARTNER_TOKEN_REDACTED = "[redacted Partner token]";
+/** Placeholder used when an application key secret is serialized for logs or inspection. */
+var APPLICATION_KEY_REDACTED = "[redacted application key]";
+
+
+//# sourceMappingURL=redaction-placeholders.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/bucket-validation.js
+
+
+
+// src/bucket-validation.ts
+var BUCKET_INFO_KEY_REGEX = new RegExp(BUCKET_INFO_KEY_PATTERN);
+var CORS_RULE_NAME_REGEX = new RegExp(CORS_RULE_NAME_PATTERN);
+var CORS_OPERATION_SET = new Set(CORS_ALLOWED_OPERATIONS);
+/**
+* Validates a bucketInfo record against B2's documented bucket metadata limits.
+*
+* @param bucketInfo - Caller-supplied bucketInfo record.
+*
+* @throws {@link B2BucketConfigurationError} When the record violates B2 limits.
+*/
+function assertValidBucketInfo(bucketInfo) {
+	if (!isObjectRecord(bucketInfo)) throw new B2BucketConfigurationError("bucketInfo", "bucketInfo must be an object", "invalid_bucket_info");
+	let totalValueBytes = 0;
+	for (const [key, value] of Object.entries(bucketInfo)) {
+		const keyBytes = utf8ByteLength(key);
+		if (keyBytes < 1 || keyBytes > 50) throw new B2BucketConfigurationError("bucketInfo", `bucketInfo key "${key}" must be 1-50 UTF-8 bytes`, "invalid_bucket_info");
+		if (key.startsWith("b2-")) throw new B2BucketConfigurationError("bucketInfo", `bucketInfo key "${key}" must not start with reserved prefix "b2-"`, "invalid_bucket_info");
+		if (!matchesEntirePattern(BUCKET_INFO_KEY_REGEX, key)) throw new B2BucketConfigurationError("bucketInfo", `bucketInfo key "${key}" must match ${BUCKET_INFO_KEY_PATTERN}`, "invalid_bucket_info");
+		if (typeof value !== "string") throw new B2BucketConfigurationError("bucketInfo", `bucketInfo value for "${key}" must be a string`, "invalid_bucket_info");
+		totalValueBytes += utf8ByteLength(value);
+		if (totalValueBytes > 1e4) throw new B2BucketConfigurationError("bucketInfo", `bucketInfo values total ${totalValueBytes} UTF-8 bytes exceeds the ${BUCKET_INFO_VALUES_MAX_BYTES}-byte limit`, "invalid_bucket_info");
+	}
+}
+/**
+* Validates CORS rules against B2's documented bucket CORS limits.
+*
+* @param corsRules - Caller-supplied CORS rule list.
+*
+* @throws {@link B2BucketConfigurationError} When any rule violates B2 limits.
+*/
+function assertValidCorsRules(corsRules) {
+	if (!Array.isArray(corsRules)) throw new B2BucketConfigurationError("corsRules", "corsRules must be an array");
+	if (corsRules.length > 100) throw new B2BucketConfigurationError("corsRules", `corsRules cannot have more than 100 rules (got ${corsRules.length})`);
+	const names = /* @__PURE__ */ new Set();
+	for (const [index, rule] of corsRules.entries()) {
+		const rulePath = `corsRules[${index}]`;
+		if (!isObjectRecord(rule)) throw new B2BucketConfigurationError("corsRules", `${rulePath} must be an object`);
+		const ruleName = readRequiredString(rule, "corsRuleName", `${rulePath}.corsRuleName`);
+		if (ruleName.length < 6 || ruleName.length > 63) throw new B2BucketConfigurationError("corsRules", `${rulePath}.corsRuleName must be 6-63 characters`);
+		if (!matchesEntirePattern(CORS_RULE_NAME_REGEX, ruleName)) throw new B2BucketConfigurationError("corsRules", `${rulePath}.corsRuleName must match ${CORS_RULE_NAME_PATTERN}`);
+		if (ruleName.startsWith("b2-")) throw new B2BucketConfigurationError("corsRules", `${rulePath}.corsRuleName must not start with reserved prefix "b2-"`);
+		if (names.has(ruleName)) throw new B2BucketConfigurationError("corsRules", `${rulePath}.corsRuleName must be unique within the bucket`);
+		names.add(ruleName);
+		const allowedOrigins = readRequiredStringArray(rule, "allowedOrigins", `${rulePath}.allowedOrigins`);
+		if (allowedOrigins.length === 0) throw new B2BucketConfigurationError("corsRules", `${rulePath}.allowedOrigins must contain at least one item`);
+		const allowedOperations = readRequiredStringArray(rule, "allowedOperations", `${rulePath}.allowedOperations`);
+		if (allowedOperations.length === 0) throw new B2BucketConfigurationError("corsRules", `${rulePath}.allowedOperations must contain at least one item`);
+		for (const operation of allowedOperations) if (!CORS_OPERATION_SET.has(operation)) throw new B2BucketConfigurationError("corsRules", `${rulePath}.allowedOperations contains unsupported operation "${operation}"`);
+		const allowedHeaders = readNullableStringArray(rule, "allowedHeaders", `${rulePath}.allowedHeaders`);
+		const exposeHeaders = readNullableStringArray(rule, "exposeHeaders", `${rulePath}.exposeHeaders`);
+		const maxAgeSeconds = rule["maxAgeSeconds"];
+		if (!Number.isSafeInteger(maxAgeSeconds) || maxAgeSeconds < 0) throw new B2BucketConfigurationError("corsRules", `${rulePath}.maxAgeSeconds must be a non-negative safe integer`);
+		if (maxAgeSeconds > 86400) throw new B2BucketConfigurationError("corsRules", `${rulePath}.maxAgeSeconds must be at most ${CORS_MAX_AGE_SECONDS_MAX}`);
+		const ruleBytes = utf8ByteLength(ruleName) + sumStringBytes(allowedOrigins) + sumStringBytes(allowedOperations) + sumStringBytes(allowedHeaders ?? []) + sumStringBytes(exposeHeaders ?? []);
+		if (ruleBytes >= 1e3) throw new B2BucketConfigurationError("corsRules", `${rulePath} size ${ruleBytes} UTF-8 bytes must be less than ${CORS_RULE_MAX_BYTES} bytes`);
+	}
+}
+/**
+* Validates the bucket configuration fields common to create and update calls.
+*
+* @param request - Bucket create/update request.
+*
+* @throws {@link B2BucketConfigurationError} When any provided bucketInfo or
+* CORS field violates B2 limits.
+*/
+function assertValidBucketConfiguration(request) {
+	if (request.bucketInfo !== void 0) assertValidBucketInfo(request.bucketInfo);
+	if (request.corsRules !== void 0) assertValidCorsRules(request.corsRules);
+}
+function isObjectRecord(value) {
+	return typeof value === "object" && value !== null && !Array.isArray(value);
+}
+function matchesEntirePattern(regex, value) {
+	return regex.exec(value)?.[0] === value;
+}
+function readRequiredString(record, key, path) {
+	const value = record[key];
+	if (typeof value !== "string") throw new B2BucketConfigurationError("corsRules", `${path} must be a string`);
+	return value;
+}
+function readRequiredStringArray(record, key, path) {
+	const value = record[key];
+	if (!Array.isArray(value)) throw new B2BucketConfigurationError("corsRules", `${path} must be an array`);
+	for (const [index, item] of value.entries()) if (typeof item !== "string") throw new B2BucketConfigurationError("corsRules", `${path}[${index}] must be a string`);
+	return value;
+}
+function readNullableStringArray(record, key, path) {
+	const value = record[key];
+	if (value === null || value === void 0) return null;
+	if (!Array.isArray(value)) throw new B2BucketConfigurationError("corsRules", `${path} must be an array, null, or omitted`);
+	for (const [index, item] of value.entries()) if (typeof item !== "string") throw new B2BucketConfigurationError("corsRules", `${path}[${index}] must be a string`);
+	return value;
+}
+function sumStringBytes(values) {
+	let total = 0;
+	for (const value of values) total += utf8ByteLength(value);
+	return total;
+}
+function utf8ByteLength(value) {
+	return utf8Encoder.encode(value).byteLength;
+}
+
+
+//# sourceMappingURL=bucket-validation.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/raw/url.js
+// src/raw/url.ts
 var SLASH = "/";
 var BACKSLASH = "\\";
 var VERSION_PREFIX = "v";
@@ -38809,18 +40118,20 @@ function b2Url(baseUrl, { prefix = "b2api", version, endpoint }) {
 	].filter((segment) => segment !== void 0).filter((segment) => segment.length > 0).join(SLASH);
 	return path.length === 0 ? base : `${base}/${path}`;
 }
-//#endregion
 
 
 //# sourceMappingURL=url.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/raw/index.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/raw/index.js
 
 
 
 
 
 
-//#region src/raw/index.ts
+
+
+
+// src/raw/index.ts
 /**
 * Low-level 1:1 bindings for every B2 native API endpoint.
 *
@@ -38828,14 +40139,16 @@ function b2Url(baseUrl, { prefix = "b2api", version, endpoint }) {
 * with fully typed request and response objects. No retry logic, no URL pooling,
 * no automatic reauthorization. Use this when you need precise control over
 * individual API calls; for most use cases prefer the high-level `B2Client`.
+* Returned authorization tokens remain directly readable through non-enumerable
+* accessors. Object spread and property enumeration omit them; use the response's
+* `*ResponseForPersistence` helper before trusted serialization.
+* SDK-built B2 native storage API URLs use `/b2api/v4`. JSON endpoints use
+* POST request bodies, including read/list endpoints whose API docs also show
+* GET query examples but document POST JSON compatibility.
 *
 * @packageDocumentation
 */
-var B2_NATIVE_API_V3 = {
-	prefix: "b2api",
-	version: "v3"
-};
-var B2_NATIVE_API_V4 = {
+var B2_NATIVE_API = {
 	prefix: "b2api",
 	version: "v4"
 };
@@ -38857,6 +40170,21 @@ function assertCustomUploadTimestamp(value) {
 	if (value === void 0) return;
 	if (typeof value === "number" && Number.isSafeInteger(value) && value >= 0) return;
 	throw new TypeError("customUploadTimestamp must be a non-negative safe integer");
+}
+function assertSafeHttpHeaderValue(name, value) {
+	if (hasHttpHeaderControlByte(value)) throw new TypeError(`${name} must not contain HTTP control characters`);
+}
+function hasHttpHeaderControlByte(value) {
+	for (let i = 0; i < value.length; i += 1) {
+		const code = value.charCodeAt(i);
+		if (code <= 31 || code === 127) return true;
+	}
+	return false;
+}
+function setB2ContentFileInfoHeader(headers, key, optionName, value) {
+	if (!value) return;
+	assertSafeHttpHeaderValue(optionName, value);
+	Object.assign(headers, buildFileInfoHeaders({ [key]: value }));
 }
 function assertRawCustomUploadTimestamp(value) {
 	if (value === void 0 || value === null) return;
@@ -38954,19 +40282,24 @@ var RawClient = class {
 	* @param applicationKeyId - The application key ID for authentication.
 	* @param applicationKey - The application key secret.
 	* @param realmUrl - The B2 realm URL to authenticate against.
+	* @param options - Optional request controls.
 	*
-	* @returns The authorization response with API URLs and credentials.
+	* @returns The authorization response with API URLs and credentials. Direct token access is
+	* unchanged; use `authorizeAccountResponseForPersistence` before trusted serialization.
 	*/
-	async authorizeAccount(applicationKeyId, applicationKey, realmUrl = "https://api.backblazeb2.com") {
+	async authorizeAccount(applicationKeyId, applicationKey, realmUrl = "https://api.backblazeb2.com", options) {
 		assertSecureRealmUrl(realmUrl);
-		return normalizeAuthorizeAccountResponse(await (await this.transport.send({
+		const response = await this.transport.send({
 			url: b2Url(realmUrl, {
-				...B2_NATIVE_API_V4,
+				...B2_NATIVE_API,
 				endpoint: "b2_authorize_account"
 			}),
 			method: "GET",
-			headers: { Authorization: `Basic ${btoa(`${applicationKeyId}:${applicationKey}`)}` }
-		})).json());
+			headers: { Authorization: `Basic ${btoa(`${applicationKeyId}:${applicationKey}`)}` },
+			...options?.signal !== void 0 ? { signal: options.signal } : {},
+			...options?.retry !== void 0 ? { retry: options.retry } : {}
+		});
+		return redactAuthorizeAccountResponse(normalizeAuthorizeAccountResponse(await response.json()));
 	}
 	/**
 	* Calls {@link https://www.backblaze.com/apidocs/b2-create-bucket | b2_create_bucket}.
@@ -38977,6 +40310,7 @@ var RawClient = class {
 	* @returns The created bucket metadata.
 	*/
 	async createBucket(apiUrl, authToken, request) {
+		assertValidBucketConfiguration(request);
 		return this.postJson(apiUrl, authToken, "b2_create_bucket", request);
 	}
 	/**
@@ -39010,6 +40344,7 @@ var RawClient = class {
 	* @returns The updated bucket metadata.
 	*/
 	async updateBucket(apiUrl, authToken, request) {
+		assertValidBucketConfiguration(request);
 		return this.postJson(apiUrl, authToken, "b2_update_bucket", request);
 	}
 	/**
@@ -39020,10 +40355,11 @@ var RawClient = class {
 	* @param optionsOrSignal - Options bag or legacy abort signal.
 	* @param retry - Optional legacy per-request retry override.
 	*
-	* @returns The upload URL and authorization token.
+	* @returns The upload URL and authorization token. Use `getUploadUrlResponseForPersistence`
+	* before trusted serialization.
 	*/
 	async getUploadUrl(apiUrl, authToken, request, optionsOrSignal, retry) {
-		return this.postJson(apiUrl, authToken, "b2_get_upload_url", request, normalizeRawRequestOptions(optionsOrSignal, retry));
+		return redactGetUploadUrlResponse(await this.postJson(apiUrl, authToken, "b2_get_upload_url", request, normalizeRawRequestOptions(optionsOrSignal, retry)));
 	}
 	/**
 	* Implementation for both upload-file request-control signatures.
@@ -39037,6 +40373,9 @@ var RawClient = class {
 	*/
 	async uploadFile(uploadUrl, headers, body, optionsOrSignal, retry) {
 		const options = normalizeRawRequestOptions(optionsOrSignal, retry);
+		assertSafeHttpHeaderValue("authorization", headers.authorization);
+		assertSafeHttpHeaderValue("contentType", headers.contentType);
+		assertSafeHttpHeaderValue("contentSha1", headers.contentSha1);
 		const reqHeaders = {
 			Authorization: headers.authorization,
 			"X-Bz-File-Name": encoding_encodeFileName(headers.fileName),
@@ -39050,11 +40389,11 @@ var RawClient = class {
 			assertCustomUploadTimestamp(headers.customUploadTimestamp);
 			reqHeaders["X-Bz-Custom-Upload-Timestamp"] = String(headers.customUploadTimestamp);
 		}
-		if (headers.contentDisposition) reqHeaders["X-Bz-Info-b2-content-disposition"] = headers.contentDisposition;
-		if (headers.contentLanguage) reqHeaders["X-Bz-Info-b2-content-language"] = headers.contentLanguage;
-		if (headers.expires) reqHeaders["X-Bz-Info-b2-expires"] = headers.expires;
-		if (headers.cacheControl) reqHeaders["X-Bz-Info-b2-cache-control"] = headers.cacheControl;
-		if (headers.contentEncoding) reqHeaders["X-Bz-Info-b2-content-encoding"] = headers.contentEncoding;
+		setB2ContentFileInfoHeader(reqHeaders, "b2-content-disposition", "contentDisposition", headers.contentDisposition);
+		setB2ContentFileInfoHeader(reqHeaders, "b2-content-language", "contentLanguage", headers.contentLanguage);
+		setB2ContentFileInfoHeader(reqHeaders, "b2-expires", "expires", headers.expires);
+		setB2ContentFileInfoHeader(reqHeaders, "b2-cache-control", "cacheControl", headers.cacheControl);
+		setB2ContentFileInfoHeader(reqHeaders, "b2-content-encoding", "contentEncoding", headers.contentEncoding);
 		applyEncryptionHeaders(reqHeaders, headers.serverSideEncryption);
 		applyRetentionHeaders(reqHeaders, headers.fileRetention);
 		applyLegalHoldHeader(reqHeaders, headers.legalHold);
@@ -39072,27 +40411,9 @@ var RawClient = class {
 			throw uploadResponseBodyError(err, options?.signal);
 		}
 	}
-	/**
-	* Calls {@link https://www.backblaze.com/apidocs/b2-list-file-names | b2_list_file_names}.
-	* @param apiUrl - The B2 API base URL.
-	* @param authToken - The authorization token.
-	* @param request - The API request parameters.
-	* @param options - Optional request controls such as an abort signal.
-	*
-	* @returns The list of file names and optional continuation token.
-	*/
 	async listFileNames(apiUrl, authToken, request, options) {
 		return normalizeFileVersionListSha1(await this.postJson(apiUrl, authToken, "b2_list_file_names", request, options));
 	}
-	/**
-	* Calls {@link https://www.backblaze.com/apidocs/b2-list-file-versions | b2_list_file_versions}.
-	* @param apiUrl - The B2 API base URL.
-	* @param authToken - The authorization token.
-	* @param request - The API request parameters.
-	* @param options - Optional request controls such as an abort signal.
-	*
-	* @returns The list of file versions and optional continuation token.
-	*/
 	async listFileVersions(apiUrl, authToken, request, options) {
 		return normalizeFileVersionListSha1(await this.postJson(apiUrl, authToken, "b2_list_file_versions", request, options));
 	}
@@ -39176,10 +40497,11 @@ var RawClient = class {
 	* @param optionsOrSignal - Options bag or legacy abort signal.
 	* @param retry - Optional legacy per-request retry override.
 	*
-	* @returns The upload part URL and authorization token.
+	* @returns The upload part URL and authorization token. Diagnostics redact the token; use
+	* `getUploadPartUrlResponseForPersistence` from `@backblaze-labs/b2-sdk/raw` before trusted serialization.
 	*/
 	async getUploadPartUrl(apiUrl, authToken, request, optionsOrSignal, retry) {
-		return this.postJson(apiUrl, authToken, "b2_get_upload_part_url", request, normalizeRawRequestOptions(optionsOrSignal, retry));
+		return redactGetUploadPartUrlResponse(await this.postJson(apiUrl, authToken, "b2_get_upload_part_url", request, normalizeRawRequestOptions(optionsOrSignal, retry)));
 	}
 	/**
 	* Implementation for both upload-part request-control signatures.
@@ -39193,6 +40515,8 @@ var RawClient = class {
 	*/
 	async uploadPart(uploadUrl, headers, body, optionsOrSignal, retry) {
 		const options = normalizeRawRequestOptions(optionsOrSignal, retry);
+		assertSafeHttpHeaderValue("authorization", headers.authorization);
+		assertSafeHttpHeaderValue("contentSha1", headers.contentSha1);
 		const reqHeaders = {
 			Authorization: headers.authorization,
 			"X-Bz-Part-Number": String(headers.partNumber),
@@ -39226,7 +40550,7 @@ var RawClient = class {
 	async finishLargeFile(apiUrl, authToken, request, options) {
 		const response = await this.transport.send({
 			url: b2Url(apiUrl, {
-				...B2_NATIVE_API_V3,
+				...B2_NATIVE_API,
 				endpoint: "b2_finish_large_file"
 			}),
 			method: "POST",
@@ -39297,7 +40621,7 @@ var RawClient = class {
 	async downloadFileById(downloadUrl, authToken, fileId, options) {
 		const headers = buildDownloadRequestHeaders(authToken, options);
 		const url = appendDownloadOverrides(`${b2Url(downloadUrl, {
-			...B2_NATIVE_API_V3,
+			...B2_NATIVE_API,
 			endpoint: "b2_download_file_by_id"
 		})}?fileId=${encodeURIComponent(fileId)}`, options);
 		const response = await this.transport.send({
@@ -39343,10 +40667,11 @@ var RawClient = class {
 	* @param authToken - The current session authorization token.
 	* @param request - The API request parameters.
 	*
-	* @returns The download authorization token for the specified file prefix.
+	* @returns The download authorization token for the specified file prefix. Use
+	* `downloadAuthorizationResponseForPersistence` before trusted serialization.
 	*/
 	async getDownloadAuthorization(apiUrl, authToken, request) {
-		return this.postJson(apiUrl, authToken, "b2_get_download_authorization", request);
+		return redactDownloadAuthorizationResponse(await this.postJson(apiUrl, authToken, "b2_get_download_authorization", request));
 	}
 	/**
 	* Calls {@link https://www.backblaze.com/apidocs/b2-create-key | b2_create_key}.
@@ -39357,7 +40682,7 @@ var RawClient = class {
 	* @returns The newly created application key with secret.
 	*/
 	async createKey(apiUrl, authToken, request) {
-		return normalizeKeyResponse(await this.postJson(apiUrl, authToken, "b2_create_key", normalizeCreateKeyRequest(request), void 0, B2_NATIVE_API_V4));
+		return normalizeKeyResponse(await this.postJson(apiUrl, authToken, "b2_create_key", normalizeCreateKeyRequest(request)));
 	}
 	/**
 	* Calls {@link https://www.backblaze.com/apidocs/b2-list-keys | b2_list_keys}.
@@ -39368,7 +40693,7 @@ var RawClient = class {
 	* @returns The list of application keys and optional continuation token.
 	*/
 	async listKeys(apiUrl, authToken, request) {
-		const response = await this.postJson(apiUrl, authToken, "b2_list_keys", request, void 0, B2_NATIVE_API_V4);
+		const response = await this.postJson(apiUrl, authToken, "b2_list_keys", request);
 		return {
 			...response,
 			keys: response.keys.map((key) => normalizeKeyResponse(key))
@@ -39383,7 +40708,7 @@ var RawClient = class {
 	* @returns The deleted application key metadata.
 	*/
 	async deleteKey(apiUrl, authToken, request) {
-		return normalizeKeyResponse(await this.postJson(apiUrl, authToken, "b2_delete_key", request, void 0, B2_NATIVE_API_V4));
+		return normalizeKeyResponse(await this.postJson(apiUrl, authToken, "b2_delete_key", request));
 	}
 	/**
 	* Calls {@link https://www.backblaze.com/apidocs/b2-update-file-retention | b2_update_file_retention}.
@@ -39436,14 +40761,13 @@ var RawClient = class {
 	* @param endpoint - The B2 API endpoint name.
 	* @param body - The JSON request body.
 	* @param options - Optional abort and per-request retry settings.
-	* @param urlOptions - B2 endpoint path prefix and version settings.
 	*
 	* @returns The parsed JSON response.
 	*/
-	async postJson(apiUrl, authToken, endpoint, body, options, urlOptions = B2_NATIVE_API_V3) {
+	async postJson(apiUrl, authToken, endpoint, body, options) {
 		return (await this.transport.send({
 			url: b2Url(apiUrl, {
-				...urlOptions,
+				...B2_NATIVE_API,
 				endpoint
 			}),
 			method: "POST",
@@ -39558,11 +40882,10 @@ function applyLegalHoldHeader(headers, legalHold) {
 	if (!legalHold) return;
 	headers["X-Bz-File-Legal-Hold"] = legalHold;
 }
-//#endregion
 
 
 //# sourceMappingURL=index.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/client.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/client.js
 
 
 
@@ -39573,7 +40896,13 @@ function applyLegalHoldHeader(headers, legalHold) {
 
 
 
-//#region src/client.ts
+
+
+
+
+
+
+// src/client.ts
 /**
 * High-level B2 client providing ergonomic access to buckets, files, and keys.
 *
@@ -39590,8 +40919,16 @@ function applyLegalHoldHeader(headers, legalHold) {
 var B2Client = class {
 	/** Low-level client for direct B2 API calls. */
 	raw;
-	/** Authorization state storage (tokens, URLs, capabilities). */
-	accountInfo;
+	/**
+	* Authorization state storage (tokens, URLs, capabilities). Custom stores
+	* should keep secrets out of enumerable properties so direct diagnostics and
+	* object spread do not expose them.
+	*
+	* @returns The configured authorization state store.
+	*/
+	get accountInfo() {
+		return this.#accountInfo;
+	}
 	/**
 	* SSRF allow-list applied by the default {@link FetchTransport}. `null` when
 	* a custom transport was supplied — in that case the SDK does not own the
@@ -39599,25 +40936,30 @@ var B2Client = class {
 	*/
 	urlGuard;
 	applicationKeyId;
-	applicationKey;
+	#applicationKey;
+	#accountInfo;
 	realmUrl;
 	userAllowedSuffixes;
 	resolvedUploadRetryOptions;
+	#retryUploadConnectionFaults;
+	reauthCoalescer;
 	/**
 	* Creates a new B2Client. Call {@link authorize} before making API requests.
 	* @param options - Configuration including credentials, realm, and transport settings.
 	*/
 	constructor(options) {
 		this.applicationKeyId = options.applicationKeyId;
-		this.applicationKey = options.applicationKey;
+		this.#applicationKey = options.applicationKey;
 		this.realmUrl = getRealmUrl(options.realm ?? "production");
-		this.accountInfo = options.accountInfo ?? new InMemoryAccountInfo();
-		bindAccountInfoAuthContext(this.accountInfo, this.realmUrl, this.applicationKeyId);
+		this.#accountInfo = options.accountInfo ?? new InMemoryAccountInfo();
+		bindAccountInfoAuthContext(this.#accountInfo, this.realmUrl, this.applicationKeyId);
 		this.userAllowedSuffixes = options.allowedHostSuffixes;
 		this.resolvedUploadRetryOptions = {
 			...DEFAULT_RETRY_OPTIONS,
 			...options.retry
 		};
+		this.#retryUploadConnectionFaults = resolveRetryUploadConnectionFaults(options.retryUploadConnectionFaults);
+		this.reauthCoalescer = new ReauthCoalescer((signal) => this.doReauthorize(signal));
 		let baseTransport;
 		if (options.transport !== void 0) {
 			baseTransport = options.transport;
@@ -39634,22 +40976,50 @@ var B2Client = class {
 		const retryTransport = new RetryTransport({
 			transport: baseTransport,
 			retry: this.resolvedUploadRetryOptions,
-			onReauth: () => this.reauthorize()
+			onReauth: (signal) => this.reauthorize(signal)
 		});
-		const cachedAuth = this.accountInfo.getAuth();
+		const cachedAuth = this.#accountInfo.getAuth();
 		if (cachedAuth !== null) this.lockUrlGuard(cachedAuth);
 		this.raw = new RawClient({ transport: retryTransport });
 	}
 	/**
 	* Authenticates with B2 and stores the authorization state. Must be called before other methods.
 	*
-	* @returns The authorization response containing tokens, URLs, and capabilities.
+	* @param options - Optional request controls.
+	*
+	* @returns The authorization response containing tokens, URLs, and capabilities. Direct token
+	* access is preserved; use `authorizeAccountResponseForPersistence` before trusted serialization.
 	*/
-	async authorize() {
-		const auth = await this.raw.authorizeAccount(this.applicationKeyId, this.applicationKey, this.realmUrl);
-		this.accountInfo.setAuth(auth);
+	async authorize(options) {
+		throwIfSignalAborted(options?.signal);
+		const auth = await this.raw.authorizeAccount(this.applicationKeyId, this.#applicationKey, this.realmUrl, options?.signal !== void 0 ? { signal: options.signal } : void 0);
+		throwIfSignalAborted(options?.signal);
+		this.#accountInfo.setAuth(authorizeAccountResponseForPersistence(auth));
 		this.lockUrlGuard(auth);
 		return auth;
+	}
+	/**
+	* Hides credentials and stored tokens from JSON diagnostics.
+	*
+	* @returns A safe summary without walking the account store or transport.
+	*/
+	toJSON() {
+		return {
+			type: "B2Client",
+			applicationKeyId: this.applicationKeyId,
+			credentials: APPLICATION_KEY_REDACTED,
+			realm: url_redaction_redactUrlForError(this.realmUrl),
+			authorized: this.#accountInfo.getAuth() !== null,
+			urlGuardAllowedSuffixes: this.urlGuard?.getAllowedSuffixes() ?? null
+		};
+	}
+	/**
+	* Hides credentials and stored tokens from Node's `util.inspect`.
+	*
+	* @returns The same safe summary used by JSON diagnostics.
+	*/
+	[Symbol.for("nodejs.util.inspect.custom")]() {
+		return this.toJSON();
 	}
 	lockUrlGuard(auth) {
 		if (this.urlGuard !== null) {
@@ -39663,11 +41033,15 @@ var B2Client = class {
 	* {@link RetryTransport} can rewrite the in-flight request's
 	* Authorization header before retrying.
 	*
+	* @param signal - Optional abort signal for the request that triggered reauthorization.
+	*
 	* @returns The fresh authorization token.
 	*/
-	async reauthorize() {
-		this.accountInfo.clear();
-		return (await this.authorize()).authorizationToken;
+	reauthorize(signal) {
+		return this.reauthCoalescer.run(signal);
+	}
+	async doReauthorize(signal) {
+		return (await this.authorize({ signal })).authorizationToken;
 	}
 	/**
 	* Creates a new B2 bucket.
@@ -39676,12 +41050,21 @@ var B2Client = class {
 	* @returns A {@link Bucket} handle for the newly created bucket.
 	*/
 	async createBucket(options) {
+		const { bucketInfo, bucketName, bucketType, corsRules, defaultRetention, defaultServerSideEncryption, fileLockEnabled, lifecycleRules, replicationConfiguration } = options;
 		const request = {
-			accountId: accountId(this.accountInfo.getAccountId()),
-			...options
+			...bucketInfo !== void 0 ? { bucketInfo } : {},
+			bucketName,
+			bucketType,
+			...corsRules !== void 0 ? { corsRules } : {},
+			...defaultServerSideEncryption !== void 0 ? { defaultServerSideEncryption } : {},
+			...defaultRetention !== void 0 ? { defaultRetention } : {},
+			...fileLockEnabled !== void 0 ? { fileLockEnabled } : {},
+			...lifecycleRules !== void 0 ? { lifecycleRules } : {},
+			...replicationConfiguration !== void 0 ? { replicationConfiguration } : {},
+			accountId: accountId(this.#accountInfo.getAccountId())
 		};
-		const info = await this.raw.createBucket(this.accountInfo.getApiUrl(), this.accountInfo.getAuthToken(), request);
-		return new Bucket(this, info, this.resolvedUploadRetryOptions);
+		const info = await this.raw.createBucket(this.#accountInfo.getApiUrl(), this.#accountInfo.getAuthToken(), request);
+		return new Bucket(this, info, this.resolvedUploadRetryOptions, this.#retryUploadConnectionFaults);
 	}
 	/**
 	* Lists buckets in the account, optionally filtered by ID, name, or type.
@@ -39690,10 +41073,10 @@ var B2Client = class {
 	* @returns An array of {@link Bucket} handles.
 	*/
 	async listBuckets(options) {
-		return (await this.raw.listBuckets(this.accountInfo.getApiUrl(), this.accountInfo.getAuthToken(), {
-			accountId: accountId(this.accountInfo.getAccountId()),
+		return (await this.raw.listBuckets(this.#accountInfo.getApiUrl(), this.#accountInfo.getAuthToken(), {
+			accountId: accountId(this.#accountInfo.getAccountId()),
 			...options
-		})).buckets.map((info) => new Bucket(this, info, this.resolvedUploadRetryOptions));
+		})).buckets.map((info) => new Bucket(this, info, this.resolvedUploadRetryOptions, this.#retryUploadConnectionFaults));
 	}
 	/**
 	* Looks up a single bucket by name.
@@ -39713,8 +41096,8 @@ var B2Client = class {
 	* @returns The deleted bucket metadata.
 	*/
 	async deleteBucket(id) {
-		return this.raw.deleteBucket(this.accountInfo.getApiUrl(), this.accountInfo.getAuthToken(), {
-			accountId: accountId(this.accountInfo.getAccountId()),
+		return this.raw.deleteBucket(this.#accountInfo.getApiUrl(), this.#accountInfo.getAuthToken(), {
+			accountId: accountId(this.#accountInfo.getAccountId()),
 			bucketId: id
 		});
 	}
@@ -39725,8 +41108,8 @@ var B2Client = class {
 	* @returns The full key including the secret (only returned at creation time).
 	*/
 	async createKey(options) {
-		return this.raw.createKey(this.accountInfo.getApiUrl(), this.accountInfo.getAuthToken(), {
-			accountId: accountId(this.accountInfo.getAccountId()),
+		return this.raw.createKey(this.#accountInfo.getApiUrl(), this.#accountInfo.getAuthToken(), {
+			accountId: accountId(this.#accountInfo.getAccountId()),
 			...options
 		});
 	}
@@ -39737,8 +41120,8 @@ var B2Client = class {
 	* @returns A page of application keys with an optional continuation token.
 	*/
 	async listKeys(options) {
-		return this.raw.listKeys(this.accountInfo.getApiUrl(), this.accountInfo.getAuthToken(), {
-			accountId: accountId(this.accountInfo.getAccountId()),
+		return this.raw.listKeys(this.#accountInfo.getApiUrl(), this.#accountInfo.getAuthToken(), {
+			accountId: accountId(this.#accountInfo.getAccountId()),
 			...options?.pageSize !== void 0 ? { maxKeyCount: options.pageSize } : {},
 			...options?.startApplicationKeyId !== void 0 ? { startApplicationKeyId: options.startApplicationKeyId } : {}
 		});
@@ -39778,7 +41161,7 @@ var B2Client = class {
 	* @returns The deleted application key metadata.
 	*/
 	async deleteKey(applicationKeyId) {
-		return this.raw.deleteKey(this.accountInfo.getApiUrl(), this.accountInfo.getAuthToken(), { applicationKeyId });
+		return this.raw.deleteKey(this.#accountInfo.getApiUrl(), this.#accountInfo.getAuthToken(), { applicationKeyId });
 	}
 	/**
 	* Checks whether the authorized application key carries every capability in
@@ -39793,7 +41176,7 @@ var B2Client = class {
 	* @throws If {@link authorize} has not been called yet.
 	*/
 	hasCapabilities(needed) {
-		const auth = this.accountInfo.getAuth();
+		const auth = this.#accountInfo.getAuth();
 		if (!auth) throw new Error("Not authorized. Call authorize() first.");
 		const available = new Set(auth.apiInfo.storageApi.allowed.capabilities);
 		const missing = needed.filter((cap) => !available.has(cap));
@@ -39807,7 +41190,6 @@ function bindAccountInfoAuthContext(accountInfo, realmUrl, applicationKeyId) {
 	accountInfo.setApplicationKeyId?.(applicationKeyId);
 	accountInfo.setRealmUrl?.(realmUrl);
 }
-//#endregion
 
 
 //# sourceMappingURL=client.js.map
@@ -41192,14 +42574,14 @@ async function hasVisibleUploadAfter(bucket, prefix, startFileName) {
     return false;
 }
 
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/s3/index.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/s3/index.js
 
 
 
 
 
 
-//#region src/s3/index.ts
+// src/s3/index.ts
 var HTTP_HEADER_TOKEN = /^[!#$%&'*+\-.^_`|~0-9A-Za-z]+$/;
 var HTTP_MEDIA_TYPE = /^[!#$%&'*+\-.^_`|~0-9A-Za-z]+\/[!#$%&'*+\-.^_`|~0-9A-Za-z]+$/;
 var DEFAULT_NATIVE_DOWNLOAD_URL_EXPIRES_IN = 3600;
@@ -41541,7 +42923,6 @@ function isBrowserExecutableContentType(mediaType) {
 function isTrustedNativeDownloadHost(hostname) {
 	return TRUSTED_NATIVE_DOWNLOAD_HOST_SUFFIXES.some((suffix) => hostMatchesAllowedSuffix(hostname, suffix));
 }
-//#endregion
 
 
 //# sourceMappingURL=index.js.map
@@ -41787,15 +43168,15 @@ async function retentionCommand(bucket, inputs) {
     }
 }
 
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/streams/file-source.js
-//#region src/streams/file-source.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/streams/file-source.js
+// src/streams/file-source.ts
 var FILE_STREAM_CHUNK_SIZE = 16777216;
 var FILE_SOURCE_INTERNAL = Symbol("FileSource.internal");
 /** @internal */
 var fileSourceTestHooks = {};
 function getNodeFsSync() {
 	const fs = globalThis.process?.getBuiltinModule?.("node:fs");
-	if (!isNodeFsSync(fs)) throw new Error("FileSource constructor requires Node.js 22.3+ synchronous filesystem APIs; use FileSource.fromPath() when synchronous filesystem access is unavailable.");
+	if (!isNodeFsSync(fs)) throw new Error("FileSource constructor requires process.getBuiltinModule(\"node:fs\") with synchronous filesystem APIs; use FileSource.fromPath() when synchronous filesystem access is unavailable.");
 	return fs;
 }
 function isNodeFsSync(value) {
@@ -42070,12 +43451,52 @@ function constructFileSourceFromIdentity(path, identity) {
 		identity
 	}]);
 }
-//#endregion
 
 
 //# sourceMappingURL=file-source.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/actions/index.js
-//#region src/sync/actions/index.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/util/error-reason.js
+
+// src/util/error-reason.ts
+/**
+* Formats an unknown error for public diagnostics without leaking filesystem paths.
+*
+* @param err - Unknown thrown value.
+*
+* @returns A stable, sanitized reason.
+*/
+function sanitizeErrorReason(err) {
+	const error = toError(err);
+	const code = error.code;
+	if (typeof code === "string" && code.length > 0) {
+		const reason = cleanReason(code);
+		if (reason.length > 0) return reason;
+	}
+	const message = cleanReason(error.message);
+	if (message.length > 0 && !/[\\/]/.test(message)) return message;
+	const name = cleanReason(error.name);
+	if (name.length > 0) return name;
+	return "Error";
+}
+function cleanReason(value) {
+	let cleaned = "";
+	let sawNonWhitespace = false;
+	for (const char of value) {
+		const code = char.charCodeAt(0);
+		if (code < 32 || code === 127) continue;
+		if (!sawNonWhitespace) {
+			if (char.trim().length === 0) continue;
+			sawNonWhitespace = true;
+		}
+		cleaned += char;
+		if (cleaned.length >= 200) break;
+	}
+	return cleaned.trimEnd();
+}
+
+
+//# sourceMappingURL=error-reason.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/actions/index.js
+// src/sync/actions/index.ts
 /** Uploads a local file to B2. */
 var UploadAction = class {
 	relativePath;
@@ -42308,12 +43729,1252 @@ var SkipAction = class {
 		};
 	}
 };
-//#endregion
 
 
 //# sourceMappingURL=index.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/regexp-safety.js
-//#region src/sync/regexp-safety.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/sha1-options.js
+// src/sync/sha1-options.ts
+/** Default idle/no-progress timeout for SHA-1 reads. */
+var DEFAULT_SHA1_IDLE_TIMEOUT_MILLIS = 3e4;
+/** Default absolute deadline for one untrusted B2 SHA-1 verification read. */
+var DEFAULT_SHA1_VERIFICATION_TIMEOUT_MILLIS = 3e5;
+/**
+* Normalizes a user-provided SHA-1 timeout value.
+*
+* @param value - Optional timeout in milliseconds.
+* @param defaultValue - Default timeout when the value is missing or invalid.
+*
+* @returns A positive integer timeout in milliseconds.
+*/
+function normalizeSha1TimeoutMillis(value, defaultValue = DEFAULT_SHA1_IDLE_TIMEOUT_MILLIS) {
+	if (value === void 0 || !Number.isFinite(value) || value < 1) return defaultValue;
+	return Math.floor(value);
+}
+
+
+//# sourceMappingURL=sha1-options.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/b2-sha1-reader.js
+
+
+
+// src/sync/b2-sha1-reader.ts
+var MAX_CONSECUTIVE_EMPTY_READ_CHUNKS = 1024;
+/**
+* Reads one non-empty stream chunk with an idle timeout and optional abort signal.
+* Empty chunks are not progress; too many consecutive empty chunks fail with the
+* same stalled-read diagnostic used for pending reads.
+*
+* @param reader - Locked reader to read from.
+* @param timeoutMillis - Idle timeout in milliseconds for this read.
+* @param stalledMessage - Error message used when the read makes no progress.
+* @param signal - Optional abort signal to observe while reading.
+*
+* @returns The next stream read result.
+*
+* @internal
+*/
+async function readStreamChunkWithTimeout(reader, timeoutMillis, stalledMessage, signal) {
+	let emptyChunks = 0;
+	while (true) {
+		const result = await readRawStreamChunkWithTimeout(reader, timeoutMillis, stalledMessage, signal);
+		if (result.done || result.value.byteLength > 0) return result;
+		emptyChunks += 1;
+		if (emptyChunks > MAX_CONSECUTIVE_EMPTY_READ_CHUNKS) throw new Error(stalledMessage);
+	}
+}
+async function readRawStreamChunkWithTimeout(reader, timeoutMillis, stalledMessage, signal) {
+	throwIfSignalAborted(signal);
+	let timeout;
+	let removeAbortListener;
+	const readPromise = reader.read();
+	const timeoutPromise = timeoutMillis === Number.POSITIVE_INFINITY ? void 0 : new Promise((_, reject) => {
+		timeout = setTimeout(() => {
+			reject(new Error(stalledMessage));
+		}, timeoutMillis);
+	});
+	const abortPromise = signal === void 0 ? void 0 : new Promise((_, reject) => {
+		const onAbort = () => {
+			reject(abortReason(signal));
+		};
+		signal.addEventListener("abort", onAbort, { once: true });
+		removeAbortListener = () => signal.removeEventListener("abort", onAbort);
+		if (signal.aborted) onAbort();
+	});
+	try {
+		if (timeoutPromise === void 0 && abortPromise === void 0) return await readPromise;
+		const candidates = [readPromise];
+		if (timeoutPromise !== void 0) candidates.push(timeoutPromise);
+		if (abortPromise !== void 0) candidates.push(abortPromise);
+		return await Promise.race(candidates);
+	} finally {
+		if (timeout !== void 0) clearTimeout(timeout);
+		removeAbortListener?.();
+		readPromise.catch(() => {});
+	}
+}
+/**
+* Hashes a B2 response body as SHA-1 with idle timeout, abort, and size checks.
+*
+* @param body - Response body stream to hash.
+* @param signal - Optional abort signal to observe while reading.
+* @param options - Optional timeout and byte-count limits.
+*
+* @returns The computed SHA-1 and number of bytes read.
+*
+* @internal
+*/
+async function hashReadableStreamSha1(body, signal, options) {
+	const hash = new IncrementalSha1();
+	const reader = body.getReader();
+	const idleTimeoutMillis = options?.idleTimeoutMillis ?? normalizeSha1TimeoutMillis(void 0);
+	const maxBytes = options?.maxBytes ?? Number.POSITIVE_INFINITY;
+	const expectedBytes = options?.expectedBytes;
+	let bytesRead = 0;
+	try {
+		while (true) {
+			const { done, value } = await readStreamChunkWithTimeout(reader, idleTimeoutMillis, `sha1 B2 read stalled for ${idleTimeoutMillis} ms`, signal);
+			if (done) break;
+			bytesRead += value.byteLength;
+			if (bytesRead > maxBytes) throw new Error(`sha1 B2 read exceeded ${maxBytes} byte verification budget`);
+			await hash.update(value);
+		}
+		if (expectedBytes !== void 0 && bytesRead !== expectedBytes) throw new Error(`sha1 B2 read ended after ${bytesRead} bytes, expected ${expectedBytes}`);
+		return {
+			contentSha1: await hash.digest(),
+			bytesRead
+		};
+	} catch (err) {
+		reader.cancel(err).catch(() => {});
+		throw err;
+	} finally {
+		reader.releaseLock();
+	}
+}
+/**
+* Applies an absolute verification deadline while forwarding parent aborts.
+*
+* @param signal - Optional parent abort signal.
+* @param timeoutMillis - Absolute deadline in milliseconds.
+* @param run - Operation to run with the derived deadline signal.
+*
+* @returns The operation result.
+*
+* @internal
+*/
+async function withSha1VerificationDeadline(signal, timeoutMillis, run) {
+	const controller = new AbortController();
+	const abortFromParent = () => controller.abort(signal?.reason);
+	if (signal?.aborted) abortFromParent();
+	signal?.addEventListener("abort", abortFromParent, { once: true });
+	let timeout;
+	const timeoutPromise = new Promise((_, reject) => {
+		timeout = setTimeout(() => {
+			const error = /* @__PURE__ */ new Error(`sha1 B2 verification exceeded ${timeoutMillis} ms`);
+			controller.abort(error);
+			reject(error);
+		}, timeoutMillis);
+	});
+	const runPromise = run(controller.signal);
+	try {
+		return await Promise.race([runPromise, timeoutPromise]);
+	} finally {
+		if (timeout !== void 0) clearTimeout(timeout);
+		signal?.removeEventListener("abort", abortFromParent);
+		runPromise.catch(() => {});
+	}
+}
+/**
+* Bounds B2 SHA-1 verification downloads to the selected object's size and optional ceiling.
+*
+* @param contentLength - Selected B2 object byte length.
+* @param ceiling - Optional lower verification budget.
+*
+* @returns The byte budget to enforce.
+*
+* @internal
+*/
+function normalizeSha1VerificationMaxBytes(contentLength, ceiling) {
+	const contentBudget = Math.max(0, Math.floor(contentLength));
+	if (ceiling === void 0) return contentBudget;
+	if (!Number.isFinite(ceiling) || ceiling < 0) return contentBudget;
+	return Math.min(contentBudget, Math.floor(ceiling));
+}
+
+
+//# sourceMappingURL=b2-sha1-reader.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/filesystem-errors.js
+
+// src/sync/filesystem-errors.ts
+/**
+* Formats local filesystem errors without including host filesystem paths.
+* @param err - Unknown filesystem error.
+*
+* @returns A path-independent code or error name.
+*/
+function localFilesystemErrorReason(err) {
+	const error = toError(err);
+	const code = cleanFilesystemErrorPart(error.code);
+	if (code !== "") return code;
+	const name = cleanFilesystemErrorPart(error.name);
+	if (name !== "") return name;
+	return "Error";
+}
+function cleanFilesystemErrorPart(value) {
+	if (typeof value !== "string") return "";
+	let cleaned = "";
+	for (const char of value) {
+		const code = char.charCodeAt(0);
+		if (code < 32 || code === 127) continue;
+		cleaned += char;
+		if (cleaned.length >= 80) break;
+	}
+	const trimmed = cleaned.trim();
+	return /[\\/]/.test(trimmed) ? "" : trimmed;
+}
+
+
+//# sourceMappingURL=filesystem-errors.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/path-safety.js
+// src/sync/path-safety.ts
+var RESERVED_SYNC_TEMP_FILE_RE = /^\.b2sdk-[0-9a-f]{24}-[^/\\]+-[0-9a-f]{32}\.partial$/i;
+var UUID_HEX_RE = /^[0-9a-f]{32}$/i;
+/**
+* Checks whether a basename is reserved for SDK-owned sync partial files.
+* @param name - Basename to inspect.
+*
+* @returns Whether the basename matches the SDK reserved partial-file pattern.
+*
+* @internal
+*/
+function isReservedSyncTempFileName(name) {
+	return RESERVED_SYNC_TEMP_FILE_RE.test(name);
+}
+/**
+* Rejects sync paths whose basename is reserved for SDK-owned temporary files.
+* @param relativePath - Sync-relative path using slash separators.
+*
+* @throws If any path segment uses the SDK's reserved temporary-file pattern.
+*
+* @internal
+*/
+function assertSyncPathAllowed(relativePath) {
+	if (relativePath.split(/[\\/]+/).filter(Boolean).some((part) => isReservedSyncTempFileName(part))) throw new Error(`Sync path uses reserved SDK temporary-file name: ${relativePath}`);
+}
+/**
+* Creates a download staging basename inside the SDK-reserved temp namespace.
+* @param finalName - Final destination basename.
+* @param uuid - UUID used to make the temp basename unique.
+*
+* @returns A basename that local and B2 scanners reject as SDK-owned temp data.
+*
+* @throws If the provided UUID cannot be normalized to 32 hex characters.
+*
+* @internal
+*/
+function makeReservedSyncTempFileName(finalName, uuid) {
+	if (finalName.length === 0 || /[\\/]/.test(finalName)) throw new Error("invalid sync temporary-file basename");
+	const hex = uuid.replaceAll("-", "").toLowerCase();
+	if (!UUID_HEX_RE.test(hex)) throw new Error("invalid sync temporary-file nonce");
+	return `.b2sdk-${hex.slice(0, 24)}-${finalName}-${hex}.partial`;
+}
+/**
+* Validates B2 relative names before they are materialized on a local filesystem.
+*
+* @param relPath - B2-style relative path.
+*
+* @returns Validated path segments.
+*
+* @throws When the path is empty, absolute, platform-ambiguous, or contains traversal.
+*
+* @internal
+*/
+function safeRelativePathSegments(relPath) {
+	assertSyncPathAllowed(relPath);
+	if (relPath.length === 0 || relPath.includes("\0") || relPath.includes("\\") || relPath.startsWith("/") || /^[A-Za-z]:/.test(relPath)) throw new Error("unsafe local destination path");
+	const segments = relPath.split("/");
+	if (segments.some((segment) => segment.length === 0 || segment === "." || segment === ".." || segment.includes(":") || segment.endsWith(".") || segment.endsWith(" ") || WINDOWS_RESERVED_NAME.test(segment))) throw new Error("unsafe local destination path");
+	return segments;
+}
+var WINDOWS_RESERVED_NAME = /^(con|prn|aux|nul|conin\$|conout\$|com[0-9\u00b9\u00b2\u00b3]|lpt[0-9\u00b9\u00b2\u00b3])(?:\..*)?$/i;
+/**
+* Throws if {@link target} is outside {@link root} or names the root itself.
+*
+* @param root - Resolved filesystem root.
+* @param target - Candidate path to validate.
+* @param path - Node path module.
+*
+* @throws When the target is outside the root or equal to the root.
+*
+* @internal
+*/
+function assertPathInsideRoot(root, target, path) {
+	const relative = path.relative(root, target);
+	if (relative.length === 0 || relative === ".." || relative.startsWith(`..${path.sep}`) || path.isAbsolute(relative)) throw new Error("unsafe local destination path");
+}
+/**
+* Returns the platform's no-follow open flag when available.
+*
+* @param constants - Node filesystem constants.
+*
+* @returns The `O_NOFOLLOW` bit or `0`.
+*
+* @internal
+*/
+function noFollowFlag(constants) {
+	return constants.O_NOFOLLOW ?? 0;
+}
+/**
+* Checks whether an unknown thrown value has a specific Node error code.
+*
+* @param err - Unknown thrown value.
+* @param code - Expected Node error code.
+*
+* @returns True when the value exposes the expected code.
+*
+* @internal
+*/
+function hasErrorCode(err, code) {
+	return err.code === code;
+}
+
+
+//# sourceMappingURL=path-safety.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/download-staging.js
+
+
+// src/sync/download-staging.ts
+/** @internal */
+var DOWNLOAD_STAGING_DIRECTORY_NAME = ".b2sdk-download-staging";
+/** @internal */
+var DOWNLOAD_STAGING_MARKER_NAME = ".b2sdk-staging-marker.partial";
+var CANONICAL_DOWNLOAD_STAGING_DIRECTORY_NAME = canonicalLocalFilesystemSegment(DOWNLOAD_STAGING_DIRECTORY_NAME);
+var DOWNLOAD_STAGING_ENTRY_SUFFIX = ".download";
+var STALE_DOWNLOAD_STAGING_AGE_MS = 864e5;
+var MAX_STAGING_CLEANUP_CONCURRENCY = 8;
+var MAX_CLEANUP_WARNING_ENTRIES = 3;
+/** @internal */
+var DOWNLOAD_STAGING_ACTIVITY_ENTRY_LIMIT = 1024;
+var reapedManagedDirectories = /* @__PURE__ */ new Map();
+var activeManagedDirectoryCreations = /* @__PURE__ */ new Map();
+/** @internal */
+var downloadStagingTestHooks = {};
+/**
+* Checks whether a single path segment matches the SDK-managed staging directory name.
+* @param segment - Candidate path segment.
+*
+* @returns True when the segment is the reserved staging directory name under
+* local filesystem canonicalization.
+*
+* @internal
+*/
+function isDownloadStagingDirectorySegment(segment) {
+	return segment !== void 0 && canonicalLocalFilesystemSegment(segment) === CANONICAL_DOWNLOAD_STAGING_DIRECTORY_NAME;
+}
+/**
+* Creates a private SDK-managed staging directory under a local sync root.
+* @param rootRealPath - Resolved local sync root path.
+* @param path - Node path module used for platform-specific path operations.
+* @param randomUUID - UUID provider used to create unique staging entries.
+* @param statForDeviceCheck - Stat function used to verify filesystem devices.
+* @param beforeStagingMarkerWrite - Test hook called before marker creation.
+* @param activityEntryLimit - Maximum entry count inspected for stale staging activity.
+* @param afterManagedStagingMarkerWrite - Test hook called after managed-root marker creation.
+*
+* @returns The resolved managed and per-run staging directory paths.
+*
+* @internal
+*/
+async function createDownloadStagingDirectory(rootRealPath, path, randomUUID, statForDeviceCheck, beforeStagingMarkerWrite, activityEntryLimit = DOWNLOAD_STAGING_ACTIVITY_ENTRY_LIMIT, afterManagedStagingMarkerWrite) {
+	const { chmod, lstat, mkdir, readdir, realpath, rm } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	const managedDirectory = path.join(rootRealPath, DOWNLOAD_STAGING_DIRECTORY_NAME);
+	const releaseManagedDirectoryCreation = retainDownloadStagingRootCreation(managedDirectory);
+	try {
+		try {
+			await mkdir(managedDirectory, { mode: PRIVATE_DOWNLOAD_DIRECTORY_MODE });
+		} catch (err) {
+			if (!hasErrorCode(err, "EEXIST")) throw err;
+		}
+		if (!(await lstat(managedDirectory)).isDirectory()) throw new Error(`unsafe local destination path: ${DOWNLOAD_STAGING_DIRECTORY_NAME} is not a directory`);
+		const realManagedDirectory = await realpath(managedDirectory);
+		assertPathInsideRoot(rootRealPath, realManagedDirectory, path);
+		await assertDownloadPathSameDevice(rootRealPath, realManagedDirectory, statForDeviceCheck, "unsafe local destination path: cannot stage download across filesystems");
+		if (!await isManagedDownloadStagingRoot(realManagedDirectory)) {
+			if ((await readdir(realManagedDirectory)).length > 0 && !await isManagedDownloadStagingRoot(realManagedDirectory)) throw new Error(`unsafe local destination path: ${DOWNLOAD_STAGING_DIRECTORY_NAME} is reserved for SDK download staging`);
+		}
+		await beforeStagingMarkerWrite?.(realManagedDirectory);
+		await writeStagingMarker(realManagedDirectory, path);
+		await afterManagedStagingMarkerWrite?.(realManagedDirectory);
+		/* v8 ignore next -- best-effort chmod */
+		await chmod(realManagedDirectory, PRIVATE_DOWNLOAD_DIRECTORY_MODE).catch(() => {});
+		await reapStaleDownloadStagingDirectoriesOnce(realManagedDirectory, path, Date.now(), activityEntryLimit);
+		const stagingDirectory = path.join(realManagedDirectory, `${Date.now()}-${randomUUID()}${DOWNLOAD_STAGING_ENTRY_SUFFIX}`);
+		await mkdir(stagingDirectory, { mode: PRIVATE_DOWNLOAD_DIRECTORY_MODE });
+		/* v8 ignore next -- best-effort chmod */
+		await chmod(stagingDirectory, PRIVATE_DOWNLOAD_DIRECTORY_MODE).catch(() => {});
+		try {
+			const realStagingDirectory = await realpath(stagingDirectory);
+			assertPathInsideRoot(realManagedDirectory, realStagingDirectory, path);
+			await assertDownloadPathSameDevice(rootRealPath, realStagingDirectory, statForDeviceCheck, "unsafe local destination path: cannot stage download across filesystems");
+			await beforeStagingMarkerWrite?.(realStagingDirectory);
+			await writeStagingMarker(realStagingDirectory, path);
+			return {
+				managedDirectory: realManagedDirectory,
+				stagingDirectory: realStagingDirectory
+			};
+		} catch (err) {
+			/* v8 ignore next -- best-effort cleanup */
+			await rm(stagingDirectory, {
+				recursive: true,
+				force: true
+			}).catch(() => {});
+			throw err;
+		}
+	} finally {
+		releaseManagedDirectoryCreation();
+	}
+}
+/**
+* Removes the SDK root marker and the now-empty SDK-managed staging root
+* once all per-run `.download` entries are gone.
+* @param rootRealPath - Resolved local sync root path.
+* @param managedDirectory - Resolved SDK-managed staging root path.
+* @param path - Node path module used for platform-specific path operations.
+*
+* @internal
+*/
+async function removeDownloadStagingRootMarkerAndDirectory(rootRealPath, managedDirectory, path) {
+	try {
+		await removeDownloadStagingRootMarkerAndDirectoryCore(rootRealPath, managedDirectory, path);
+	} catch (err) {
+		emitCleanupWarning(`failed to remove B2 SDK download staging root: ${localFilesystemErrorReason(err)}`);
+	}
+}
+async function removeDownloadStagingRootMarkerAndDirectoryCore(rootRealPath, managedDirectory, path) {
+	const { lstat, readdir, realpath, rmdir, unlink } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	if (downloadStagingRootCreationIsActive(managedDirectory)) return;
+	const managedStats = await lstat(managedDirectory).catch((err) => {
+		if (hasErrorCode(err, "ENOENT")) return void 0;
+		throw err;
+	});
+	if (managedStats === void 0 || !managedStats.isDirectory()) return;
+	const realManagedDirectory = await realpath(managedDirectory).catch((err) => {
+		if (hasErrorCode(err, "ENOENT")) return void 0;
+		throw err;
+	});
+	if (realManagedDirectory === void 0) return;
+	assertPathInsideRoot(rootRealPath, realManagedDirectory, path);
+	if (downloadStagingRootCreationIsActive(realManagedDirectory)) return;
+	const markerPath = path.join(realManagedDirectory, DOWNLOAD_STAGING_MARKER_NAME);
+	if ((await lstat(markerPath).catch((err) => {
+		if (hasErrorCode(err, "ENOENT")) return void 0;
+		throw err;
+	}))?.isFile() !== true) return;
+	await downloadStagingTestHooks.afterCleanupMarkerStat?.(realManagedDirectory);
+	const entries = await readdir(realManagedDirectory, { withFileTypes: true }).catch((err) => {
+		if (hasErrorCode(err, "ENOENT")) return void 0;
+		throw err;
+	});
+	if (entries === void 0) return;
+	if (entries.length !== 1 || entries[0]?.name !== ".b2sdk-staging-marker.partial") return;
+	if (await realpath(managedDirectory).catch(() => void 0) !== realManagedDirectory) return;
+	if (downloadStagingRootCreationIsActive(realManagedDirectory)) return;
+	await downloadStagingTestHooks.beforeCleanupMarkerUnlink?.(markerPath);
+	if (!await unlink(markerPath).then(() => true).catch((err) => {
+		if (hasErrorCode(err, "ENOENT")) return false;
+		throw err;
+	})) return;
+	try {
+		await rmdir(realManagedDirectory);
+	} catch (err) {
+		if (hasErrorCode(err, "ENOENT")) return;
+		if (hasErrorCode(err, "ENOTEMPTY") || hasErrorCode(err, "EEXIST")) {
+			await restoreDownloadStagingRootMarker(realManagedDirectory, path);
+			return;
+		}
+		await restoreDownloadStagingRootMarker(realManagedDirectory, path).catch((restoreErr) => {
+			emitCleanupWarning(`failed to restore B2 SDK download staging marker: ${localFilesystemErrorReason(restoreErr)}`);
+		});
+		throw err;
+	}
+}
+/**
+* Returns true when a scan-root entry is an SDK-managed download staging root.
+* @param directory - Candidate directory to inspect.
+*
+* @returns True when the directory contains SDK staging markers.
+*
+* @internal
+*/
+async function isManagedDownloadStagingRoot(directory) {
+	const { lstat, readdir } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	const path = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 6760, 19));
+	try {
+		if ((await lstat(path.join(directory, ".b2sdk-staging-marker.partial"))).isFile()) return true;
+	} catch (err) {
+		if (!hasErrorCode(err, "ENOENT")) return false;
+	}
+	let entries;
+	try {
+		entries = await readdir(directory, { withFileTypes: true });
+	} catch {
+		return false;
+	}
+	for (const entry of entries) {
+		if (!entry.isDirectory() || !entry.name.endsWith(DOWNLOAD_STAGING_ENTRY_SUFFIX)) continue;
+		try {
+			if ((await lstat(path.join(directory, entry.name, ".b2sdk-staging-marker.partial"))).isFile()) return true;
+		} catch {}
+	}
+	return false;
+}
+var PRIVATE_DOWNLOAD_FILE_MODE = 384;
+var PRIVATE_DOWNLOAD_DIRECTORY_MODE = 448;
+async function writeStagingMarker(directory, path) {
+	const { constants } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 3024, 19));
+	const { lstat, open } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	const markerPath = path.join(directory, DOWNLOAD_STAGING_MARKER_NAME);
+	let handle;
+	try {
+		handle = await open(markerPath, constants.O_WRONLY | constants.O_CREAT | constants.O_EXCL | noFollowFlag(constants), PRIVATE_DOWNLOAD_FILE_MODE);
+		/* v8 ignore next -- best-effort chmod */
+		await handle.chmod(PRIVATE_DOWNLOAD_FILE_MODE).catch(() => {});
+	} catch (err) {
+		if (hasErrorCode(err, "EEXIST") || 
+		/* v8 ignore next -- ELOOP depends on platform-specific O_NOFOLLOW behavior */
+		hasErrorCode(err, "ELOOP")) {
+			if ((await lstat(markerPath).catch(() => void 0))?.isFile() === true) return;
+			throw new Error("unsafe local destination path: staging marker is not a regular file");
+		}
+		throw err;
+	} finally {
+		/* v8 ignore next -- best-effort close */
+		await handle?.close().catch(() => {});
+	}
+}
+function retainDownloadStagingRootCreation(managedDirectory) {
+	activeManagedDirectoryCreations.set(managedDirectory, (activeManagedDirectoryCreations.get(managedDirectory) ?? 0) + 1);
+	return () => {
+		const count = activeManagedDirectoryCreations.get(managedDirectory);
+		/* v8 ignore next -- releases are paired with retains in a single closure */
+		if (count === void 0 || count <= 1) activeManagedDirectoryCreations.delete(managedDirectory);
+		else activeManagedDirectoryCreations.set(managedDirectory, count - 1);
+	};
+}
+function downloadStagingRootCreationIsActive(managedDirectory) {
+	return activeManagedDirectoryCreations.has(managedDirectory);
+}
+async function restoreDownloadStagingRootMarker(managedDirectory, path) {
+	const { lstat, realpath } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	if ((await lstat(managedDirectory).catch(() => void 0))?.isDirectory() !== true) return;
+	if (await realpath(managedDirectory).catch(() => void 0) !== managedDirectory) return;
+	await writeStagingMarker(managedDirectory, path);
+}
+/**
+* Verifies that a candidate path is on the same filesystem device as the root.
+* @param rootRealPath - Resolved local sync root path.
+* @param candidateRealPath - Resolved candidate path to compare.
+* @param statForDeviceCheck - Stat function used to read device IDs.
+* @param message - Error message used when devices differ.
+*
+* @internal
+*/
+async function assertDownloadPathSameDevice(rootRealPath, candidateRealPath, statForDeviceCheck, message) {
+	const [rootStats, candidateStats] = await Promise.all([statForDeviceCheck(rootRealPath), statForDeviceCheck(candidateRealPath)]);
+	if (rootStats.dev !== candidateStats.dev) throw new Error(message);
+}
+async function reapStaleDownloadStagingDirectoriesOnce(managedDirectory, path, nowMillis, activityEntryLimit) {
+	const previous = reapedManagedDirectories.get(managedDirectory);
+	if (previous !== void 0) {
+		await previous;
+		return;
+	}
+	const next = reapStaleDownloadStagingDirectories(managedDirectory, path, nowMillis, activityEntryLimit).finally(() => {
+		/* v8 ignore next -- this map entry cannot be replaced until the current cleanup settles */
+		if (reapedManagedDirectories.get(managedDirectory) === next) reapedManagedDirectories.delete(managedDirectory);
+	});
+	reapedManagedDirectories.set(managedDirectory, next);
+	await next;
+}
+async function reapStaleDownloadStagingDirectories(managedDirectory, path, nowMillis, activityEntryLimit) {
+	const { readdir, realpath, rm } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	let entries;
+	try {
+		entries = await readdir(managedDirectory, { withFileTypes: true });
+	} catch (err) {
+		/* v8 ignore next -- concurrent managed-root removal is a filesystem race without a stable hook */
+		if (hasErrorCode(err, "ENOENT")) return;
+		/* v8 ignore next -- platform-specific root permission failures cannot be simulated portably */
+		emitCleanupWarning(`failed to inspect B2 SDK download staging entries: ${localFilesystemErrorReason(err)}`);
+		return;
+	}
+	const cleanupErrors = [];
+	await forEachWithConcurrency(entries, MAX_STAGING_CLEANUP_CONCURRENCY, async (entry) => {
+		if (!entry.isDirectory() || !entry.name.endsWith(DOWNLOAD_STAGING_ENTRY_SUFFIX)) return;
+		const candidate = path.join(managedDirectory, entry.name);
+		const activity = await readManagedStagingEntryActivity(candidate, path, activityEntryLimit);
+		if (activity === void 0 || !stagingActivityIsStale(activity, nowMillis)) return;
+		const realCandidate = await realpath(candidate).catch(() => {
+			cleanupErrors.push({
+				entryName: entry.name,
+				operation: "inspect"
+			});
+		});
+		/* v8 ignore next -- requires a concurrent delete between activity read and realpath */
+		if (realCandidate === void 0) return;
+		try {
+			assertPathInsideRoot(managedDirectory, realCandidate, path);
+			const latestActivity = await readManagedStagingEntryActivity(candidate, path, activityEntryLimit);
+			if (latestActivity === void 0 || latestActivity.signature !== activity.signature || !stagingActivityIsStale(latestActivity, nowMillis))
+ /* v8 ignore next -- requires concurrent writes between the first and second activity reads */
+			return;
+			await rm(realCandidate, {
+				recursive: true,
+				force: true
+			});
+		} catch {
+			cleanupErrors.push({
+				entryName: entry.name,
+				operation: "remove"
+			});
+		}
+	});
+	if (cleanupErrors.length > 0) {
+		const noun = cleanupErrors.length === 1 ? "entry" : "entries";
+		emitCleanupWarning(`failed to reap ${cleanupErrors.length} stale B2 SDK download staging ${noun}: ${cleanupErrors.slice(0, MAX_CLEANUP_WARNING_ENTRIES).map(formatCleanupWarning).join("; ")}`);
+	}
+}
+async function readManagedStagingEntryActivity(candidate, path, activityEntryLimit) {
+	const { lstat, readdir } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	try {
+		const [directoryStats, markerStats] = await Promise.all([lstat(candidate), lstat(path.join(candidate, DOWNLOAD_STAGING_MARKER_NAME))]);
+		if (!directoryStats.isDirectory() || !markerStats.isFile()) return void 0;
+		const entries = await readdir(candidate, { withFileTypes: true });
+		if (entries.length > activityEntryLimit) return void 0;
+		const statsParts = [`.:${stagingStatsSignature(directoryStats)}`, `${DOWNLOAD_STAGING_MARKER_NAME}:${stagingStatsSignature(markerStats)}`];
+		let newestActivityMs = Math.max(stagingStatsActivityMs(directoryStats), stagingStatsActivityMs(markerStats));
+		for (const entry of [...entries].sort(compareDirectoryEntriesByName)) {
+			const stats = await lstat(path.join(candidate, entry.name));
+			statsParts.push(`${entry.name}:${stagingStatsSignature(stats)}`);
+			newestActivityMs = Math.max(newestActivityMs, stagingStatsActivityMs(stats));
+		}
+		return {
+			newestActivityMs,
+			signature: statsParts.join("|")
+		};
+	} catch {
+		return;
+	}
+}
+function compareDirectoryEntriesByName(a, b) {
+	if (a.name < b.name) return -1;
+	if (a.name > b.name) return 1;
+	/* v8 ignore next -- duplicate directory names cannot occur in a single readdir result */
+	return 0;
+}
+function stagingStatsActivityMs(stats) {
+	return stats.mtimeMs;
+}
+function stagingStatsSignature(stats) {
+	return `${stats.dev}:${stats.ino}:${stats.size}:${stats.mtimeMs}:${stats.ctimeMs}`;
+}
+function stagingActivityIsStale(activity, nowMillis) {
+	return nowMillis - activity.newestActivityMs >= STALE_DOWNLOAD_STAGING_AGE_MS;
+}
+function formatCleanupWarning(error) {
+	return `${error.operation} ${safeWarningName(error.entryName)}`;
+}
+function safeWarningName(name) {
+	const chars = Array.from(name);
+	const bounded = chars.slice(0, 80).join("");
+	const suffix = chars.length > 80 ? "..." : "";
+	return JSON.stringify(`${bounded.replace(/[^A-Za-z0-9._-]/g, "?")}${suffix}`);
+}
+function canonicalLocalFilesystemSegment(segment) {
+	return segment.normalize("NFC").toLocaleLowerCase("en-US");
+}
+async function forEachWithConcurrency(items, concurrency, fn) {
+	let index = 0;
+	const workers = Array.from({ length: Math.min(concurrency, items.length) }, async () => {
+		while (index < items.length) {
+			const item = items[index];
+			index += 1;
+			await fn(item);
+		}
+	});
+	await Promise.all(workers);
+}
+function emitCleanupWarning(message) {
+	globalThis.process?.emitWarning?.(message, { code: "B2SDK_DOWNLOAD_STAGING_CLEANUP_FAILED" });
+}
+
+
+//# sourceMappingURL=download-staging.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/local-file-identity.js
+// src/sync/local-file-identity.ts
+/**
+* Converts Node file stats into the sync scanner's persisted identity shape.
+* @param stats - Node file stats to convert.
+*
+* @returns The scanner identity stored with a local sync path.
+*
+* @internal
+*/
+function localFileIdentityFromStats(stats) {
+	return {
+		deviceId: stats.dev,
+		inode: stats.ino,
+		size: stats.size,
+		modTimeMillis: Math.floor(stats.mtimeMs),
+		changeTimeMillis: Math.floor(stats.ctimeMs)
+	};
+}
+/**
+* Verifies that current local stats still match a previously scanned regular file.
+* @param stats - Current filesystem stats for the candidate file.
+* @param path - Previously scanned local sync path.
+* @param operation - Operation name used in mutation diagnostics.
+* @param options - Platform and ctime comparison overrides for controlled filesystem moves.
+*
+* @throws If the current file is not the scanned regular file.
+*
+* @internal
+*/
+function assertSameScannedRegularFile(stats, path, operation = "upload", options = {}) {
+	const reason = `local file changed before ${operation}`;
+	if (!stats.isFile()) {
+		if (operation === "delete") throw Object.assign(/* @__PURE__ */ new Error(`${reason}: not a regular file`), { code: "EISDIR" });
+		throw new Error(`${reason}: not a regular file`);
+	}
+	if (stats.size !== path.size) throw new Error(`${reason}: size changed`);
+	const identity = path.fileIdentity;
+	if (identity === void 0) return;
+	if (!sameLocalIdentity(stats, identity, {
+		compareChangeTime: options.compareChangeTime,
+		platform: options.platform ?? currentPlatform()
+	})) throw new Error(reason);
+}
+function sameLocalIdentity(stats, identity, options) {
+	const compareChangeTime = options.compareChangeTime ?? local_file_identity_shouldComparePosixChangeTime(options.platform);
+	return (!local_file_identity_shouldComparePosixFileIdentity(options.platform) || stats.dev === identity.deviceId && stats.ino === identity.inode) && stats.size === identity.size && Math.floor(stats.mtimeMs) === identity.modTimeMillis && (!compareChangeTime || identity.changeTimeMillis === void 0 || Math.floor(stats.ctimeMs) === identity.changeTimeMillis);
+}
+function local_file_identity_shouldComparePosixFileIdentity(platform) {
+	return platform !== "win32";
+}
+function local_file_identity_shouldComparePosixChangeTime(platform) {
+	return platform !== "win32";
+}
+function currentPlatform() {
+	return globalThis.process?.platform;
+}
+
+
+//# sourceMappingURL=local-file-identity.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/local-file-io.js
+
+
+
+
+
+// src/sync/local-file-io.ts
+/** @internal */
+var localFileIoTestHooks = {};
+/**
+* Verifies that a previously scanned local file still points at the same regular file.
+*
+* @param path - Scanned local path and file identity.
+*
+* @internal
+*/
+async function validateScannedLocalFile(path) {
+	await (await openValidatedScannedLocalFile(path)).close();
+}
+async function openValidatedScannedLocalFile(path) {
+	const { constants } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 3024, 19));
+	const { open } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	const flags = constants.O_RDONLY | noFollowFlag(constants) | (constants.O_NONBLOCK ?? 0);
+	const handle = await open(path.absolutePath, flags).catch((err) => {
+		if (hasErrorCode(err, "ELOOP")) throw new Error("local file changed before upload: not a regular file");
+		throw new Error(`local file changed before upload: could not open scanned file: ${sanitizeErrorReason(err)}`);
+	});
+	try {
+		const stats = await handle.stat();
+		assertSameScannedRegularFile(stats, path, "upload", { platform: localFileIoTestHooks.platform });
+		return handle;
+	} catch (err) {
+		await handle.close().catch(() => {});
+		throw err;
+	}
+}
+/**
+* Streams a B2 download under a local sync root with path, timeout, and size checks.
+*
+* @param root - Local sync root.
+* @param relPath - Destination path relative to the root.
+* @param body - Download body stream.
+* @param options - Expected byte count, idle timeout, and optional abort signal.
+*
+* @internal
+*/
+async function writeLocalStreamInsideRoot(root, relPath, body, options) {
+	const { constants } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 3024, 19));
+	const { link, lstat, mkdir, open, realpath, rename, rm, stat } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	const path = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 6760, 19));
+	const { randomUUID } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 7598, 19));
+	assertValidExpectedBytes(options.expectedBytes);
+	const segments = safeRelativePathSegments(relPath);
+	if (isDownloadStagingDirectorySegment(segments[0])) throw new Error(`unsafe local destination path: ${DOWNLOAD_STAGING_DIRECTORY_NAME} is reserved for SDK download staging`);
+	const rootRealPath = await realpath(root);
+	let current = rootRealPath;
+	for (const segment of segments.slice(0, -1)) {
+		current = path.join(current, segment);
+		try {
+			await mkdir(current);
+		} catch (err) {
+			if (!hasErrorCode(err, "EEXIST")) throw err;
+		}
+		if (!(await lstat(current)).isDirectory()) throw new Error("unsafe local destination path: parent is not a directory");
+		await localFileIoTestHooks.afterParentDirectoryValidated?.(current);
+	}
+	const destPath = path.join(rootRealPath, ...segments);
+	assertPathInsideRoot(rootRealPath, destPath, path);
+	const parentRealPath = await realpath(path.dirname(destPath));
+	const finalPath = path.join(parentRealPath, path.basename(destPath));
+	assertPathInsideRoot(rootRealPath, finalPath, path);
+	try {
+		const targetStats = await lstat(finalPath);
+		if (targetStats.isSymbolicLink()) throw new Error("unsafe local destination path: target is a symbolic link");
+		if (targetStats.isFile() && targetStats.nlink > 1) throw new Error("unsafe local destination path: target has multiple hard links");
+	} catch (err) {
+		if (!hasErrorCode(err, "ENOENT")) throw err;
+	}
+	const statForDeviceCheck = localFileIoTestHooks.statForDeviceCheck ?? stat;
+	await assertDownloadPathSameDevice(rootRealPath, parentRealPath, statForDeviceCheck, "unsafe local destination path: cannot publish download across filesystems");
+	let parentHandle;
+	let anchoredParentPath;
+	/* v8 ignore start -- Linux-only fd-relative path support is covered by Linux CI */
+	if (globalThis.process?.platform === "linux" && constants.O_DIRECTORY !== void 0 && localFileIoTestHooks.disableProcFdAnchoring !== true) try {
+		parentHandle = await open(parentRealPath, constants.O_RDONLY | constants.O_DIRECTORY | noFollowFlag(constants));
+		anchoredParentPath = `/proc/self/fd/${parentHandle.fd}`;
+	} catch (err) {
+		if (hasErrorCode(err, "ELOOP") || hasErrorCode(err, "ENOTDIR")) throw new Error("unsafe local destination path: parent is not a directory");
+		throw err;
+	}
+	/* v8 ignore stop */
+	const finalName = path.basename(destPath);
+	const finalWritePath = path.join(anchoredParentPath ?? parentRealPath, finalName);
+	let publishMode;
+	try {
+		publishMode = await replacementFileMode(finalPath);
+	} catch (err) {
+		/* v8 ignore next -- best-effort close during setup failure */
+		await parentHandle?.close().catch(() => {});
+		throw err;
+	}
+	let stagingDirectory;
+	let managedStagingDirectory;
+	try {
+		const staging = await createDownloadStagingDirectory(rootRealPath, path, randomUUID, statForDeviceCheck, localFileIoTestHooks.beforeStagingMarkerWrite, localFileIoTestHooks.downloadStagingActivityEntryLimit, localFileIoTestHooks.afterManagedStagingMarkerWrite);
+		stagingDirectory = staging.stagingDirectory;
+		managedStagingDirectory = staging.managedDirectory;
+	} catch (err) {
+		/* v8 ignore next -- best-effort close during setup failure */
+		await parentHandle?.close().catch(() => {});
+		throw err;
+	}
+	options.onDownloadStagingRoot?.(managedStagingDirectory);
+	const tmpPath = path.join(stagingDirectory, `.b2sdk-${randomUUID()}.partial`);
+	let handle;
+	try {
+		handle = await open(tmpPath, constants.O_WRONLY | constants.O_CREAT | constants.O_EXCL | noFollowFlag(constants), local_file_io_PRIVATE_DOWNLOAD_FILE_MODE);
+		/* v8 ignore next -- best-effort chmod */
+		await handle.chmod(local_file_io_PRIVATE_DOWNLOAD_FILE_MODE).catch(() => {});
+		await localFileIoTestHooks.afterTempFileCreated?.(tmpPath, stagingDirectory);
+	} catch (err) {
+		await parentHandle?.close().catch(() => {});
+		await rm(stagingDirectory, {
+			recursive: true,
+			force: true
+		}).catch(() => {});
+		throw err;
+	}
+	/* v8 ignore stop */
+	try {
+		const tmpRealPath = await realpath(tmpPath);
+		assertPathInsideRoot(stagingDirectory, tmpRealPath, path);
+	} catch (err) {
+		/* v8 ignore next -- best-effort cleanup */
+		await handle?.close().catch(() => {});
+		/* v8 ignore next -- best-effort cleanup */
+		await rm(tmpPath, { force: true }).catch(() => {});
+		/* v8 ignore next -- best-effort cleanup */
+		await rm(stagingDirectory, {
+			recursive: true,
+			force: true
+		}).catch(() => {});
+		/* v8 ignore next -- best-effort cleanup */
+		await parentHandle?.close().catch(() => {});
+		throw err;
+	}
+	const writeHandle = handle;
+	const reader = body.getReader();
+	let completed = false;
+	try {
+		let bytesWritten = 0;
+		while (true) {
+			const { done, value } = await readStreamChunkWithTimeout(reader, options.idleTimeoutMillis, `download read stalled for ${options.idleTimeoutMillis} ms`, options.signal);
+			if (done) break;
+			if (bytesWritten + value.byteLength > options.expectedBytes) throw new Error(`download read exceeded ${options.expectedBytes} byte limit`);
+			await writeAll(writeHandle, value, bytesWritten);
+			bytesWritten += value.byteLength;
+		}
+		if (bytesWritten !== options.expectedBytes) throw new Error(`download read ended after ${bytesWritten} bytes, expected ${options.expectedBytes}`);
+		if (publishMode !== local_file_io_PRIVATE_DOWNLOAD_FILE_MODE)
+ /* v8 ignore next -- best-effort mode preservation */
+		await writeHandle.chmod(publishMode).catch(() => {});
+		await writeHandle.close();
+		handle = void 0;
+		const [parentRealPathBeforeRename, parentStatsBeforeRename] = await Promise.all([realpath(path.dirname(destPath)), stat(path.dirname(destPath))]);
+		const finalPathBeforeRename = path.join(parentRealPathBeforeRename, path.basename(destPath));
+		assertPathInsideRoot(rootRealPath, finalPathBeforeRename, path);
+		await localFileIoTestHooks.beforeFinalRename?.(parentRealPathBeforeRename);
+		let publishPath = finalWritePath;
+		if (anchoredParentPath === void 0) {
+			const [parentRealPathAfterHook, parentStatsAfterHook] = await Promise.all([realpath(path.dirname(destPath)), stat(path.dirname(destPath))]);
+			if (parentRealPathAfterHook !== parentRealPathBeforeRename || !sameParentIdentity(parentStatsAfterHook, parentStatsBeforeRename)) throw new Error("unsafe local destination path: parent changed before final publish");
+			publishPath = path.join(parentRealPathAfterHook, path.basename(destPath));
+			assertPathInsideRoot(rootRealPath, publishPath, path);
+		}
+		await publishDownload(lstat, link, path, randomUUID, rename, rm, tmpPath, publishPath, options.expectedDestination);
+		completed = true;
+	} catch (err) {
+		/* v8 ignore next -- best-effort cleanup */
+		reader.cancel(err).catch(() => {});
+		throw err;
+	} finally {
+		reader.releaseLock();
+		if (!completed) {
+			/* v8 ignore next -- best-effort cleanup */
+			await handle?.close().catch(() => {});
+			/* v8 ignore next -- best-effort cleanup */
+			await rm(tmpPath, { force: true }).catch(() => {});
+		}
+		/* v8 ignore next -- best-effort cleanup */
+		await rm(stagingDirectory, {
+			recursive: true,
+			force: true
+		}).catch(() => {});
+		/* v8 ignore next -- best-effort cleanup */
+		await parentHandle?.close().catch(() => {});
+	}
+}
+function assertValidExpectedBytes(expectedBytes) {
+	if (!Number.isSafeInteger(expectedBytes) || expectedBytes < 0) throw new Error("download expectedBytes must be a non-negative safe integer");
+}
+async function assertExpectedDownloadDestination(lstat, finalPath, expectedDestination) {
+	if (expectedDestination === void 0) return;
+	try {
+		const stats = await lstat(finalPath);
+		if (expectedDestination === null) throw new Error("local destination changed before download: file was created");
+		assertSameScannedRegularFile(stats, {
+			...expectedDestination,
+			absolutePath: finalPath
+		}, "download", { platform: localFileIoTestHooks.platform });
+	} catch (err) {
+		if (hasErrorCode(err, "ENOENT")) {
+			if (expectedDestination === null) return;
+			throw new Error("local file changed before download: file missing");
+		}
+		throw err;
+	}
+}
+async function publishDownload(lstat, link, path, randomUUID, rename, rm, tmpPath, publishPath, expectedDestination) {
+	await assertExpectedDownloadDestination(lstat, publishPath, expectedDestination);
+	await localFileIoTestHooks.beforeDownloadPublish?.(publishPath);
+	if (expectedDestination === void 0) {
+		await rename(tmpPath, publishPath);
+		return;
+	}
+	if (expectedDestination === null) {
+		await linkDownloadNoOverwrite(link, tmpPath, publishPath, "local destination changed before download: file was created");
+		/* v8 ignore next -- staging cleanup is best-effort after a guarded publish succeeds. */
+		await rm(tmpPath, { force: true }).catch(() => {});
+		return;
+	}
+	const backupPath = path.join(path.dirname(publishPath), makeReservedSyncTempFileName(path.basename(publishPath), randomUUID()));
+	let backupExists = false;
+	let removeBackup = false;
+	try {
+		try {
+			await rename(publishPath, backupPath);
+			backupExists = true;
+			await localFileIoTestHooks.afterDownloadBackupRename?.(backupPath);
+		} catch (err) {
+			if (hasErrorCode(err, "ENOENT")) throw new Error("local file changed before download: file missing");
+			throw err;
+		}
+		const backupStats = await lstat(backupPath);
+		assertSameScannedRegularFile(backupStats, {
+			...expectedDestination,
+			absolutePath: backupPath
+		}, "download", {
+			compareChangeTime: false,
+			platform: localFileIoTestHooks.platform
+		});
+		await linkDownloadNoOverwrite(link, tmpPath, publishPath, "local destination changed before download: file was created");
+		removeBackup = true;
+		/* v8 ignore next -- staging cleanup is best-effort after a guarded publish succeeds. */
+		await rm(tmpPath, { force: true }).catch(() => {});
+	} catch (err) {
+		if (backupExists && !removeBackup) await restoreBackupWithoutOverwrite(link, rm, backupPath, publishPath).catch(() => {});
+		throw err;
+	} finally {
+		if (removeBackup)
+ /* v8 ignore next -- old destination cleanup is best-effort after publish succeeds. */
+		await rm(backupPath, { force: true }).catch(() => {});
+	}
+}
+async function linkDownloadNoOverwrite(link, sourcePath, destPath, message) {
+	try {
+		await link(sourcePath, destPath);
+	} catch (err) {
+		if (hasErrorCode(err, "EEXIST")) throw new Error(message);
+		throw err;
+	}
+}
+async function restoreBackupWithoutOverwrite(link, rm, backupPath, publishPath) {
+	try {
+		await link(backupPath, publishPath);
+		await rm(backupPath, { force: true });
+	} catch (err) {
+		if (hasErrorCode(err, "EEXIST")) return;
+		throw err;
+	}
+}
+var local_file_io_PRIVATE_DOWNLOAD_FILE_MODE = 384;
+async function replacementFileMode(filePath) {
+	const { lstat } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	try {
+		const stats = await lstat(filePath);
+		return stats.isFile() ? stats.mode & 511 : local_file_io_PRIVATE_DOWNLOAD_FILE_MODE;
+	} catch (err) {
+		if (hasErrorCode(err, "ENOENT")) return local_file_io_PRIVATE_DOWNLOAD_FILE_MODE;
+		throw err;
+	}
+}
+/**
+* Deletes a scanned local file under a sync root without re-resolving attacker-controlled parents.
+*
+* @param root - Local sync root.
+* @param scannedPath - Previously scanned local file metadata.
+*
+* @internal
+*/
+async function deleteLocalFileInsideRoot(root, scannedPath) {
+	if (root === "") throw new Error("Local sync root required for filesystem mutation");
+	const { constants } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 3024, 19));
+	const { lstat, open, realpath, stat, unlink } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	const path = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 6760, 19));
+	const segments = safeRelativePathSegments(scannedPath.relativePath);
+	const safeRoot = path.resolve(root);
+	const rootStats = await lstat(safeRoot);
+	if (rootStats.isSymbolicLink()) throw new Error(`Refusing to access sync root through symlink: ${scannedPath.relativePath}`);
+	if (!rootStats.isDirectory()) throw new Error(`Local sync root is not a directory: ${scannedPath.relativePath}`);
+	const rootRealPath = await realpath(safeRoot);
+	const expectedPath = path.join(rootRealPath, ...segments);
+	assertPathInsideRoot(rootRealPath, expectedPath, path);
+	if (path.resolve(scannedPath.absolutePath) !== expectedPath) throw new Error(`Refusing to delete outside sync root: ${scannedPath.relativePath}`);
+	const [parentRealPath, parentStats] = await Promise.all([realpath(path.dirname(expectedPath)), stat(path.dirname(expectedPath))]);
+	const finalPath = path.join(parentRealPath, path.basename(expectedPath));
+	assertPathInsideRoot(rootRealPath, finalPath, path);
+	const platform = globalThis.process?.platform;
+	let parentHandle;
+	let anchoredParentPath;
+	/* v8 ignore start -- Linux-only fd-relative path support is covered by Linux CI */
+	if (platform === "linux" && constants.O_DIRECTORY !== void 0 && localFileIoTestHooks.disableProcFdAnchoring !== true) try {
+		await localFileIoTestHooks.beforeLocalDeleteOpenParent?.(parentRealPath);
+		parentHandle = await open(parentRealPath, constants.O_RDONLY | constants.O_DIRECTORY | noFollowFlag(constants));
+		anchoredParentPath = `/proc/self/fd/${parentHandle.fd}`;
+	} catch (err) {
+		if (hasErrorCode(err, "ELOOP") || hasErrorCode(err, "ENOTDIR")) throw new Error("unsafe local delete path: parent is not a directory");
+		throw err;
+	}
+	/* v8 ignore stop */
+	try {
+		const unlinkPath = anchoredParentPath === void 0 ? finalPath : path.join(anchoredParentPath, path.basename(expectedPath));
+		const stats = await lstat(unlinkPath);
+		assertSameScannedRegularFile(stats, {
+			...scannedPath,
+			absolutePath: unlinkPath
+		}, "delete", { platform: localFileIoTestHooks.platform });
+		await localFileIoTestHooks.beforeLocalDeleteUnlink?.(parentRealPath);
+		if (anchoredParentPath === void 0 && localFileIoTestHooks.disableProcFdAnchoring === true && parentRealPath !== rootRealPath) throw new Error("unsafe local delete path: stable parent handle unavailable for unlink");
+		if (anchoredParentPath === void 0) {
+			const [parentRealPathBeforeUnlink, parentStatsBeforeUnlink] = await Promise.all([realpath(path.dirname(expectedPath)), stat(path.dirname(expectedPath))]);
+			if (parentRealPathBeforeUnlink !== parentRealPath || !sameParentIdentity(parentStatsBeforeUnlink, parentStats)) throw new Error("unsafe local delete path: parent changed before unlink");
+		}
+		const finalStats = await lstat(unlinkPath);
+		assertSameScannedRegularFile(finalStats, {
+			...scannedPath,
+			absolutePath: unlinkPath
+		}, "delete", { platform: localFileIoTestHooks.platform });
+		await unlink(unlinkPath);
+	} finally {
+		/* v8 ignore next -- best-effort cleanup */
+		await parentHandle?.close().catch(() => {});
+	}
+}
+function sameParentIdentity(current, expected) {
+	return current.dev === expected.dev && current.ino === expected.ino;
+}
+async function writeAll(handle, data, position) {
+	let offset = 0;
+	while (offset < data.byteLength) {
+		const { bytesWritten } = await handle.write(data, offset, data.byteLength - offset, position + offset);
+		/* v8 ignore next -- defensive: FileHandle.write should progress for non-empty chunks. */
+		if (bytesWritten <= 0) throw new Error("download write made no progress");
+		offset += bytesWritten;
+	}
+}
+
+
+//# sourceMappingURL=local-file-io.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/local-filesystem-root.js
+// src/sync/local-filesystem-root.ts
+var localFilesystemRoots = /* @__PURE__ */ new WeakSet();
+/**
+* Privately marks SDK local folders that are backed by the filesystem.
+* @param folder - Local folder instance to mark.
+*
+* @internal
+*/
+function registerLocalFilesystemRoot(folder) {
+	localFilesystemRoots.add(folder);
+}
+/**
+* Returns true for SDK local folders backed by the filesystem.
+* @param folder - Sync folder to inspect.
+*
+* @returns True when the folder was registered as an SDK filesystem root.
+*
+* @internal
+*/
+function isLocalFilesystemRoot(folder) {
+	return localFilesystemRoots.has(folder);
+}
+
+
+//# sourceMappingURL=local-filesystem-root.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/local-sha1.js
+
+
+
+
+// src/sync/local-sha1.ts
+/**
+* Formats a hash error for public sync events without leaking filesystem paths.
+*
+* @param error - Error thrown while hashing.
+*
+* @returns A sanitized reason suitable for event messages.
+*/
+function formatHashError(error) {
+	return sanitizeErrorReason(error);
+}
+/**
+* Reads a local file and computes its SHA-1 digest with non-regular-file rejection,
+* scanned-size bounds, abort support, and an idle/no-progress timeout.
+*
+* @param path - Local sync path to hash.
+* @param signal - Optional abort signal.
+* @param options - Optional idle timeout override.
+*
+* @returns The lowercase SHA-1 digest of the file bytes.
+*/
+async function readLocalSha1File(path, signal, options = {}) {
+	const { constants } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 3024, 19));
+	const { lstat, open } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
+	const timeoutMillis = normalizeSha1TimeoutMillis(options.timeoutMillis);
+	const flags = constants.O_RDONLY | (constants.O_NOFOLLOW ?? 0) | (constants.O_NONBLOCK ?? 0);
+	const hash = new IncrementalSha1();
+	let stream;
+	let file;
+	let timeout;
+	function armTimeout(onTimeout) {
+		if (timeout !== void 0) clearTimeout(timeout);
+		timeout = setTimeout(onTimeout, timeoutMillis);
+	}
+	try {
+		signal?.throwIfAborted();
+		const preOpenStat = await withTimeout(lstat(path.absolutePath), timeoutMillis, "sha1 file status");
+		assertSameScannedRegularFile(preOpenStat, path, "sha1 comparison");
+		file = await openWithTimeout(open(path.absolutePath, flags), timeoutMillis);
+		const postOpenStat = await withTimeout(lstat(path.absolutePath), timeoutMillis, "sha1 file status");
+		assertSameScannedRegularFile(postOpenStat, path, "sha1 comparison");
+		const stat = await withTimeout(file.stat(), timeoutMillis, "sha1 file status");
+		assertSameScannedRegularFile(stat, path, "sha1 comparison");
+		stream = file.createReadStream({
+			...path.size > 0 ? {
+				start: 0,
+				end: path.size - 1
+			} : {},
+			...signal !== void 0 ? { signal } : {}
+		});
+		let bytesRead = 0;
+		/* v8 ignore next 3 -- idle-timeout firing is timing-dependent in filesystem tests */
+		armTimeout(() => {
+			stream?.destroy(/* @__PURE__ */ new Error(`sha1 read stalled for ${timeoutMillis} ms`));
+		});
+		for await (const chunk of stream) {
+			bytesRead += chunk.byteLength;
+			await hash.update(chunk);
+			/* v8 ignore next 3 -- idle-timeout firing is timing-dependent in filesystem tests */
+			armTimeout(() => {
+				stream?.destroy(/* @__PURE__ */ new Error(`sha1 read stalled for ${timeoutMillis} ms`));
+			});
+		}
+		/* v8 ignore next -- defensive TOCTOU guard after the bounded stream completes */
+		if (bytesRead !== path.size) throw new Error("file changed during sha1 comparison");
+		return hash.digest();
+	} finally {
+		if (timeout !== void 0) clearTimeout(timeout);
+		stream?.destroy();
+		await file?.close().catch(() => {});
+	}
+}
+/* v8 ignore start -- defensive stale-filesystem stall handling is not portable to trigger */
+async function withTimeout(promise, timeoutMillis, operation) {
+	let timeout;
+	try {
+		return await Promise.race([promise, new Promise((_, reject) => {
+			timeout = setTimeout(() => {
+				reject(/* @__PURE__ */ new Error(`${operation} stalled for ${timeoutMillis} ms`));
+			}, timeoutMillis);
+		})]);
+	} finally {
+		if (timeout !== void 0) clearTimeout(timeout);
+	}
+}
+async function openWithTimeout(promise, timeoutMillis) {
+	let timedOut = false;
+	const tracked = promise.then((file) => {
+		if (timedOut) file.close().catch(() => {});
+		return file;
+	}, (err) => {
+		throw err;
+	});
+	try {
+		return await withTimeout(tracked, timeoutMillis, "sha1 file open");
+	} catch (err) {
+		timedOut = true;
+		throw err;
+	}
+}
+/* v8 ignore stop */
+
+
+//# sourceMappingURL=local-sha1.js.map
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/regexp-safety.js
+// src/sync/regexp-safety.ts
 var MAX_REGEXP_SOURCE_LENGTH = 512;
 var MAX_REGEXP_INPUT_LENGTH = 1024;
 var MAX_REGEXP_UNBOUNDED_QUANTIFIERS = 1;
@@ -42499,12 +45160,11 @@ function parseQuantifier(source, index) {
 		unbounded
 	};
 }
-//#endregion
 
 
 //# sourceMappingURL=regexp-safety.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/scan-events.js
-//#region src/sync/scan-events.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/scan-events.js
+// src/sync/scan-events.ts
 /**
 * Emits a scanner skip event without letting observer failures abort the scan.
 *
@@ -42532,14 +45192,13 @@ function regexpInputTooLongSkip(relativePath) {
 		reason: "path-too-long-for-regexp"
 	};
 }
-//#endregion
 
 
 //# sourceMappingURL=scan-events.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/filters.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/filters.js
 
 
-//#region src/sync/filters.ts
+// src/sync/filters.ts
 /**
 * Tests whether a relative sync path is included by the configured include/exclude filters.
 * Exclude filters win over include filters when both match the same path.
@@ -42746,12 +45405,11 @@ function normalizePath(path) {
 	while (normalized.endsWith("/") && normalized.length > 1) normalized = normalized.slice(0, -1);
 	return normalized;
 }
-//#endregion
 
 
 //# sourceMappingURL=filters.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/path-order.js
-//#region src/sync/path-order.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/path-order.js
+// src/sync/path-order.ts
 /**
 * Compares sync-relative paths using the same code-unit order everywhere sorted scans are consumed.
 *
@@ -42776,12 +45434,11 @@ function compareCodeUnits(left, right) {
 	if (left > right) return 1;
 	return 0;
 }
-//#endregion
 
 
 //# sourceMappingURL=path-order.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/scan-limit.js
-//#region src/sync/scan-limit.ts
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/scan-limit.js
+// src/sync/scan-limit.ts
 /** Default maximum number of entries a sync scanner may retain before failing. */
 var DEFAULT_MAX_SCAN_ENTRIES = 1e6;
 /**
@@ -42808,16 +45465,15 @@ function scanEntryLimit(options) {
 function assertScanEntryLimit(count, limit) {
 	if (count > limit) throw new Error(`Sync scan entry limit exceeded: maxScanEntries=${limit} was exceeded after ${count} scanned entries; raising maxScanEntries increases peak scanner memory`);
 }
-//#endregion
 
 
 //# sourceMappingURL=scan-limit.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/pairing.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/pairing.js
 
 
 
 
-//#region src/sync/pairing.ts
+// src/sync/pairing.ts
 /**
 * Merge-joins two sorted folder scans by relative path, yielding paired tuples.
 * Files present only in source yield `[source, null]`, only in dest yield `[null, dest]`,
@@ -42923,254 +45579,19 @@ function frozenScanOptions(options, include, exclude, onSkip) {
 		...options.onError !== void 0 ? { onError: options.onError } : {},
 		...onSkip !== void 0 ? { onSkip } : {},
 		...options.requireLocalSafePaths !== void 0 ? { requireLocalSafePaths: options.requireLocalSafePaths } : {},
+		...options.localSymlinks !== void 0 ? { localSymlinks: options.localSymlinks } : {},
 		...options.maxScanEntries !== void 0 ? { maxScanEntries: options.maxScanEntries } : {}
 	});
 }
 function frozenPatterns(patterns) {
 	return patterns === void 0 ? void 0 : Object.freeze([...patterns]);
 }
-//#endregion
 
 
 //# sourceMappingURL=pairing.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/util/error-reason.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/sha1-metadata.js
 
-//#region src/util/error-reason.ts
-/**
-* Formats an unknown error for public diagnostics without leaking filesystem paths.
-*
-* @param err - Unknown thrown value.
-*
-* @returns A stable, sanitized reason.
-*/
-function sanitizeErrorReason(err) {
-	const error = toError(err);
-	const code = error.code;
-	if (typeof code === "string" && code.length > 0) {
-		const reason = cleanReason(code);
-		if (reason.length > 0) return reason;
-	}
-	const message = cleanReason(error.message);
-	if (message.length > 0 && !/[\\/]/.test(message)) return message;
-	const name = cleanReason(error.name);
-	if (name.length > 0) return name;
-	return "Error";
-}
-function cleanReason(value) {
-	let cleaned = "";
-	let sawNonWhitespace = false;
-	for (const char of value) {
-		const code = char.charCodeAt(0);
-		if (code < 32 || code === 127) continue;
-		if (!sawNonWhitespace) {
-			if (char.trim().length === 0) continue;
-			sawNonWhitespace = true;
-		}
-		cleaned += char;
-		if (cleaned.length >= 200) break;
-	}
-	return cleaned.trimEnd();
-}
-//#endregion
-
-
-//# sourceMappingURL=error-reason.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/sha1-options.js
-//#region src/sync/sha1-options.ts
-/** Default idle/no-progress timeout for SHA-1 reads. */
-var DEFAULT_SHA1_IDLE_TIMEOUT_MILLIS = 3e4;
-/** Default absolute deadline for one untrusted B2 SHA-1 verification read. */
-var DEFAULT_SHA1_VERIFICATION_TIMEOUT_MILLIS = 3e5;
-/**
-* Normalizes a user-provided SHA-1 timeout value.
-*
-* @param value - Optional timeout in milliseconds.
-* @param defaultValue - Default timeout when the value is missing or invalid.
-*
-* @returns A positive integer timeout in milliseconds.
-*/
-function normalizeSha1TimeoutMillis(value, defaultValue = DEFAULT_SHA1_IDLE_TIMEOUT_MILLIS) {
-	if (value === void 0 || !Number.isFinite(value) || value < 1) return defaultValue;
-	return Math.floor(value);
-}
-//#endregion
-
-
-//# sourceMappingURL=sha1-options.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/local-file-identity.js
-//#region src/sync/local-file-identity.ts
-/**
-* Converts Node file stats into the sync scanner's persisted identity shape.
-* @param stats - Node file stats to convert.
-*
-* @returns The scanner identity stored with a local sync path.
-*
-* @internal
-*/
-function localFileIdentityFromStats(stats) {
-	return {
-		deviceId: stats.dev,
-		inode: stats.ino,
-		size: stats.size,
-		modTimeMillis: Math.floor(stats.mtimeMs),
-		changeTimeMillis: Math.floor(stats.ctimeMs)
-	};
-}
-/**
-* Verifies that current local stats still match a previously scanned regular file.
-* @param stats - Current filesystem stats for the candidate file.
-* @param path - Previously scanned local sync path.
-* @param operation - Operation name used in mutation diagnostics.
-* @param options - Platform and ctime comparison overrides for controlled filesystem moves.
-*
-* @throws If the current file is not the scanned regular file.
-*
-* @internal
-*/
-function assertSameScannedRegularFile(stats, path, operation = "upload", options = {}) {
-	const reason = `local file changed before ${operation}`;
-	if (!stats.isFile()) {
-		if (operation === "delete") throw Object.assign(/* @__PURE__ */ new Error(`${reason}: not a regular file`), { code: "EISDIR" });
-		throw new Error(`${reason}: not a regular file`);
-	}
-	if (stats.size !== path.size) throw new Error(`${reason}: size changed`);
-	const identity = path.fileIdentity;
-	if (identity === void 0) return;
-	if (!sameLocalIdentity(stats, identity, {
-		compareChangeTime: options.compareChangeTime,
-		platform: options.platform ?? currentPlatform()
-	})) throw new Error(reason);
-}
-function sameLocalIdentity(stats, identity, options) {
-	const compareChangeTime = options.compareChangeTime ?? local_file_identity_shouldComparePosixChangeTime(options.platform);
-	return (!local_file_identity_shouldComparePosixFileIdentity(options.platform) || stats.dev === identity.deviceId && stats.ino === identity.inode) && stats.size === identity.size && Math.floor(stats.mtimeMs) === identity.modTimeMillis && (!compareChangeTime || identity.changeTimeMillis === void 0 || Math.floor(stats.ctimeMs) === identity.changeTimeMillis);
-}
-function local_file_identity_shouldComparePosixFileIdentity(platform) {
-	return platform !== "win32";
-}
-function local_file_identity_shouldComparePosixChangeTime(platform) {
-	return platform !== "win32";
-}
-function currentPlatform() {
-	return globalThis.process?.platform;
-}
-//#endregion
-
-
-//# sourceMappingURL=local-file-identity.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/local-sha1.js
-
-
-
-
-//#region src/sync/local-sha1.ts
-/**
-* Formats a hash error for public sync events without leaking filesystem paths.
-*
-* @param error - Error thrown while hashing.
-*
-* @returns A sanitized reason suitable for event messages.
-*/
-function formatHashError(error) {
-	return sanitizeErrorReason(error);
-}
-/**
-* Reads a local file and computes its SHA-1 digest with non-regular-file rejection,
-* scanned-size bounds, abort support, and an idle/no-progress timeout.
-*
-* @param path - Local sync path to hash.
-* @param signal - Optional abort signal.
-* @param options - Optional idle timeout override.
-*
-* @returns The lowercase SHA-1 digest of the file bytes.
-*/
-async function readLocalSha1File(path, signal, options = {}) {
-	const { constants } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 3024, 19));
-	const { lstat, open } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
-	const timeoutMillis = normalizeSha1TimeoutMillis(options.timeoutMillis);
-	const flags = constants.O_RDONLY | (constants.O_NOFOLLOW ?? 0) | (constants.O_NONBLOCK ?? 0);
-	const hash = new IncrementalSha1();
-	let stream;
-	let file;
-	let timeout;
-	function armTimeout(onTimeout) {
-		if (timeout !== void 0) clearTimeout(timeout);
-		timeout = setTimeout(onTimeout, timeoutMillis);
-	}
-	try {
-		signal?.throwIfAborted();
-		const preOpenStat = await withTimeout(lstat(path.absolutePath), timeoutMillis, "sha1 file status");
-		assertSameScannedRegularFile(preOpenStat, path, "sha1 comparison");
-		file = await openWithTimeout(open(path.absolutePath, flags), timeoutMillis);
-		const postOpenStat = await withTimeout(lstat(path.absolutePath), timeoutMillis, "sha1 file status");
-		assertSameScannedRegularFile(postOpenStat, path, "sha1 comparison");
-		const stat = await withTimeout(file.stat(), timeoutMillis, "sha1 file status");
-		assertSameScannedRegularFile(stat, path, "sha1 comparison");
-		stream = file.createReadStream({
-			...path.size > 0 ? {
-				start: 0,
-				end: path.size - 1
-			} : {},
-			...signal !== void 0 ? { signal } : {}
-		});
-		let bytesRead = 0;
-		/* v8 ignore next 3 -- idle-timeout firing is timing-dependent in filesystem tests */
-		armTimeout(() => {
-			stream?.destroy(/* @__PURE__ */ new Error(`sha1 read stalled for ${timeoutMillis} ms`));
-		});
-		for await (const chunk of stream) {
-			bytesRead += chunk.byteLength;
-			await hash.update(chunk);
-			/* v8 ignore next 3 -- idle-timeout firing is timing-dependent in filesystem tests */
-			armTimeout(() => {
-				stream?.destroy(/* @__PURE__ */ new Error(`sha1 read stalled for ${timeoutMillis} ms`));
-			});
-		}
-		/* v8 ignore next -- defensive TOCTOU guard after the bounded stream completes */
-		if (bytesRead !== path.size) throw new Error("file changed during sha1 comparison");
-		return hash.digest();
-	} finally {
-		if (timeout !== void 0) clearTimeout(timeout);
-		stream?.destroy();
-		await file?.close().catch(() => {});
-	}
-}
-/* v8 ignore start -- defensive stale-filesystem stall handling is not portable to trigger */
-async function withTimeout(promise, timeoutMillis, operation) {
-	let timeout;
-	try {
-		return await Promise.race([promise, new Promise((_, reject) => {
-			timeout = setTimeout(() => {
-				reject(/* @__PURE__ */ new Error(`${operation} stalled for ${timeoutMillis} ms`));
-			}, timeoutMillis);
-		})]);
-	} finally {
-		if (timeout !== void 0) clearTimeout(timeout);
-	}
-}
-async function openWithTimeout(promise, timeoutMillis) {
-	let timedOut = false;
-	const tracked = promise.then((file) => {
-		if (timedOut) file.close().catch(() => {});
-		return file;
-	}, (err) => {
-		throw err;
-	});
-	try {
-		return await withTimeout(tracked, timeoutMillis, "sha1 file open");
-	} catch (err) {
-		timedOut = true;
-		throw err;
-	}
-}
-/* v8 ignore stop */
-//#endregion
-
-
-//# sourceMappingURL=local-sha1.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/sha1-metadata.js
-
-//#region src/sync/sha1-metadata.ts
+// src/sync/sha1-metadata.ts
 /** Prefix used to mark SHA-1 metadata that must not prove equality without byte verification. */
 var untrustedSha1Prefix = "unverified:";
 /**
@@ -43254,18 +45675,17 @@ function parseSyncContentSha1(sha1) {
 function syncSha1StateOf(path) {
 	return path.contentSha1State ?? parseSyncContentSha1(path.contentSha1);
 }
-//#endregion
 
 
 //# sourceMappingURL=sha1-metadata.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/policies/compare.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/policies/compare.js
 
 
 
 
 
 
-//#region src/sync/policies/compare.ts
+// src/sync/policies/compare.ts
 /**
 * Determines whether two files should be considered different based on the compare mode.
 * For `sha1`, callers that use the low-level policy helpers should first prepare the pair so
@@ -43645,14 +46065,13 @@ function normalizeConcurrency(value) {
 	if (value === void 0 || !Number.isFinite(value) || value < 1) return 1;
 	return Math.max(1, Math.floor(value));
 }
-//#endregion
 
 
 //# sourceMappingURL=compare.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/policies/index.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/policies/index.js
 
 
-//#region src/sync/policies/index.ts
+// src/sync/policies/index.ts
 /**
 * Converts a paired source/dest tuple into zero or more sync actions based on the
 * sync direction, compare mode, and keep policy.
@@ -43725,380 +46144,12 @@ function* actionsForBoth(source, dest, direction, compareMode, compareThreshold,
 		case "b2-to-b2": yield factory.copyB2Path?.(source, dest) ?? factory.copy(source, dest.relativePath);
 	}
 }
-//#endregion
 
 
 //# sourceMappingURL=index.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/path-safety.js
-//#region src/sync/path-safety.ts
-var RESERVED_SYNC_TEMP_FILE_RE = /^\.b2sdk-[0-9a-f]{24}-[^/\\]+-[0-9a-f]{32}\.partial$/i;
-var UUID_HEX_RE = /^[0-9a-f]{32}$/i;
-/**
-* Checks whether a basename is reserved for SDK-owned sync partial files.
-* @param name - Basename to inspect.
-*
-* @returns Whether the basename matches the SDK reserved partial-file pattern.
-*
-* @internal
-*/
-function isReservedSyncTempFileName(name) {
-	return RESERVED_SYNC_TEMP_FILE_RE.test(name);
-}
-/**
-* Rejects sync paths whose basename is reserved for SDK-owned temporary files.
-* @param relativePath - Sync-relative path using slash separators.
-*
-* @throws If any path segment uses the SDK's reserved temporary-file pattern.
-*
-* @internal
-*/
-function assertSyncPathAllowed(relativePath) {
-	if (relativePath.split(/[\\/]+/).filter(Boolean).some((part) => isReservedSyncTempFileName(part))) throw new Error(`Sync path uses reserved SDK temporary-file name: ${relativePath}`);
-}
-/**
-* Creates a download staging basename inside the SDK-reserved temp namespace.
-* @param finalName - Final destination basename.
-* @param uuid - UUID used to make the temp basename unique.
-*
-* @returns A basename that local and B2 scanners reject as SDK-owned temp data.
-*
-* @throws If the provided UUID cannot be normalized to 32 hex characters.
-*
-* @internal
-*/
-function makeReservedSyncTempFileName(finalName, uuid) {
-	if (finalName.length === 0 || /[\\/]/.test(finalName)) throw new Error("invalid sync temporary-file basename");
-	const hex = uuid.replaceAll("-", "").toLowerCase();
-	if (!UUID_HEX_RE.test(hex)) throw new Error("invalid sync temporary-file nonce");
-	return `.b2sdk-${hex.slice(0, 24)}-${finalName}-${hex}.partial`;
-}
-/**
-* Validates B2 relative names before they are materialized on a local filesystem.
-*
-* @param relPath - B2-style relative path.
-*
-* @returns Validated path segments.
-*
-* @throws When the path is empty, absolute, platform-ambiguous, or contains traversal.
-*
-* @internal
-*/
-function safeRelativePathSegments(relPath) {
-	assertSyncPathAllowed(relPath);
-	if (relPath.length === 0 || relPath.includes("\0") || relPath.includes("\\") || relPath.startsWith("/") || /^[A-Za-z]:/.test(relPath)) throw new Error("unsafe local destination path");
-	const segments = relPath.split("/");
-	if (segments.some((segment) => segment.length === 0 || segment === "." || segment === ".." || segment.includes(":") || segment.endsWith(".") || segment.endsWith(" ") || WINDOWS_RESERVED_NAME.test(segment))) throw new Error("unsafe local destination path");
-	return segments;
-}
-var WINDOWS_RESERVED_NAME = /^(con|prn|aux|nul|conin\$|conout\$|com[0-9\u00b9\u00b2\u00b3]|lpt[0-9\u00b9\u00b2\u00b3])(?:\..*)?$/i;
-/**
-* Throws if {@link target} is outside {@link root} or names the root itself.
-*
-* @param root - Resolved filesystem root.
-* @param target - Candidate path to validate.
-* @param path - Node path module.
-*
-* @throws When the target is outside the root or equal to the root.
-*
-* @internal
-*/
-function assertPathInsideRoot(root, target, path) {
-	const relative = path.relative(root, target);
-	if (relative.length === 0 || relative === ".." || relative.startsWith(`..${path.sep}`) || path.isAbsolute(relative)) throw new Error("unsafe local destination path");
-}
-/**
-* Returns the platform's no-follow open flag when available.
-*
-* @param constants - Node filesystem constants.
-*
-* @returns The `O_NOFOLLOW` bit or `0`.
-*
-* @internal
-*/
-function noFollowFlag(constants) {
-	return constants.O_NOFOLLOW ?? 0;
-}
-/**
-* Checks whether an unknown thrown value has a specific Node error code.
-*
-* @param err - Unknown thrown value.
-* @param code - Expected Node error code.
-*
-* @returns True when the value exposes the expected code.
-*
-* @internal
-*/
-function hasErrorCode(err, code) {
-	return err.code === code;
-}
-//#endregion
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/prefix.js
 
-
-//# sourceMappingURL=path-safety.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/download-staging.js
-
-//#region src/sync/download-staging.ts
-/** @internal */
-var DOWNLOAD_STAGING_DIRECTORY_NAME = ".b2sdk-download-staging";
-/** @internal */
-var DOWNLOAD_STAGING_MARKER_NAME = ".b2sdk-staging-marker.partial";
-var CANONICAL_DOWNLOAD_STAGING_DIRECTORY_NAME = canonicalLocalFilesystemSegment(DOWNLOAD_STAGING_DIRECTORY_NAME);
-var DOWNLOAD_STAGING_ENTRY_SUFFIX = ".download";
-var STALE_DOWNLOAD_STAGING_AGE_MS = 864e5;
-var MAX_STAGING_CLEANUP_CONCURRENCY = 8;
-var MAX_CLEANUP_WARNING_ENTRIES = 3;
-/** @internal */
-var DOWNLOAD_STAGING_ACTIVITY_ENTRY_LIMIT = 1024;
-var reapedManagedDirectories = /* @__PURE__ */ new Map();
-/**
-* Checks whether a single path segment matches the SDK-managed staging directory name.
-* @param segment - Candidate path segment.
-*
-* @returns True when the segment is the reserved staging directory name under
-* local filesystem canonicalization.
-*
-* @internal
-*/
-function isDownloadStagingDirectorySegment(segment) {
-	return segment !== void 0 && canonicalLocalFilesystemSegment(segment) === CANONICAL_DOWNLOAD_STAGING_DIRECTORY_NAME;
-}
-/**
-* Creates a private SDK-managed staging directory under a local sync root.
-* @param rootRealPath - Resolved local sync root path.
-* @param path - Node path module used for platform-specific path operations.
-* @param randomUUID - UUID provider used to create unique staging entries.
-* @param statForDeviceCheck - Stat function used to verify filesystem devices.
-* @param beforeStagingMarkerWrite - Test hook called before marker creation.
-* @param activityEntryLimit - Maximum entry count inspected for stale staging activity.
-*
-* @returns The resolved staging directory path.
-*
-* @internal
-*/
-async function createDownloadStagingDirectory(rootRealPath, path, randomUUID, statForDeviceCheck, beforeStagingMarkerWrite, activityEntryLimit = DOWNLOAD_STAGING_ACTIVITY_ENTRY_LIMIT) {
-	const { chmod, lstat, mkdir, readdir, realpath, rm } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
-	const managedDirectory = path.join(rootRealPath, DOWNLOAD_STAGING_DIRECTORY_NAME);
-	try {
-		await mkdir(managedDirectory, { mode: PRIVATE_DOWNLOAD_DIRECTORY_MODE });
-	} catch (err) {
-		if (!hasErrorCode(err, "EEXIST")) throw err;
-	}
-	if (!(await lstat(managedDirectory)).isDirectory()) throw new Error(`unsafe local destination path: ${DOWNLOAD_STAGING_DIRECTORY_NAME} is not a directory`);
-	const realManagedDirectory = await realpath(managedDirectory);
-	assertPathInsideRoot(rootRealPath, realManagedDirectory, path);
-	await assertDownloadPathSameDevice(rootRealPath, realManagedDirectory, statForDeviceCheck, "unsafe local destination path: cannot stage download across filesystems");
-	if (!await isManagedDownloadStagingRoot(realManagedDirectory)) {
-		if ((await readdir(realManagedDirectory)).length > 0 && !await isManagedDownloadStagingRoot(realManagedDirectory)) throw new Error(`unsafe local destination path: ${DOWNLOAD_STAGING_DIRECTORY_NAME} is reserved for SDK download staging`);
-	}
-	await beforeStagingMarkerWrite?.(realManagedDirectory);
-	await writeStagingMarker(realManagedDirectory, path);
-	/* v8 ignore next -- best-effort chmod */
-	await chmod(realManagedDirectory, PRIVATE_DOWNLOAD_DIRECTORY_MODE).catch(() => {});
-	await reapStaleDownloadStagingDirectoriesOnce(realManagedDirectory, path, Date.now(), activityEntryLimit);
-	const stagingDirectory = path.join(realManagedDirectory, `${Date.now()}-${randomUUID()}${DOWNLOAD_STAGING_ENTRY_SUFFIX}`);
-	await mkdir(stagingDirectory, { mode: PRIVATE_DOWNLOAD_DIRECTORY_MODE });
-	/* v8 ignore next -- best-effort chmod */
-	await chmod(stagingDirectory, PRIVATE_DOWNLOAD_DIRECTORY_MODE).catch(() => {});
-	try {
-		const realStagingDirectory = await realpath(stagingDirectory);
-		assertPathInsideRoot(realManagedDirectory, realStagingDirectory, path);
-		await assertDownloadPathSameDevice(rootRealPath, realStagingDirectory, statForDeviceCheck, "unsafe local destination path: cannot stage download across filesystems");
-		await beforeStagingMarkerWrite?.(realStagingDirectory);
-		await writeStagingMarker(realStagingDirectory, path);
-		return realStagingDirectory;
-	} catch (err) {
-		/* v8 ignore next -- best-effort cleanup */
-		await rm(stagingDirectory, {
-			recursive: true,
-			force: true
-		}).catch(() => {});
-		throw err;
-	}
-}
-/**
-* Returns true when a scan-root entry is an SDK-managed download staging root.
-* @param directory - Candidate directory to inspect.
-*
-* @returns True when the directory contains SDK staging markers.
-*
-* @internal
-*/
-async function isManagedDownloadStagingRoot(directory) {
-	const { lstat, readdir } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
-	const path = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 6760, 19));
-	try {
-		if ((await lstat(path.join(directory, ".b2sdk-staging-marker.partial"))).isFile()) return true;
-	} catch (err) {
-		if (!hasErrorCode(err, "ENOENT")) return false;
-	}
-	let entries;
-	try {
-		entries = await readdir(directory, { withFileTypes: true });
-	} catch {
-		return false;
-	}
-	for (const entry of entries) {
-		if (!entry.isDirectory() || !entry.name.endsWith(DOWNLOAD_STAGING_ENTRY_SUFFIX)) continue;
-		try {
-			if ((await lstat(path.join(directory, entry.name, ".b2sdk-staging-marker.partial"))).isFile()) return true;
-		} catch {}
-	}
-	return false;
-}
-var PRIVATE_DOWNLOAD_FILE_MODE = 384;
-var PRIVATE_DOWNLOAD_DIRECTORY_MODE = 448;
-async function writeStagingMarker(directory, path) {
-	const { constants } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 3024, 19));
-	const { lstat, open } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
-	const markerPath = path.join(directory, DOWNLOAD_STAGING_MARKER_NAME);
-	let handle;
-	try {
-		handle = await open(markerPath, constants.O_WRONLY | constants.O_CREAT | constants.O_EXCL | noFollowFlag(constants), PRIVATE_DOWNLOAD_FILE_MODE);
-		/* v8 ignore next -- best-effort chmod */
-		await handle.chmod(PRIVATE_DOWNLOAD_FILE_MODE).catch(() => {});
-	} catch (err) {
-		if (hasErrorCode(err, "EEXIST") || hasErrorCode(err, "ELOOP")) {
-			if ((await lstat(markerPath).catch(() => void 0))?.isFile() === true) return;
-			throw new Error("unsafe local destination path: staging marker is not a regular file");
-		}
-		throw err;
-	} finally {
-		/* v8 ignore next -- best-effort close */
-		await handle?.close().catch(() => {});
-	}
-}
-/**
-* Verifies that a candidate path is on the same filesystem device as the root.
-* @param rootRealPath - Resolved local sync root path.
-* @param candidateRealPath - Resolved candidate path to compare.
-* @param statForDeviceCheck - Stat function used to read device IDs.
-* @param message - Error message used when devices differ.
-*
-* @internal
-*/
-async function assertDownloadPathSameDevice(rootRealPath, candidateRealPath, statForDeviceCheck, message) {
-	const [rootStats, candidateStats] = await Promise.all([statForDeviceCheck(rootRealPath), statForDeviceCheck(candidateRealPath)]);
-	if (rootStats.dev !== candidateStats.dev) throw new Error(message);
-}
-async function reapStaleDownloadStagingDirectoriesOnce(managedDirectory, path, nowMillis, activityEntryLimit) {
-	const previous = reapedManagedDirectories.get(managedDirectory);
-	if (previous !== void 0) {
-		await previous;
-		return;
-	}
-	const next = reapStaleDownloadStagingDirectories(managedDirectory, path, nowMillis, activityEntryLimit).finally(() => {
-		if (reapedManagedDirectories.get(managedDirectory) === next) reapedManagedDirectories.delete(managedDirectory);
-	});
-	reapedManagedDirectories.set(managedDirectory, next);
-	await next;
-}
-async function reapStaleDownloadStagingDirectories(managedDirectory, path, nowMillis, activityEntryLimit) {
-	const { readdir, realpath, rm } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
-	let entries;
-	try {
-		entries = await readdir(managedDirectory, { withFileTypes: true });
-	} catch (err) {
-		if (hasErrorCode(err, "ENOENT")) return;
-		emitCleanupWarning("failed to inspect B2 SDK download staging entries");
-		return;
-	}
-	const cleanupErrors = [];
-	await forEachWithConcurrency(entries, MAX_STAGING_CLEANUP_CONCURRENCY, async (entry) => {
-		if (!entry.isDirectory() || !entry.name.endsWith(DOWNLOAD_STAGING_ENTRY_SUFFIX)) return;
-		const candidate = path.join(managedDirectory, entry.name);
-		const activity = await readManagedStagingEntryActivity(candidate, path, activityEntryLimit);
-		if (activity === void 0 || !stagingActivityIsStale(activity, nowMillis)) return;
-		const realCandidate = await realpath(candidate).catch(() => {
-			cleanupErrors.push({
-				entryName: entry.name,
-				operation: "inspect"
-			});
-		});
-		if (realCandidate === void 0) return;
-		try {
-			assertPathInsideRoot(managedDirectory, realCandidate, path);
-			const latestActivity = await readManagedStagingEntryActivity(candidate, path, activityEntryLimit);
-			if (latestActivity === void 0 || latestActivity.signature !== activity.signature || !stagingActivityIsStale(latestActivity, nowMillis)) return;
-			await rm(realCandidate, {
-				recursive: true,
-				force: true
-			});
-		} catch {
-			cleanupErrors.push({
-				entryName: entry.name,
-				operation: "remove"
-			});
-		}
-	});
-	if (cleanupErrors.length > 0) {
-		const noun = cleanupErrors.length === 1 ? "entry" : "entries";
-		emitCleanupWarning(`failed to reap ${cleanupErrors.length} stale B2 SDK download staging ${noun}: ${cleanupErrors.slice(0, MAX_CLEANUP_WARNING_ENTRIES).map(formatCleanupWarning).join("; ")}`);
-	}
-}
-async function readManagedStagingEntryActivity(candidate, path, activityEntryLimit) {
-	const { lstat, readdir } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
-	try {
-		const [directoryStats, markerStats] = await Promise.all([lstat(candidate), lstat(path.join(candidate, DOWNLOAD_STAGING_MARKER_NAME))]);
-		if (!directoryStats.isDirectory() || !markerStats.isFile()) return void 0;
-		const entries = await readdir(candidate, { withFileTypes: true });
-		if (entries.length > activityEntryLimit) return void 0;
-		const statsParts = [`.:${stagingStatsSignature(directoryStats)}`, `${DOWNLOAD_STAGING_MARKER_NAME}:${stagingStatsSignature(markerStats)}`];
-		let newestActivityMs = Math.max(stagingStatsActivityMs(directoryStats), stagingStatsActivityMs(markerStats));
-		for (const entry of [...entries].sort((a, b) => a.name < b.name ? -1 : a.name > b.name ? 1 : 0)) {
-			const stats = await lstat(path.join(candidate, entry.name));
-			statsParts.push(`${entry.name}:${stagingStatsSignature(stats)}`);
-			newestActivityMs = Math.max(newestActivityMs, stagingStatsActivityMs(stats));
-		}
-		return {
-			newestActivityMs,
-			signature: statsParts.join("|")
-		};
-	} catch {
-		return;
-	}
-}
-function stagingStatsActivityMs(stats) {
-	return stats.mtimeMs;
-}
-function stagingStatsSignature(stats) {
-	return `${stats.dev}:${stats.ino}:${stats.size}:${stats.mtimeMs}:${stats.ctimeMs}`;
-}
-function stagingActivityIsStale(activity, nowMillis) {
-	return nowMillis - activity.newestActivityMs >= STALE_DOWNLOAD_STAGING_AGE_MS;
-}
-function formatCleanupWarning(error) {
-	return `${error.operation} ${safeWarningName(error.entryName)}`;
-}
-function safeWarningName(name) {
-	const chars = Array.from(name);
-	const bounded = chars.slice(0, 80).join("");
-	const suffix = chars.length > 80 ? "..." : "";
-	return JSON.stringify(`${bounded.replace(/[^A-Za-z0-9._-]/g, "?")}${suffix}`);
-}
-function canonicalLocalFilesystemSegment(segment) {
-	return segment.normalize("NFC").toLocaleLowerCase("en-US");
-}
-async function forEachWithConcurrency(items, concurrency, fn) {
-	let index = 0;
-	const workers = Array.from({ length: Math.min(concurrency, items.length) }, async () => {
-		while (index < items.length) {
-			const item = items[index];
-			index += 1;
-			if (item !== void 0) await fn(item);
-		}
-	});
-	await Promise.all(workers);
-}
-function emitCleanupWarning(message) {
-	globalThis.process?.emitWarning?.(message, { code: "B2SDK_DOWNLOAD_STAGING_CLEANUP_FAILED" });
-}
-//#endregion
-
-
-//# sourceMappingURL=download-staging.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/prefix.js
-
-//#region src/sync/prefix.ts
+// src/sync/prefix.ts
 /**
 * Treats the supplied string as a raw B2 key prefix without adding a folder boundary.
 *
@@ -44185,587 +46236,10 @@ function containsControlCharacter(segment) {
 function stripSingleLeadingSlash(path) {
 	return path.startsWith("/") ? path.slice(1) : path;
 }
-//#endregion
 
 
 //# sourceMappingURL=prefix.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/filesystem-errors.js
-
-//#region src/sync/filesystem-errors.ts
-/**
-* Formats local filesystem errors without including host filesystem paths.
-* @param err - Unknown filesystem error.
-*
-* @returns A path-independent code or error name.
-*/
-function localFilesystemErrorReason(err) {
-	const error = toError(err);
-	const code = cleanFilesystemErrorPart(error.code);
-	if (code !== "") return code;
-	const name = cleanFilesystemErrorPart(error.name);
-	if (name !== "") return name;
-	return "Error";
-}
-function cleanFilesystemErrorPart(value) {
-	if (typeof value !== "string") return "";
-	let cleaned = "";
-	for (const char of value) {
-		const code = char.charCodeAt(0);
-		if (code < 32 || code === 127) continue;
-		cleaned += char;
-		if (cleaned.length >= 80) break;
-	}
-	const trimmed = cleaned.trim();
-	return /[\\/]/.test(trimmed) ? "" : trimmed;
-}
-//#endregion
-
-
-//# sourceMappingURL=filesystem-errors.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/local-filesystem-root.js
-//#region src/sync/local-filesystem-root.ts
-var localFilesystemRoots = /* @__PURE__ */ new WeakSet();
-/**
-* Privately marks SDK local folders that are backed by the filesystem.
-* @param folder - Local folder instance to mark.
-*
-* @internal
-*/
-function registerLocalFilesystemRoot(folder) {
-	localFilesystemRoots.add(folder);
-}
-/**
-* Returns true for SDK local folders backed by the filesystem.
-* @param folder - Sync folder to inspect.
-*
-* @returns True when the folder was registered as an SDK filesystem root.
-*
-* @internal
-*/
-function isLocalFilesystemRoot(folder) {
-	return localFilesystemRoots.has(folder);
-}
-//#endregion
-
-
-//# sourceMappingURL=local-filesystem-root.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/b2-sha1-reader.js
-
-
-
-//#region src/sync/b2-sha1-reader.ts
-var MAX_CONSECUTIVE_EMPTY_READ_CHUNKS = 1024;
-/**
-* Reads one non-empty stream chunk with an idle timeout and optional abort signal.
-* Empty chunks are not progress; too many consecutive empty chunks fail with the
-* same stalled-read diagnostic used for pending reads.
-*
-* @param reader - Locked reader to read from.
-* @param timeoutMillis - Idle timeout in milliseconds for this read.
-* @param stalledMessage - Error message used when the read makes no progress.
-* @param signal - Optional abort signal to observe while reading.
-*
-* @returns The next stream read result.
-*
-* @internal
-*/
-async function readStreamChunkWithTimeout(reader, timeoutMillis, stalledMessage, signal) {
-	let emptyChunks = 0;
-	while (true) {
-		const result = await readRawStreamChunkWithTimeout(reader, timeoutMillis, stalledMessage, signal);
-		if (result.done || result.value.byteLength > 0) return result;
-		emptyChunks += 1;
-		if (emptyChunks > MAX_CONSECUTIVE_EMPTY_READ_CHUNKS) throw new Error(stalledMessage);
-	}
-}
-async function readRawStreamChunkWithTimeout(reader, timeoutMillis, stalledMessage, signal) {
-	throwIfSignalAborted(signal);
-	let timeout;
-	let removeAbortListener;
-	const readPromise = reader.read();
-	const timeoutPromise = timeoutMillis === Number.POSITIVE_INFINITY ? void 0 : new Promise((_, reject) => {
-		timeout = setTimeout(() => {
-			reject(new Error(stalledMessage));
-		}, timeoutMillis);
-	});
-	const abortPromise = signal === void 0 ? void 0 : new Promise((_, reject) => {
-		const onAbort = () => {
-			reject(abortReason(signal));
-		};
-		signal.addEventListener("abort", onAbort, { once: true });
-		removeAbortListener = () => signal.removeEventListener("abort", onAbort);
-		if (signal.aborted) onAbort();
-	});
-	try {
-		if (timeoutPromise === void 0 && abortPromise === void 0) return await readPromise;
-		const candidates = [readPromise];
-		if (timeoutPromise !== void 0) candidates.push(timeoutPromise);
-		if (abortPromise !== void 0) candidates.push(abortPromise);
-		return await Promise.race(candidates);
-	} finally {
-		if (timeout !== void 0) clearTimeout(timeout);
-		removeAbortListener?.();
-		readPromise.catch(() => {});
-	}
-}
-/**
-* Hashes a B2 response body as SHA-1 with idle timeout, abort, and size checks.
-*
-* @param body - Response body stream to hash.
-* @param signal - Optional abort signal to observe while reading.
-* @param options - Optional timeout and byte-count limits.
-*
-* @returns The computed SHA-1 and number of bytes read.
-*
-* @internal
-*/
-async function hashReadableStreamSha1(body, signal, options) {
-	const hash = new IncrementalSha1();
-	const reader = body.getReader();
-	const idleTimeoutMillis = options?.idleTimeoutMillis ?? normalizeSha1TimeoutMillis(void 0);
-	const maxBytes = options?.maxBytes ?? Number.POSITIVE_INFINITY;
-	const expectedBytes = options?.expectedBytes;
-	let bytesRead = 0;
-	try {
-		while (true) {
-			const { done, value } = await readStreamChunkWithTimeout(reader, idleTimeoutMillis, `sha1 B2 read stalled for ${idleTimeoutMillis} ms`, signal);
-			if (done) break;
-			bytesRead += value.byteLength;
-			if (bytesRead > maxBytes) throw new Error(`sha1 B2 read exceeded ${maxBytes} byte verification budget`);
-			await hash.update(value);
-		}
-		if (expectedBytes !== void 0 && bytesRead !== expectedBytes) throw new Error(`sha1 B2 read ended after ${bytesRead} bytes, expected ${expectedBytes}`);
-		return {
-			contentSha1: await hash.digest(),
-			bytesRead
-		};
-	} catch (err) {
-		reader.cancel(err).catch(() => {});
-		throw err;
-	} finally {
-		reader.releaseLock();
-	}
-}
-/**
-* Applies an absolute verification deadline while forwarding parent aborts.
-*
-* @param signal - Optional parent abort signal.
-* @param timeoutMillis - Absolute deadline in milliseconds.
-* @param run - Operation to run with the derived deadline signal.
-*
-* @returns The operation result.
-*
-* @internal
-*/
-async function withSha1VerificationDeadline(signal, timeoutMillis, run) {
-	const controller = new AbortController();
-	const abortFromParent = () => controller.abort(signal?.reason);
-	if (signal?.aborted) abortFromParent();
-	signal?.addEventListener("abort", abortFromParent, { once: true });
-	let timeout;
-	const timeoutPromise = new Promise((_, reject) => {
-		timeout = setTimeout(() => {
-			const error = /* @__PURE__ */ new Error(`sha1 B2 verification exceeded ${timeoutMillis} ms`);
-			controller.abort(error);
-			reject(error);
-		}, timeoutMillis);
-	});
-	const runPromise = run(controller.signal);
-	try {
-		return await Promise.race([runPromise, timeoutPromise]);
-	} finally {
-		if (timeout !== void 0) clearTimeout(timeout);
-		signal?.removeEventListener("abort", abortFromParent);
-		runPromise.catch(() => {});
-	}
-}
-/**
-* Bounds B2 SHA-1 verification downloads to the selected object's size and optional ceiling.
-*
-* @param contentLength - Selected B2 object byte length.
-* @param ceiling - Optional lower verification budget.
-*
-* @returns The byte budget to enforce.
-*
-* @internal
-*/
-function normalizeSha1VerificationMaxBytes(contentLength, ceiling) {
-	const contentBudget = Math.max(0, Math.floor(contentLength));
-	if (ceiling === void 0) return contentBudget;
-	if (!Number.isFinite(ceiling) || ceiling < 0) return contentBudget;
-	return Math.min(contentBudget, Math.floor(ceiling));
-}
-//#endregion
-
-
-//# sourceMappingURL=b2-sha1-reader.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/local-file-io.js
-
-
-
-
-
-//#region src/sync/local-file-io.ts
-/** @internal */
-var localFileIoTestHooks = {};
-/**
-* Verifies that a previously scanned local file still points at the same regular file.
-*
-* @param path - Scanned local path and file identity.
-*
-* @internal
-*/
-async function validateScannedLocalFile(path) {
-	await (await openValidatedScannedLocalFile(path)).close();
-}
-async function openValidatedScannedLocalFile(path) {
-	const { constants } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 3024, 19));
-	const { open } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
-	const flags = constants.O_RDONLY | noFollowFlag(constants) | (constants.O_NONBLOCK ?? 0);
-	const handle = await open(path.absolutePath, flags).catch((err) => {
-		if (hasErrorCode(err, "ELOOP")) throw new Error("local file changed before upload: not a regular file");
-		throw new Error(`local file changed before upload: could not open scanned file: ${sanitizeErrorReason(err)}`);
-	});
-	try {
-		const stats = await handle.stat();
-		assertSameScannedRegularFile(stats, path, "upload", { platform: localFileIoTestHooks.platform });
-		return handle;
-	} catch (err) {
-		await handle.close().catch(() => {});
-		throw err;
-	}
-}
-/**
-* Streams a B2 download under a local sync root with path, timeout, and size checks.
-*
-* @param root - Local sync root.
-* @param relPath - Destination path relative to the root.
-* @param body - Download body stream.
-* @param options - Expected byte count, idle timeout, and optional abort signal.
-*
-* @internal
-*/
-async function writeLocalStreamInsideRoot(root, relPath, body, options) {
-	const { constants } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 3024, 19));
-	const { link, lstat, mkdir, open, realpath, rename, rm, stat } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
-	const path = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 6760, 19));
-	const { randomUUID } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 7598, 19));
-	assertValidExpectedBytes(options.expectedBytes);
-	const segments = safeRelativePathSegments(relPath);
-	if (isDownloadStagingDirectorySegment(segments[0])) throw new Error(`unsafe local destination path: ${DOWNLOAD_STAGING_DIRECTORY_NAME} is reserved for SDK download staging`);
-	const rootRealPath = await realpath(root);
-	let current = rootRealPath;
-	for (const segment of segments.slice(0, -1)) {
-		current = path.join(current, segment);
-		try {
-			await mkdir(current);
-		} catch (err) {
-			if (!hasErrorCode(err, "EEXIST")) throw err;
-		}
-		if (!(await lstat(current)).isDirectory()) throw new Error("unsafe local destination path: parent is not a directory");
-		await localFileIoTestHooks.afterParentDirectoryValidated?.(current);
-	}
-	const destPath = path.join(rootRealPath, ...segments);
-	assertPathInsideRoot(rootRealPath, destPath, path);
-	const parentRealPath = await realpath(path.dirname(destPath));
-	const finalPath = path.join(parentRealPath, path.basename(destPath));
-	assertPathInsideRoot(rootRealPath, finalPath, path);
-	try {
-		const targetStats = await lstat(finalPath);
-		if (targetStats.isSymbolicLink()) throw new Error("unsafe local destination path: target is a symbolic link");
-		if (targetStats.isFile() && targetStats.nlink > 1) throw new Error("unsafe local destination path: target has multiple hard links");
-	} catch (err) {
-		if (!hasErrorCode(err, "ENOENT")) throw err;
-	}
-	const statForDeviceCheck = localFileIoTestHooks.statForDeviceCheck ?? stat;
-	await assertDownloadPathSameDevice(rootRealPath, parentRealPath, statForDeviceCheck, "unsafe local destination path: cannot publish download across filesystems");
-	let parentHandle;
-	let anchoredParentPath;
-	/* v8 ignore start -- Linux-only fd-relative path support is covered by Linux CI */
-	if (globalThis.process?.platform === "linux" && constants.O_DIRECTORY !== void 0 && localFileIoTestHooks.disableProcFdAnchoring !== true) try {
-		parentHandle = await open(parentRealPath, constants.O_RDONLY | constants.O_DIRECTORY | noFollowFlag(constants));
-		anchoredParentPath = `/proc/self/fd/${parentHandle.fd}`;
-	} catch (err) {
-		if (hasErrorCode(err, "ELOOP") || hasErrorCode(err, "ENOTDIR")) throw new Error("unsafe local destination path: parent is not a directory");
-		throw err;
-	}
-	/* v8 ignore stop */
-	const finalName = path.basename(destPath);
-	const finalWritePath = path.join(anchoredParentPath ?? parentRealPath, finalName);
-	let publishMode;
-	try {
-		publishMode = await replacementFileMode(finalPath);
-	} catch (err) {
-		/* v8 ignore next -- best-effort close during setup failure */
-		await parentHandle?.close().catch(() => {});
-		throw err;
-	}
-	let stagingDirectory;
-	try {
-		stagingDirectory = await createDownloadStagingDirectory(rootRealPath, path, randomUUID, statForDeviceCheck, localFileIoTestHooks.beforeStagingMarkerWrite, localFileIoTestHooks.downloadStagingActivityEntryLimit);
-	} catch (err) {
-		/* v8 ignore next -- best-effort close during setup failure */
-		await parentHandle?.close().catch(() => {});
-		throw err;
-	}
-	const tmpPath = path.join(stagingDirectory, `.b2sdk-${randomUUID()}.partial`);
-	let handle;
-	try {
-		handle = await open(tmpPath, constants.O_WRONLY | constants.O_CREAT | constants.O_EXCL | noFollowFlag(constants), local_file_io_PRIVATE_DOWNLOAD_FILE_MODE);
-		/* v8 ignore next -- best-effort chmod */
-		await handle.chmod(local_file_io_PRIVATE_DOWNLOAD_FILE_MODE).catch(() => {});
-		await localFileIoTestHooks.afterTempFileCreated?.(tmpPath, stagingDirectory);
-	} catch (err) {
-		await parentHandle?.close().catch(() => {});
-		await rm(stagingDirectory, {
-			recursive: true,
-			force: true
-		}).catch(() => {});
-		throw err;
-	}
-	/* v8 ignore stop */
-	try {
-		const tmpRealPath = await realpath(tmpPath);
-		assertPathInsideRoot(stagingDirectory, tmpRealPath, path);
-	} catch (err) {
-		/* v8 ignore next -- best-effort cleanup */
-		await handle?.close().catch(() => {});
-		/* v8 ignore next -- best-effort cleanup */
-		await rm(tmpPath, { force: true }).catch(() => {});
-		/* v8 ignore next -- best-effort cleanup */
-		await rm(stagingDirectory, {
-			recursive: true,
-			force: true
-		}).catch(() => {});
-		/* v8 ignore next -- best-effort cleanup */
-		await parentHandle?.close().catch(() => {});
-		throw err;
-	}
-	const writeHandle = handle;
-	const reader = body.getReader();
-	let completed = false;
-	try {
-		let bytesWritten = 0;
-		while (true) {
-			const { done, value } = await readStreamChunkWithTimeout(reader, options.idleTimeoutMillis, `download read stalled for ${options.idleTimeoutMillis} ms`, options.signal);
-			if (done) break;
-			if (bytesWritten + value.byteLength > options.expectedBytes) throw new Error(`download read exceeded ${options.expectedBytes} byte limit`);
-			await writeAll(writeHandle, value, bytesWritten);
-			bytesWritten += value.byteLength;
-		}
-		if (bytesWritten !== options.expectedBytes) throw new Error(`download read ended after ${bytesWritten} bytes, expected ${options.expectedBytes}`);
-		if (publishMode !== local_file_io_PRIVATE_DOWNLOAD_FILE_MODE)
- /* v8 ignore next -- best-effort mode preservation */
-		await writeHandle.chmod(publishMode).catch(() => {});
-		await writeHandle.close();
-		handle = void 0;
-		const [parentRealPathBeforeRename, parentStatsBeforeRename] = await Promise.all([realpath(path.dirname(destPath)), stat(path.dirname(destPath))]);
-		const finalPathBeforeRename = path.join(parentRealPathBeforeRename, path.basename(destPath));
-		assertPathInsideRoot(rootRealPath, finalPathBeforeRename, path);
-		await localFileIoTestHooks.beforeFinalRename?.(parentRealPathBeforeRename);
-		let publishPath = finalWritePath;
-		if (anchoredParentPath === void 0) {
-			const [parentRealPathAfterHook, parentStatsAfterHook] = await Promise.all([realpath(path.dirname(destPath)), stat(path.dirname(destPath))]);
-			if (parentRealPathAfterHook !== parentRealPathBeforeRename || !sameParentIdentity(parentStatsAfterHook, parentStatsBeforeRename)) throw new Error("unsafe local destination path: parent changed before final publish");
-			publishPath = path.join(parentRealPathAfterHook, path.basename(destPath));
-			assertPathInsideRoot(rootRealPath, publishPath, path);
-		}
-		await publishDownload(lstat, link, path, randomUUID, rename, rm, tmpPath, publishPath, options.expectedDestination);
-		completed = true;
-	} catch (err) {
-		/* v8 ignore next -- best-effort cleanup */
-		reader.cancel(err).catch(() => {});
-		throw err;
-	} finally {
-		reader.releaseLock();
-		if (!completed) {
-			/* v8 ignore next -- best-effort cleanup */
-			await handle?.close().catch(() => {});
-			/* v8 ignore next -- best-effort cleanup */
-			await rm(tmpPath, { force: true }).catch(() => {});
-		}
-		/* v8 ignore next -- best-effort cleanup */
-		await rm(stagingDirectory, {
-			recursive: true,
-			force: true
-		}).catch(() => {});
-		/* v8 ignore next -- best-effort cleanup */
-		await parentHandle?.close().catch(() => {});
-	}
-}
-function assertValidExpectedBytes(expectedBytes) {
-	if (!Number.isSafeInteger(expectedBytes) || expectedBytes < 0) throw new Error("download expectedBytes must be a non-negative safe integer");
-}
-async function assertExpectedDownloadDestination(lstat, finalPath, expectedDestination) {
-	if (expectedDestination === void 0) return;
-	try {
-		const stats = await lstat(finalPath);
-		if (expectedDestination === null) throw new Error("local destination changed before download: file was created");
-		assertSameScannedRegularFile(stats, {
-			...expectedDestination,
-			absolutePath: finalPath
-		}, "download", { platform: localFileIoTestHooks.platform });
-	} catch (err) {
-		if (hasErrorCode(err, "ENOENT")) {
-			if (expectedDestination === null) return;
-			throw new Error("local file changed before download: file missing");
-		}
-		throw err;
-	}
-}
-async function publishDownload(lstat, link, path, randomUUID, rename, rm, tmpPath, publishPath, expectedDestination) {
-	await assertExpectedDownloadDestination(lstat, publishPath, expectedDestination);
-	await localFileIoTestHooks.beforeDownloadPublish?.(publishPath);
-	if (expectedDestination === void 0) {
-		await rename(tmpPath, publishPath);
-		return;
-	}
-	if (expectedDestination === null) {
-		await linkDownloadNoOverwrite(link, tmpPath, publishPath, "local destination changed before download: file was created");
-		/* v8 ignore next -- staging cleanup is best-effort after a guarded publish succeeds. */
-		await rm(tmpPath, { force: true }).catch(() => {});
-		return;
-	}
-	const backupPath = path.join(path.dirname(publishPath), makeReservedSyncTempFileName(path.basename(publishPath), randomUUID()));
-	let backupExists = false;
-	let removeBackup = false;
-	try {
-		try {
-			await rename(publishPath, backupPath);
-			backupExists = true;
-			await localFileIoTestHooks.afterDownloadBackupRename?.(backupPath);
-		} catch (err) {
-			if (hasErrorCode(err, "ENOENT")) throw new Error("local file changed before download: file missing");
-			throw err;
-		}
-		const backupStats = await lstat(backupPath);
-		assertSameScannedRegularFile(backupStats, {
-			...expectedDestination,
-			absolutePath: backupPath
-		}, "download", {
-			compareChangeTime: false,
-			platform: localFileIoTestHooks.platform
-		});
-		await linkDownloadNoOverwrite(link, tmpPath, publishPath, "local destination changed before download: file was created");
-		removeBackup = true;
-		/* v8 ignore next -- staging cleanup is best-effort after a guarded publish succeeds. */
-		await rm(tmpPath, { force: true }).catch(() => {});
-	} catch (err) {
-		if (backupExists && !removeBackup) await restoreBackupWithoutOverwrite(link, rm, backupPath, publishPath).catch(() => {});
-		throw err;
-	} finally {
-		if (removeBackup)
- /* v8 ignore next -- old destination cleanup is best-effort after publish succeeds. */
-		await rm(backupPath, { force: true }).catch(() => {});
-	}
-}
-async function linkDownloadNoOverwrite(link, sourcePath, destPath, message) {
-	try {
-		await link(sourcePath, destPath);
-	} catch (err) {
-		if (hasErrorCode(err, "EEXIST")) throw new Error(message);
-		throw err;
-	}
-}
-async function restoreBackupWithoutOverwrite(link, rm, backupPath, publishPath) {
-	try {
-		await link(backupPath, publishPath);
-		await rm(backupPath, { force: true });
-	} catch (err) {
-		if (hasErrorCode(err, "EEXIST")) return;
-		throw err;
-	}
-}
-var local_file_io_PRIVATE_DOWNLOAD_FILE_MODE = 384;
-async function replacementFileMode(filePath) {
-	const { lstat } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
-	try {
-		const stats = await lstat(filePath);
-		return stats.isFile() ? stats.mode & 511 : local_file_io_PRIVATE_DOWNLOAD_FILE_MODE;
-	} catch (err) {
-		if (hasErrorCode(err, "ENOENT")) return local_file_io_PRIVATE_DOWNLOAD_FILE_MODE;
-		throw err;
-	}
-}
-/**
-* Deletes a scanned local file under a sync root without re-resolving attacker-controlled parents.
-*
-* @param root - Local sync root.
-* @param scannedPath - Previously scanned local file metadata.
-*
-* @internal
-*/
-async function deleteLocalFileInsideRoot(root, scannedPath) {
-	if (root === "") throw new Error("Local sync root required for filesystem mutation");
-	const { constants } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 3024, 19));
-	const { lstat, open, realpath, stat, unlink } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
-	const path = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 6760, 19));
-	const segments = safeRelativePathSegments(scannedPath.relativePath);
-	const safeRoot = path.resolve(root);
-	const rootStats = await lstat(safeRoot);
-	if (rootStats.isSymbolicLink()) throw new Error(`Refusing to access sync root through symlink: ${scannedPath.relativePath}`);
-	if (!rootStats.isDirectory()) throw new Error(`Local sync root is not a directory: ${scannedPath.relativePath}`);
-	const rootRealPath = await realpath(safeRoot);
-	const expectedPath = path.join(rootRealPath, ...segments);
-	assertPathInsideRoot(rootRealPath, expectedPath, path);
-	if (path.resolve(scannedPath.absolutePath) !== expectedPath) throw new Error(`Refusing to delete outside sync root: ${scannedPath.relativePath}`);
-	const [parentRealPath, parentStats] = await Promise.all([realpath(path.dirname(expectedPath)), stat(path.dirname(expectedPath))]);
-	const finalPath = path.join(parentRealPath, path.basename(expectedPath));
-	assertPathInsideRoot(rootRealPath, finalPath, path);
-	const platform = globalThis.process?.platform;
-	let parentHandle;
-	let anchoredParentPath;
-	/* v8 ignore start -- Linux-only fd-relative path support is covered by Linux CI */
-	if (platform === "linux" && constants.O_DIRECTORY !== void 0 && localFileIoTestHooks.disableProcFdAnchoring !== true) try {
-		await localFileIoTestHooks.beforeLocalDeleteOpenParent?.(parentRealPath);
-		parentHandle = await open(parentRealPath, constants.O_RDONLY | constants.O_DIRECTORY | noFollowFlag(constants));
-		anchoredParentPath = `/proc/self/fd/${parentHandle.fd}`;
-	} catch (err) {
-		if (hasErrorCode(err, "ELOOP") || hasErrorCode(err, "ENOTDIR")) throw new Error("unsafe local delete path: parent is not a directory");
-		throw err;
-	}
-	/* v8 ignore stop */
-	try {
-		const unlinkPath = anchoredParentPath === void 0 ? finalPath : path.join(anchoredParentPath, path.basename(expectedPath));
-		const stats = await lstat(unlinkPath);
-		assertSameScannedRegularFile(stats, {
-			...scannedPath,
-			absolutePath: unlinkPath
-		}, "delete", { platform: localFileIoTestHooks.platform });
-		await localFileIoTestHooks.beforeLocalDeleteUnlink?.(parentRealPath);
-		if (anchoredParentPath === void 0 && localFileIoTestHooks.disableProcFdAnchoring === true && parentRealPath !== rootRealPath) throw new Error("unsafe local delete path: stable parent handle unavailable for unlink");
-		if (anchoredParentPath === void 0) {
-			const [parentRealPathBeforeUnlink, parentStatsBeforeUnlink] = await Promise.all([realpath(path.dirname(expectedPath)), stat(path.dirname(expectedPath))]);
-			if (parentRealPathBeforeUnlink !== parentRealPath || !sameParentIdentity(parentStatsBeforeUnlink, parentStats)) throw new Error("unsafe local delete path: parent changed before unlink");
-		}
-		const finalStats = await lstat(unlinkPath);
-		assertSameScannedRegularFile(finalStats, {
-			...scannedPath,
-			absolutePath: unlinkPath
-		}, "delete", { platform: localFileIoTestHooks.platform });
-		await unlink(unlinkPath);
-	} finally {
-		/* v8 ignore next -- best-effort cleanup */
-		await parentHandle?.close().catch(() => {});
-	}
-}
-function sameParentIdentity(current, expected) {
-	return current.dev === expected.dev && current.ino === expected.ino;
-}
-async function writeAll(handle, data, position) {
-	let offset = 0;
-	while (offset < data.byteLength) {
-		const { bytesWritten } = await handle.write(data, offset, data.byteLength - offset, position + offset);
-		/* v8 ignore next -- defensive: FileHandle.write should progress for non-empty chunks. */
-		if (bytesWritten <= 0) throw new Error("download write made no progress");
-		offset += bytesWritten;
-	}
-}
-//#endregion
-
-
-//# sourceMappingURL=local-file-io.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/synchronizer.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/synchronizer.js
 
 
 
@@ -44781,7 +46255,8 @@ async function writeAll(handle, data, position) {
 
 
 
-//#region src/sync/synchronizer.ts
+
+// src/sync/synchronizer.ts
 var MAX_BUFFERED_SCAN_EVENTS = 100;
 var MAX_AGGREGATE_FAILED_PATHS = 100;
 var DEFAULT_DOWNLOAD_IDLE_TIMEOUT_MILLIS = 6e4;
@@ -44832,6 +46307,7 @@ async function* synchronize(config) {
 		...options.exclude !== void 0 ? { exclude: options.exclude } : {},
 		...options.signal !== void 0 ? { signal: options.signal } : {},
 		...options.maxScanEntries !== void 0 ? { maxScanEntries: options.maxScanEntries } : {},
+		...options.localSymlinks !== void 0 ? { localSymlinks: options.localSymlinks } : {},
 		...direction === "b2-to-local" ? { requireLocalSafePaths: true } : {},
 		onError: (event) => {
 			scanHadError = true;
@@ -44839,7 +46315,10 @@ async function* synchronize(config) {
 			queueEvent(event);
 		}
 	};
-	const factory = createActionFactory(config, localRootContexts);
+	const downloadStagingRoots = await downloadStagingRootCleanupTargets(direction, localRootContexts);
+	const factory = createActionFactory(config, localRootContexts, { onDownloadStagingRoot(target) {
+		downloadStagingRoots.set(target.managedDirectory, target);
+	} });
 	const readB2Sha1 = dryRun ? void 0 : createB2Sha1Reader(config);
 	const actionAbortController = new AbortController();
 	const removeAbortForwarder = forwardAbortSignal(options.signal, actionAbortController);
@@ -44895,6 +46374,7 @@ async function* synchronize(config) {
 		if (!completed) abortActionController(actionAbortController, new DOMException("Sync iterator closed", "AbortError"));
 		removeAbortForwarder();
 		await drainActions();
+		await removeDownloadStagingRootMarkersAndDirectoriesAfterSync(downloadStagingRoots);
 	}
 	async function collectPairs() {
 		const pairs = [];
@@ -44913,6 +46393,7 @@ async function* synchronize(config) {
 		return pairs;
 	}
 	async function* emitSha1Batch(batch) {
+		/* v8 ignore next -- SHA-1 batches are sliced only while index is within pairs.length */
 		if (batch.length === 0) return false;
 		await drainActions();
 		yield* emitQueuedEvents();
@@ -44942,6 +46423,7 @@ async function* synchronize(config) {
 		return false;
 	}
 	async function processPreparedBatch(batch) {
+		/* v8 ignore next -- callers guard empty SHA-1 batches before preparing pairs */
 		if (batch.length === 0) return {
 			items: [],
 			aborted: false
@@ -44969,6 +46451,7 @@ async function* synchronize(config) {
 	function planPreparedPair(pair, prepared) {
 		const event = {
 			type: "compare",
+			/* v8 ignore next -- zipFolders never emits a pair with both sides absent */
 			path: (pair[0] ?? pair[1])?.relativePath ?? "",
 			size: 0,
 			bytesHashed: prepared.bytesHashed,
@@ -44992,9 +46475,9 @@ async function* synchronize(config) {
 			event,
 			actions: [new SkipAction(prepared.pair[1].relativePath, "not removed because scan errors occurred")]
 		};
-		if (sourceInventoryIncomplete(scanEvents) && prepared.pair[0] === null && prepared.pair[1] !== null) return {
+		if (scanEvents.sourceInventoryIncompleteMessage !== void 0 && prepared.pair[0] === null && prepared.pair[1] !== null) return {
 			event,
-			actions: [new SkipAction(prepared.pair[1].relativePath, scanEvents.sourceInventoryIncompleteMessage ?? "not removed because the source scan skipped unsafe B2 names")]
+			actions: [new SkipAction(prepared.pair[1].relativePath, scanEvents.sourceInventoryIncompleteMessage)]
 		};
 		return {
 			event,
@@ -45054,6 +46537,24 @@ async function* synchronize(config) {
 	}
 	async function drainActions() {
 		while (runningActions.size > 0) await Promise.race(runningActions);
+	}
+}
+async function downloadStagingRootCleanupTargets(direction, localRootContexts) {
+	const targets = /* @__PURE__ */ new Map();
+	if (direction !== "b2-to-local" || localRootContexts.dest === void 0) return targets;
+	const target = {
+		managedDirectory: (await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 6760, 19))).join(localRootContexts.dest.realPath, DOWNLOAD_STAGING_DIRECTORY_NAME),
+		rootRealPath: localRootContexts.dest.realPath
+	};
+	targets.set(target.managedDirectory, target);
+	return targets;
+}
+async function removeDownloadStagingRootMarkersAndDirectoriesAfterSync(targets) {
+	if (targets.size === 0) return;
+	const path = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 6760, 19));
+	for (const target of targets.values()) {
+		await synchronizerTestHooks.beforeDownloadStagingRootCleanup?.(target.managedDirectory);
+		await removeDownloadStagingRootMarkerAndDirectory(target.rootRealPath, target.managedDirectory, path);
 	}
 }
 /**
@@ -45231,10 +46732,11 @@ function toSseCDownloadKey(setting) {
 *
 * @param config - Synchronizer configuration containing source, destination, and options.
 * @param localRootContexts - Resolved filesystem roots captured before action creation.
+* @param lifecycleHooks - Hooks used to report action-scoped cleanup state.
 *
 * @returns An action factory bound to the provided configuration.
 */
-function createActionFactory(config, localRootContexts) {
+function createActionFactory(config, localRootContexts, lifecycleHooks = {}) {
 	const upConfig = config;
 	const downConfig = config;
 	const uploadPrefix = asRawB2KeyPrefix(upConfig.prefix ?? b2FolderRawPrefix(config.dest) ?? "");
@@ -45249,16 +46751,16 @@ function createActionFactory(config, localRootContexts) {
 				const root = rootContext?.root ?? upConfig.source.root ?? "";
 				const fileName = dest !== void 0 ? validateB2SyncPathInPrefix(uploadPrefix, dest) : `${uploadPrefix}${relPath}`;
 				if (rootContext !== void 0) await assertLocalRootContextCurrent(rootContext, relPath, { allowSymlinkRoot: true });
-				const targetPath = rootContext === void 0 ? await resolveContainedLocalPath(root, source.relativePath, absPath) : await resolveContainedLocalPath(rootContext.realPath, source.relativePath);
-				synchronizer_throwIfAborted(signal);
+				const targetPath = rootContext === void 0 ? await resolveContainedLocalPath(root, source.relativePath, absPath) : config.options.localSymlinks === "follow" ? await resolveContainedLocalPath(rootContext.realPath, source.relativePath, absPath) : await resolveContainedLocalPath(rootContext.realPath, source.relativePath);
+				synchronizer_throwIfAborted(actionSignal(signal));
 				const fileSource = await createValidatedUploadFileSource(source, targetPath);
-				synchronizer_throwIfAborted(signal);
+				synchronizer_throwIfAborted(actionSignal(signal));
 				const serverSideEncryption = config.options.encryptionProvider?.getSettingForUpload(fileName, fileSource.size);
 				await bucket.upload({
 					fileName,
 					source: fileSource,
 					...serverSideEncryption !== void 0 ? { serverSideEncryption } : {},
-					...signal !== void 0 ? { signal } : {}
+					signal: actionSignal(signal)
 				});
 			});
 		},
@@ -45277,14 +46779,22 @@ function createActionFactory(config, localRootContexts) {
 				const serverSideEncryption = toSseCDownloadKey(config.options.encryptionProvider?.getSettingForDownload(source.selectedVersion));
 				const result = await bucket.file(b2FileName).downloadById(source.selectedVersion.fileId, {
 					...serverSideEncryption !== void 0 ? { serverSideEncryption } : {},
-					...signal !== void 0 ? { signal } : {}
+					signal: actionSignal(signal)
 				});
 				try {
 					await writeLocalStreamInsideRoot(root, relPath, result.body, {
 						expectedBytes,
 						...scannedDest !== void 0 ? { expectedDestination: scannedDest } : {},
 						idleTimeoutMillis,
-						...signal !== void 0 ? { signal } : {}
+						...lifecycleHooks.onDownloadStagingRoot !== void 0 ? { onDownloadStagingRoot: (managedDirectory) => {
+							const rootRealPath = localRootContexts.dest?.realPath;
+							if (rootRealPath === void 0) return;
+							lifecycleHooks.onDownloadStagingRoot?.({
+								managedDirectory,
+								rootRealPath
+							});
+						} } : {},
+						signal: actionSignal(signal)
 					});
 				} catch (err) {
 					await cancelReadableStreamBody(result.body, err);
@@ -45302,7 +46812,7 @@ function createActionFactory(config, localRootContexts) {
 			const bucket = upConfig.bucket ?? downConfig.bucket;
 			assertBucket(bucket, "hide");
 			return new HideAction(path, async (_relPath, signal) => {
-				await bucket.hideFile(`${uploadPrefix}${path}`, signal === void 0 ? void 0 : { signal });
+				await bucket.hideFile(`${uploadPrefix}${path}`, { signal: actionSignal(signal) });
 			});
 		},
 		hideB2Path(path) {
@@ -45310,7 +46820,7 @@ function createActionFactory(config, localRootContexts) {
 			assertBucket(bucket, "hide");
 			const b2FileName = validateB2SyncPathInPrefix(uploadPrefix, path);
 			return new HideAction(path.relativePath, async (_relPath, signal) => {
-				await bucket.hideFile(b2FileName, signal === void 0 ? void 0 : { signal });
+				await bucket.hideFile(b2FileName, { signal: actionSignal(signal) });
 			});
 		},
 		deleteRemote(path) {
@@ -45318,16 +46828,16 @@ function createActionFactory(config, localRootContexts) {
 			assertBucket(bucket, "delete");
 			const b2FileName = validateB2SyncPathInPrefix(uploadPrefix, path);
 			return new DeleteRemoteAction(path.relativePath, path.selectedVersion.fileId, async (fileId$1, _fileName, signal) => {
-				await bucket.deleteFileVersion(b2FileName, fileId(fileId$1), signal === void 0 ? void 0 : { signal });
+				await bucket.deleteFileVersion(b2FileName, fileId(fileId$1), { signal: actionSignal(signal) });
 			});
 		},
 		deleteLocal(path) {
 			const rootContext = localRootContexts.dest;
 			const root = rootContext?.root ?? localSyncRoot(downConfig.dest);
 			return new DeleteLocalAction(path.relativePath, path.absolutePath, async (absPath, signal) => {
-				signal?.throwIfAborted();
+				actionSignal(signal).throwIfAborted();
 				if (absPath !== path.absolutePath) throw new Error(`Refusing to delete outside sync root: ${path.relativePath}`);
-				signal?.throwIfAborted();
+				actionSignal(signal).throwIfAborted();
 				try {
 					if (rootContext !== void 0) await assertLocalRootContextCurrent(rootContext, path.relativePath, { allowSymlinkRoot: false });
 					await deleteLocalFileInsideRoot(root, path);
@@ -45353,7 +46863,7 @@ function createActionFactory(config, localRootContexts) {
 				fileName: targetPath,
 				...destinationServerSideEncryption !== void 0 ? { destinationServerSideEncryption } : {},
 				...sourceServerSideEncryption !== void 0 ? { sourceServerSideEncryption } : {},
-				...signal !== void 0 ? { signal } : {}
+				signal: actionSignal(signal)
 			});
 		});
 	}
@@ -45419,10 +46929,15 @@ function validateB2SyncPathInPrefix(prefix, path, operation = "mutate") {
 function synchronizer_isB2SyncPath(path) {
 	return "selectedVersion" in path;
 }
+var defaultActionSignal = new AbortController().signal;
+function actionSignal(signal) {
+	return signal ?? defaultActionSignal;
+}
 function synchronizer_throwIfAborted(signal) {
-	if (signal?.aborted === true) throw signal.reason ?? new DOMException("Aborted", "AbortError");
+	if (signal.aborted) throw signal.reason ?? new DOMException("Aborted", "AbortError");
 }
 async function cancelReadableStreamBody(body, reason) {
+	/* v8 ignore next -- writeLocalStreamInsideRoot releases the body reader before throwing */
 	if (body.locked) return;
 	try {
 		await body.cancel(reason);
@@ -45472,10 +46987,7 @@ function bufferScanEvent(buffer, event, direction, scanSide) {
 	else buffer.dropped++;
 }
 function* drainScanEvents(buffer) {
-	while (buffer.events.length > 0) {
-		const event = buffer.events.shift();
-		if (event) yield event;
-	}
+	while (buffer.events.length > 0) yield buffer.events.shift();
 	if (buffer.dropped > 0) {
 		yield {
 			type: "skip",
@@ -45489,9 +47001,6 @@ function* drainScanEvents(buffer) {
 }
 function scanHadFilesystemError(scanEvents) {
 	return scanEvents.fatalFilesystemErrorMessage !== void 0;
-}
-function sourceInventoryIncomplete(scanEvents) {
-	return scanEvents.sourceInventoryIncompleteMessage !== void 0;
 }
 function scanFilesystemError(scanEvents) {
 	return scanEvents.fatalFilesystemErrorMessage === void 0 ? void 0 : new Error(scanEvents.fatalFilesystemErrorMessage);
@@ -45511,14 +47020,26 @@ function isLocalDeleteSafetyError(err) {
 }
 async function resolveContainedLocalPath(root, relativePath, absolutePath) {
 	if (root === "") throw new Error("Local sync root required for filesystem mutation");
+	const { realpath } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 1455, 19));
 	const { isAbsolute, relative, resolve, sep } = await Promise.resolve(/* import() */).then(__nccwpck_require__.t.bind(__nccwpck_require__, 6760, 19));
 	const safeRoot = resolve(root);
 	const target = absolutePath === void 0 ? resolve(safeRoot, relativePath) : resolve(absolutePath);
-	const pathFromRoot = relative(safeRoot, target);
+	let containmentRoot = safeRoot;
+	let pathFromRoot = relative(containmentRoot, target);
+	let escapesRoot = pathFromRoot === ".." || pathFromRoot.startsWith(`..${sep}`) || isAbsolute(pathFromRoot);
+	if (escapesRoot && absolutePath !== void 0) {
+		const realRoot = await realpath(safeRoot).catch(() => safeRoot);
+		const realPathFromRoot = relative(realRoot, target);
+		if (!(realPathFromRoot === ".." || realPathFromRoot.startsWith(`..${sep}`) || isAbsolute(realPathFromRoot))) {
+			containmentRoot = realRoot;
+			pathFromRoot = realPathFromRoot;
+			escapesRoot = false;
+		}
+	}
 	/* v8 ignore next -- defense-in-depth after prior no-follow and symlink checks. */
-	if (pathFromRoot === ".." || pathFromRoot.startsWith(`..${sep}`) || isAbsolute(pathFromRoot)) throw new Error(`Refusing to access path outside sync root: ${relativePath}`);
-	await assertLocalRootHasNoSymlink(safeRoot, relativePath);
-	await assertPathHasNoSymlinkComponents(safeRoot, pathFromRoot, relativePath);
+	if (escapesRoot) throw new Error(`Refusing to access path outside sync root: ${relativePath}`);
+	await assertLocalRootHasNoSymlink(containmentRoot, relativePath);
+	await assertPathHasNoSymlinkComponents(containmentRoot, pathFromRoot, relativePath);
 	return target;
 }
 async function assertLocalRootHasNoSymlink(safeRoot, relativePath) {
@@ -45550,11 +47071,10 @@ async function assertPathHasNoSymlinkComponents(safeRoot, pathFromRoot, relative
 function isNotFoundError(error) {
 	return typeof error === "object" && error !== null && "code" in error && error.code === "ENOENT";
 }
-//#endregion
 
 
 //# sourceMappingURL=synchronizer.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/scanners/local.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/scanners/local.js
 
 
 
@@ -45565,7 +47085,7 @@ function isNotFoundError(error) {
 
 
 
-//#region src/sync/scanners/local.ts
+// src/sync/scanners/local.ts
 /**
 * Scans a local directory tree and yields {@link LocalSyncPath} entries sorted by relative path.
 * A root directory read failure aborts the scan with an error diagnostic. Per-entry file or
@@ -45597,8 +47117,17 @@ var LocalFolder = class {
 		validateSyncFilters(options);
 		const nodeDeps = await loadLocalNodeDeps();
 		const root = nodeDeps.resolve(this.root);
+		const followSymlinks = options.localSymlinks === "follow" && options.requireLocalSafePaths !== true;
+		let scanRoot = root;
 		const collected = [];
-		await this.walk(root, root, collected, options, scanEntryLimit(options), nodeDeps);
+		const activeDirectoryIds = /* @__PURE__ */ new Set();
+		const followedDirectoryIds = /* @__PURE__ */ new Set();
+		if (followSymlinks) try {
+			scanRoot = await nodeDeps.realpath(root);
+			const rootStats = await nodeDeps.stat(scanRoot);
+			if (rootStats.isDirectory()) activeDirectoryIds.add(localNodeIdentity(rootStats));
+		} catch {}
+		await this.walk(scanRoot, scanRoot, "", collected, options, scanEntryLimit(options), nodeDeps, activeDirectoryIds, followedDirectoryIds);
 		collected.sort((a, b) => compareSyncRelativePaths(a.relativePath, b.relativePath));
 		for (const entry of collected) {
 			throwIfScanAborted(options);
@@ -45609,25 +47138,28 @@ var LocalFolder = class {
 	* Recursively collects files from {@link dir} into {@link out}.
 	* @param root - Resolved scan root used for relative path calculation.
 	* @param dir - Absolute path of the directory to scan.
+	* @param dirRel - Sync-relative path represented by {@link dir}.
 	* @param out - Accumulator array that receives discovered file entries.
 	* @param options - Optional scan controls.
 	* @param maxScanEntries - Maximum number of entries to retain before failing.
 	* @param nodeDeps - Lazy-loaded Node filesystem and path helpers.
+	* @param activeDirectoryIds - Directory identities in the current recursion stack.
+	* @param followedDirectoryIds - Followed symlink directory identities already traversed.
 	*/
-	async walk(root, dir, out, options, maxScanEntries, nodeDeps) {
+	async walk(root, dir, dirRel, out, options, maxScanEntries, nodeDeps, activeDirectoryIds, followedDirectoryIds) {
 		throwIfScanAborted(options);
 		let entries;
 		try {
 			entries = await nodeDeps.readdir(dir, { withFileTypes: true });
 		} catch (err) {
-			const error = this.emitScanError(options, relativePathFromRoot(root, dir, nodeDeps), "directory", err);
+			const error = this.emitScanError(options, dirRel, "directory", err);
 			if (dir === root) throw error;
 			return;
 		}
 		for (const entry of entries) {
 			throwIfScanAborted(options);
 			const fullPath = nodeDeps.join(dir, entry.name);
-			const rel = relativePathFromRoot(root, fullPath, nodeDeps);
+			const rel = joinSyncRelativePath(dirRel, entry.name);
 			if (isDownloadStagingDirectorySegment(rel) && entry.isDirectory() && isDownloadStagingDirectorySegment(entry.name) && await isManagedDownloadStagingRoot(fullPath)) continue;
 			if (rel.includes("\\")) {
 				emitScannerSkip(options, {
@@ -45650,35 +47182,130 @@ var LocalFolder = class {
 				continue;
 			}
 			if (entry.isDirectory()) {
-				if (directoryMayContainSyncPaths(rel, options)) await this.walk(root, fullPath, out, options, maxScanEntries, nodeDeps);
-			} else if (entry.isFile()) {
-				if (!pathPassesSyncFilters(rel, options)) {
-					if (pathSkippedByRegExpInputLimit(rel, options)) emitScannerSkip(options, regexpInputTooLongSkip(rel));
-					continue;
-				}
-				let s;
-				try {
-					s = await nodeDeps.lstat(fullPath);
-					/* v8 ignore start -- lstat race after a Dirent file result is not deterministic */
-					if (!s.isFile()) {
-						this.emitScanError(options, rel, "file", /* @__PURE__ */ new Error("not a regular file"));
-						continue;
-					}
-				} catch (err) {
-					/* v8 ignore next -- stat TOCTOU failures are not deterministic to trigger */
-					this.emitScanError(options, relativePathFromRoot(root, fullPath, nodeDeps), "file", err);
-					continue;
-				}
-				assertScanEntryLimit(out.length + 1, maxScanEntries);
-				out.push({
-					relativePath: rel,
-					absolutePath: fullPath,
-					modTimeMillis: Math.floor(s.mtimeMs),
-					size: s.size,
-					fileIdentity: localFileIdentityFromStats(s)
-				});
-			}
+				if (directoryMayContainSyncPaths(rel, options)) await this.walkDirectory(root, fullPath, rel, out, options, maxScanEntries, nodeDeps, activeDirectoryIds, followedDirectoryIds);
+			} else if (entry.isFile()) await this.collectFile(fullPath, rel, out, options, maxScanEntries, nodeDeps);
+			else if (entry.isSymbolicLink()) await this.handleSymlink(root, fullPath, rel, out, options, maxScanEntries, nodeDeps, activeDirectoryIds, followedDirectoryIds);
 		}
+	}
+	async walkDirectory(root, dir, rel, out, options, maxScanEntries, nodeDeps, activeDirectoryIds, followedDirectoryIds, knownStats) {
+		let stats = knownStats;
+		if (stats === void 0) try {
+			stats = await nodeDeps.stat(dir);
+		} catch (err) {
+			/* v8 ignore start -- stat TOCTOU failures after a Dirent directory result are not deterministic */
+			this.emitScanError(options, rel, "directory", err);
+			return;
+		}
+		/* v8 ignore start -- stat TOCTOU races after a Dirent directory result are not deterministic */
+		if (!stats.isDirectory()) {
+			this.emitScanError(options, rel, "directory", /* @__PURE__ */ new Error("not a directory"));
+			return;
+		}
+		/* v8 ignore stop */
+		const identity = localNodeIdentity(stats);
+		if (activeDirectoryIds.has(identity)) {
+			emitScannerSkip(options, {
+				type: "skip",
+				path: rel,
+				size: 0,
+				reason: "local-symlink-loop",
+				message: `Skipped local path ${JSON.stringify(rel)}: symlink would revisit an ancestor directory`
+			});
+			return;
+		}
+		activeDirectoryIds.add(identity);
+		try {
+			await this.walk(root, dir, rel, out, options, maxScanEntries, nodeDeps, activeDirectoryIds, followedDirectoryIds);
+		} finally {
+			activeDirectoryIds.delete(identity);
+		}
+	}
+	async collectFile(fullPath, rel, out, options, maxScanEntries, nodeDeps, knownStats) {
+		if (!pathPassesSyncFilters(rel, options)) {
+			if (pathSkippedByRegExpInputLimit(rel, options)) emitScannerSkip(options, regexpInputTooLongSkip(rel));
+			return;
+		}
+		let s = knownStats;
+		if (s === void 0) try {
+			s = await nodeDeps.lstat(fullPath);
+			/* v8 ignore start -- lstat race after a Dirent file result is not deterministic */
+			if (!s.isFile()) {
+				this.emitScanError(options, rel, "file", /* @__PURE__ */ new Error("not a regular file"));
+				return;
+			}
+		} catch (err) {
+			/* v8 ignore start -- stat TOCTOU failures are not deterministic to trigger */
+			this.emitScanError(options, rel, "file", err);
+			return;
+		}
+		assertScanEntryLimit(out.length + 1, maxScanEntries);
+		out.push({
+			relativePath: rel,
+			absolutePath: fullPath,
+			modTimeMillis: Math.floor(s.mtimeMs),
+			size: s.size,
+			fileIdentity: localFileIdentityFromStats(s)
+		});
+	}
+	async handleSymlink(root, fullPath, rel, out, options, maxScanEntries, nodeDeps, activeDirectoryIds, followedDirectoryIds) {
+		if ((options.localSymlinks ?? "skip") === "skip" || options.requireLocalSafePaths === true) {
+			emitScannerSkip(options, {
+				type: "skip",
+				path: rel,
+				size: 0,
+				reason: "local-symlink",
+				message: `Skipped local path ${JSON.stringify(rel)}: local symlinks are disabled`
+			});
+			return;
+		}
+		let targetPath;
+		let targetStats;
+		try {
+			targetPath = await nodeDeps.realpath(fullPath);
+			targetStats = await nodeDeps.stat(targetPath);
+		} catch (err) {
+			this.emitScanError(options, rel, "symlink", err);
+			return;
+		}
+		if (!isPathInsideRoot(root, targetPath, nodeDeps)) {
+			emitScannerSkip(options, {
+				type: "skip",
+				path: rel,
+				size: 0,
+				reason: "local-symlink",
+				message: `Skipped local path ${JSON.stringify(rel)}: symlink target is outside the sync root`
+			});
+			return;
+		}
+		if (targetStats.isDirectory()) {
+			if (directoryMayContainSyncPaths(rel, options)) {
+				const identity = localNodeIdentity(targetStats);
+				if (followedDirectoryIds.has(identity)) {
+					emitScannerSkip(options, {
+						type: "skip",
+						path: rel,
+						size: 0,
+						reason: "local-symlink-loop",
+						message: `Skipped local path ${JSON.stringify(rel)}: symlink target was already visited`
+					});
+					return;
+				}
+				followedDirectoryIds.add(identity);
+				await this.walkDirectory(root, targetPath, rel, out, options, maxScanEntries, nodeDeps, activeDirectoryIds, followedDirectoryIds, targetStats);
+			}
+			return;
+		}
+		if (targetStats.isFile()) {
+			await this.collectFile(targetPath, rel, out, options, maxScanEntries, nodeDeps, targetStats);
+			return;
+		}
+		emitScannerSkip(options, {
+			type: "skip",
+			path: rel,
+			size: 0,
+			reason: "local-symlink",
+			message: `Skipped local path ${JSON.stringify(rel)}: symlink target is not a regular file or directory`
+		});
 	}
 	emitScanError(options, path, kind, err) {
 		const event = {
@@ -45696,9 +47323,12 @@ async function loadLocalNodeDeps() {
 	return {
 		readdir: fsPromises.readdir,
 		lstat: fsPromises.lstat,
+		stat: fsPromises.stat,
 		join: path.join,
 		relative: path.relative,
+		realpath: fsPromises.realpath,
 		resolve: path.resolve,
+		isAbsolute: path.isAbsolute,
 		sep: path.sep
 	};
 }
@@ -45762,17 +47392,23 @@ function normalizePathSegments(segments, separator) {
 	}
 	return out.join(separator);
 }
-function relativePathFromRoot(root, path, nodeDeps) {
-	return nodeDeps.relative(root, path).split(nodeDeps.sep).join("/");
+function joinSyncRelativePath(parent, child) {
+	return parent === "" ? child : `${parent}/${child}`;
+}
+function isPathInsideRoot(root, path, nodeDeps) {
+	const rel = nodeDeps.relative(root, path);
+	return rel === "" || !rel.startsWith(`..${nodeDeps.sep}`) && rel !== ".." && !nodeDeps.isAbsolute(rel);
+}
+function localNodeIdentity(stats) {
+	return `${stats.dev}:${stats.ino}`;
 }
 function throwIfScanAborted(options) {
 	if (options.signal?.aborted === true) throw options.signal.reason ?? new DOMException("Aborted", "AbortError");
 }
-//#endregion
 
 
 //# sourceMappingURL=local.js.map
-;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.3.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/scanners/b2.js
+;// CONCATENATED MODULE: ./node_modules/.pnpm/@backblaze-labs+b2-sdk@0.6.0/node_modules/@backblaze-labs/b2-sdk/dist/sync/scanners/b2.js
 
 
 
@@ -45784,7 +47420,7 @@ function throwIfScanAborted(options) {
 
 
 
-//#region src/sync/scanners/b2.ts
+// src/sync/scanners/b2.ts
 var MAX_EMPTY_B2_SCAN_PAGES = 100;
 /**
 * Scans a B2 bucket (optionally filtered by a raw B2 key prefix) and yields
@@ -45849,6 +47485,8 @@ var B2Folder = class {
 				if (scanIsAborted(options)) return;
 				assertScanEntryLimit(listedVersions + 1, maxScanEntries);
 				listedVersions++;
+				const runtimeFile = fv;
+				if (runtimeFile.action === FileAction.Folder || typeof runtimeFile.fileId !== "string") throw emitScanError(options, "failed to scan B2 file versions", /* @__PURE__ */ new Error("B2 listFileVersions returned a delimiter folder row or row without a string fileId even though the scanner did not request delimiter grouping"));
 				if (this.rawPrefix !== "" && !fv.fileName.startsWith(this.rawPrefix)) {
 					this.emitSkip(options, fv.fileName, fv.fileName, "outside-prefix", `listed object is outside configured B2 prefix ${JSON.stringify(this.rawPrefix)}`);
 					continue;
@@ -46010,7 +47648,6 @@ function removeAcceptedCandidate(candidates, target) {
 function scanIsAborted(filters) {
 	return filters?.signal?.aborted === true;
 }
-//#endregion
 
 
 //# sourceMappingURL=b2.js.map
@@ -50494,7 +52131,7 @@ function serializeJsonArrayPrefix(items, options, maxEntries) {
             };
         }
         const separator = emittedCount === 0 ? '' : ',';
-        const additionalBytes = utf8ByteLength(separator) + utf8ByteLength(itemJson);
+        const additionalBytes = outputs_utf8ByteLength(separator) + outputs_utf8ByteLength(itemJson);
         if (bytes + additionalBytes > SUMMARY_JSON_MAX_UTF8_BYTES) {
             parts.push(']');
             return {
@@ -50536,7 +52173,7 @@ function isSensitiveSummaryJsonField(key) {
         normalized.includes('signature') ||
         normalized.includes('token'));
 }
-function utf8ByteLength(value) {
+function outputs_utf8ByteLength(value) {
     return external_node_buffer_.Buffer.byteLength(value, 'utf8');
 }
 function formatKiB(bytes) {

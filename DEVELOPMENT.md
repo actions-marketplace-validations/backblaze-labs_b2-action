@@ -54,10 +54,10 @@ src/
   commands/<verb>.ts  # one file per verb (13 verbs); delete-all.ts is a shared bulk-delete helper, not a verb
 __tests__/
   _helpers.ts      # shared makeInputs() builder for command tests
-  *.test.ts        # unit tests against the SDK's in-memory B2Simulator
+  *.test.ts        # unit tests against the standalone B2 simulator
 .github/workflows/
   ci.yml                # lint, typecheck, test, coverage, build, dist freshness, smoke
-  security.yml          # shared GitHub Actions workflow security checks
+  security.yml          # release provenance policy
   codeql.yml            # CodeQL (SAST) static analysis of the TypeScript source
   docs.yml              # TypeDoc build (api-docs/) + GitHub Pages deploy
   docs-lint.yml         # action.yml<>README sync, markdownlint, link check, cspell
@@ -83,7 +83,7 @@ pnpm install        # also wires up git hooks (husky): see below
 pnpm lint           # biome check --error-on-warnings
 pnpm lint:fix
 pnpm typecheck      # tsc --noEmit (strict + exactOptionalPropertyTypes)
-pnpm test           # vitest run: drives against the SDK's in-memory B2Simulator
+pnpm test           # vitest run: drives against the standalone B2 simulator (B2_SIMULATOR_DIR)
 pnpm test:coverage  # same + the 95/85/100/95 coverage gate
 pnpm test:mutation  # batched per-file Stryker mutation run + aggregate gate
 pnpm test:mutation:single  # raw Stryker run for focused local investigation
@@ -138,6 +138,8 @@ wrapper runs Stryker once per file listed in the `mutate` array in
 applies the configured break threshold to the combined score. The per-file
 invocation disables Stryker's own break exit so a below-threshold file does not
 hide runner, config, or environment failures.
+An empty or entirely ignored campaign fails even when the break threshold is
+disabled; it provides no scored mutation evidence and never earns a 100% score.
 
 The current mutation scope is the explicit `mutate` list in
 `stryker.conf.json`: action-owned `src/*.ts` support modules plus the command
@@ -169,6 +171,14 @@ one Stryker process. `stryker.conf.json` also sets `vitest.related` to `false`
 so every mutant runs the full Vitest suite. That is slower, but it avoids
 missing cross-file assertions in the shared command fixtures and dispatcher
 tests while the mutation baseline is still being triaged.
+
+The Stryker Vitest runner uses `vitest.pool: "forks"` (supported since Stryker
+10.1), matching the regular Vitest suite. Worker threads do not support
+changing the working directory of the process; the local-path tests already
+avoid that by mocking `os.homedir()` and spying on `process.cwd()`, and the
+child-process pool keeps any future test that needs it from failing only
+under mutation analysis. See
+[Stryker's pool guidance](https://stryker-mutator.io/docs/stryker-js/troubleshooting/#vitest-behaves-differently-or-fails-when-using-the-threads-pool-default).
 
 Batched-runner baseline for the current mutation scope:
 
@@ -220,15 +230,6 @@ the Actions tab.
 
 Pre-commit runs every repo-local code/doc check so a small change cannot skip an important local gate. On a clean repo this takes ~5 s. Skip either hook with `--no-verify` if you need to; the same checks run in CI.
 
-GitHub Actions workflow security is centralized in [`.github/workflows/security.yml`](./.github/workflows/security.yml), which calls the shared `backblaze-labs/github-actions` composite action pinned to a commit SHA. The shared action owns actionlint, third-party action pin checks, and zizmor audits so this repo does not carry local copies of those scripts. With a sibling checkout of `../github-actions`, maintainers can still use the same shared tooling locally:
-
-```bash
-node ../github-actions/scripts/format-workflows.mjs --root . --write
-node ../github-actions/scripts/check-action-pins.mjs --root . --fix
-node ../github-actions/scripts/check-action-pins.mjs --root .
-env ACTIONLINT_CACHE_DIR=/private/tmp/backblaze-actionlint bash ../github-actions/scripts/actionlint.sh
-```
-
 ## Conventions
 
 This repo mirrors the [`b2-sdk-typescript`](https://github.com/backblaze-labs/b2-sdk-typescript) style:
@@ -242,7 +243,8 @@ This repo mirrors the [`b2-sdk-typescript`](https://github.com/backblaze-labs/b2
 ## CI gates
 
 Pull requests run the core gates below. Scheduled and manual-only checks are
-listed in the same table and called out explicitly.
+listed in the same table and called out explicitly. Run the PR gates together
+locally with `pnpm ci:local` before pushing.
 
 | Job | What it checks |
 | --- | --- |
@@ -252,13 +254,14 @@ listed in the same table and called out explicitly.
 | `mutation-testing` ([mutation-testing.yml](./.github/workflows/mutation-testing.yml)) | Batched per-file Stryker mutation testing against the configured `stryker.conf.json` mutation scope. Runs weekly and manually; it uploads the JSON report artifact, opens or updates a tracking issue on default-branch failure, and fails if the aggregate mutation score drops below the configured break threshold (65%). |
 | `build-and-check-dist` | ncc build, then `git diff --exit-code dist/`. **Drift fails CI**: rebuild with `pnpm build` and commit `dist/`. Bundle size is gated hard at 4 MiB. |
 | `release-provenance-policy` ([security.yml](./.github/workflows/security.yml)) | parses release workflow YAML and enforces OIDC/attestation isolation, validated-SHA checkouts, tag re-verification, staged release asset upload, and post-upload verification. |
-| `github-actions` ([security.yml](./.github/workflows/security.yml)) | runs the shared GitHub Actions security composite action against every workflow, including actionlint, third-party action pin checks, and zizmor audits (see [Pinning third-party actions](#pinning-third-party-actions)) |
 | `self-smoke` | runs `node dist/index.js` with no inputs, expects the missing-input error |
 | `analyze` ([codeql.yml](./.github/workflows/codeql.yml)) | CodeQL (SAST) over the TypeScript source (`build-mode: none`, no compile needed). Runs on PRs to `main`, push to `main`, and weekly; findings surface in the repo Security tab. |
 | `audit` | `pnpm audit --prod --audit-level high`: fails on a high/critical advisory in a **production** dependency. Scoped to prod (not devDeps) so a dev-tool advisory can't block an unrelated PR; devDep updates are handled by Dependabot. CI calls the builtin `pnpm audit` directly (resolves against the lockfile, no install); `pnpm run audit` is the local-convenience equivalent. |
 | `full-lockfile-audit` ([full-lockfile-audit.yml](./.github/workflows/full-lockfile-audit.yml)) | `pnpm audit --audit-level high` across the full lockfile, including dev/build tooling used to produce committed `dist/`. Runs on PRs and pushes that touch dependency/audit policy files, plus weekly and manually. PR findings are informational (`continue-on-error`) so unrelated feature work is not blocked; push/scheduled/manual default-branch failures open or update one labeled tracking issue, with infrastructure failures separated from dependency advisories. A later passing default-branch run closes open tracking issues. |
 | `heartbeat` ([full-lockfile-audit-heartbeat.yml](./.github/workflows/full-lockfile-audit-heartbeat.yml)) | Daily check that a scheduled, manual, or main-push full-lockfile audit has fired in the last 10 days; opens or updates one labeled tracking issue when a transient cron drop leaves the audit stale, and closes it once the audit recovers. It stays silent before the first audit run has ever been observed. Because it is also scheduled, this heartbeat does not protect against GitHub's 60-day inactivity auto-disable or a broader GitHub Actions scheduling outage; after long repository inactivity, maintainers should verify scheduled workflows in the Actions UI or manually dispatch `full-lockfile-audit.yml` on `main`. |
 | `sync-check` ([docs-lint.yml](./.github/workflows/docs-lint.yml)) | every input/output in `action.yml` also appears in the README reference tables. Drift fails CI. |
+| `review`, `security` ([claude-review.yml](./.github/workflows/claude-review.yml)) | Two separate Claude review passes on every ready, non-fork PR: the [REVIEW.md](./REVIEW.md) passes and a security pass. Findings are inline comments tagged Important / Nit / Pre-existing; the jobs never approve. Inactive (a notice, then skip) until the `ANTHROPIC_API_KEY` repository secret is added, and skipped the same way when a bot or app rather than a person triggered the run, since the action only accepts human actors. |
+| `changelog` ([changelog.yml](./.github/workflows/changelog.yml)) | `pnpm changelog:check`: a PR that changes `src/`, `dist/`, `action.yml`, dependencies, `.github/workflows/`, or `.github/actions/` must add a changie fragment with a non-empty kind and body (a release PR may instead add the batched `.changes/v<version>.md` for the `package.json` version, with at least one entry), and every fragment must batch cleanly. Skipped for PRs labeled `skip-changelog` and for Dependabot. |
 | `markdownlint` ([docs-lint.yml](./.github/workflows/docs-lint.yml)) | prose-style consistency across `**/*.md`. Config in [`.markdownlint-cli2.jsonc`](./.markdownlint-cli2.jsonc). |
 | `link-check` ([docs-lint.yml](./.github/workflows/docs-lint.yml)) | `pnpm docs:links` runs pinned lychee in `--offline` mode against source markdown and excludes the generated `api-docs/`; catches broken relative paths and anchor fragments. External URLs are not pinged. |
 | `spellcheck` ([docs-lint.yml](./.github/workflows/docs-lint.yml)) | cspell across `**/*.ts`, `**/*.md`, `**/*.yml`, `action.yml`. Config in [`cspell.json`](./cspell.json); domain-specific words live in [`.cspell/project-words.txt`](./.cspell/project-words.txt). Add a word there when cspell flags a deliberate identifier. |
@@ -268,7 +271,7 @@ Plus, the [example workflows](./.github/workflows/README.md) are the integration
 
 ### Pinning third-party actions
 
-Every third-party action under `.github/workflows/` is pinned to a full commit SHA with a trailing exact-version comment (for example `uses: actions/checkout@<sha> # v6.0.2`), so a moved or compromised upstream tag cannot run in our CI or the `contents: write` release job. The comment names the precise release the SHA represents, so a reviewer can confirm it at a glance. Dependabot's `github-actions` updates bump the SHA and the comment together. When you add a workflow step, pin it the same way: resolve the tag with `gh api repos/<owner>/<repo>/commits/<tag> -q .sha` and add the `# vX.Y.Z` comment. The repo's own action is referenced as `uses: ./` and is not pinned. This is enforced automatically by [`.github/workflows/security.yml`](./.github/workflows/security.yml), which uses the shared `backblaze-labs/github-actions` composite action; an accidental regression to `@v1` (or a major-only comment) cannot merge.
+Every third-party action under `.github/workflows/` is pinned to a full commit SHA with a trailing exact-version comment (for example `uses: actions/checkout@<sha> # v6.0.2`), so a moved or compromised upstream tag cannot run in our CI or the `contents: write` release job. The comment names the precise release the SHA represents, so a reviewer can confirm it at a glance. Dependabot's `github-actions` updates bump the SHA and the comment together. When you add a workflow step, pin it the same way: resolve the tag with `gh api repos/<owner>/<repo>/commits/<tag> -q .sha` and add the `# vX.Y.Z` comment. The repo's own action is referenced as `uses: ./` and is not pinned. Run `actionlint` locally to check workflow changes before pushing.
 
 ## Test bucket setup
 
@@ -314,12 +317,27 @@ In `Settings → Secrets and variables → Actions`, set:
 
 Once those are in place, the example workflows trigger on every PR (other than forks, which can't see secrets), the `daily-smoke.yml` cron runs nightly, and `large-multipart-smoke.yml` runs weekly. There's no manual step beyond setting the secrets.
 
+### Standalone B2 simulator
+
+The Vitest suite runs against [`backblaze-labs/b2-simulator`](https://github.com/backblaze-labs/b2-simulator), an in-memory B2 server, not the SDK's in-process simulator. That repository is not public; you need read access to it. Check it out at the revision CI pins (the `revision` default in [`.github/actions/b2-simulator/action.yml`](./.github/actions/b2-simulator/action.yml), b2-simulator v0.6.0) and point `B2_SIMULATOR_DIR` at it:
+
+```bash
+git clone git@github.com:backblaze-labs/b2-simulator.git ../b2-simulator
+git -C ../b2-simulator checkout <revision from action.yml>
+export B2_SIMULATOR_DIR="$(cd ../b2-simulator && pwd)"
+pnpm test
+```
+
+Without it, every simulator-backed test fails with a message naming the variable; none is skipped. [`__tests__/_standalone-simulator.ts`](./__tests__/_standalone-simulator.ts) starts one server per test file (with `--control --profile ts-sdk`) and `makeFixture` resets it (`POST /reset`) before each fixture, so tests never share state. Fault injection (`fx.sim.injectFailure`) and the virtual clock (`sim.advanceTime`) go through the server's control port. The server gets no B2 credential from the environment, and the test transport sends every request to the loopback server.
+
+In CI the [`b2-simulator`](./.github/actions/b2-simulator/action.yml) composite action checks out that revision with the `SIMULATOR_DEPLOY_KEY` secret (a read-only deploy key of `backblaze-labs/b2-simulator`) and refuses pull requests from forks, which GitHub does not give secrets to.
+
 ### Simulator vs real bucket: what each layer catches
 
-- **Vitest + `B2Simulator`** (`pnpm test`): instant, deterministic, runs on every PR including forks. Validates the dispatcher, input parsing, error paths, and the SDK contract. Doesn't touch the network. Input tests set `INPUT_*` / `B2_*` env vars directly; clear them in `beforeEach` (see `resetInputEnv` in [`__tests__/inputs.test.ts`](./__tests__/inputs.test.ts)) to avoid cross-test bleed.
+- **Vitest + standalone B2 simulator** (`pnpm test`): fast, deterministic, runs on every PR from a branch in this repository (see [Standalone B2 simulator](#standalone-b2-simulator)). Validates the dispatcher, input parsing, error paths, and the SDK contract over a real HTTP connection to a loopback server. Never touches real B2. Input tests set `INPUT_*` / `B2_*` env vars directly; clear them in `beforeEach` (see `resetInputEnv` in [`__tests__/inputs.test.ts`](./__tests__/inputs.test.ts)) to avoid cross-test bleed.
 - **Example workflows** (`.github/workflows/example-*.yml`): real wire-protocol. Catches B2 API drift, auth quirks, and integration-layer regressions that the simulator can't see. Skips on forks (secrets-gated).
 
-The redundancy is deliberate: the simulator suite is what guarantees a contributor's fork PR gets validated end-to-end before secrets-gated workflows run.
+The redundancy is deliberate: the simulator suite validates every change end-to-end without B2 credentials, before the secrets-gated workflows run.
 
 ### Documentation structure gate
 
@@ -341,9 +359,9 @@ The pattern is the same every time:
 2. **Register** the verb in `src/inputs.ts`: add to the `ActionName` type and `VALID_ACTIONS` array.
 3. **Dispatch** in `src/main.ts`: switch case that maps the typed result to `core.setOutput(...)` and `writeStepSummary({...})`.
 4. **Document** in `action.yml`: any new inputs and outputs the verb introduces.
-5. **Test** under `__tests__/commands/<verb>.test.ts`: use `makeInputs(action, override)` from `_helpers.ts` and the SDK's `B2Simulator`. Cover happy path + at least one error.
+5. **Test** under `__tests__/commands/<verb>.test.ts`: use `makeInputs(action, override)` and `makeFixture` from `_helpers.ts` (standalone B2 simulator). Cover happy path + at least one error.
 6. **Example workflow** at `.github/workflows/example-<verb>.yml`: copy-paste-runnable AND acts as a live integration test against the project's test bucket.
-7. **README + CHANGELOG**: add a row to the verb table, a usage snippet, and an `[Unreleased]` CHANGELOG entry.
+7. **README + changelog**: add a row to the verb table, a usage snippet, and a changelog fragment (`pnpm changelog:new`).
 8. **Rebuild** `dist/index.js` with `pnpm build` and commit it.
 
 The deeper "how to contribute" workflow lives in [CONTRIBUTING.md](./CONTRIBUTING.md); the release runbook is in [RELEASE.md](./RELEASE.md).

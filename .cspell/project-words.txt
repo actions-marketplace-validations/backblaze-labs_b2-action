@@ -14,6 +14,7 @@ biome
 biomejs
 boto
 browserslist
+changie
 checkout
 checksum
 checksums
@@ -26,8 +27,12 @@ cspell
 darwin
 dependabot
 dispatchable
+eexist
 endgroup
+eperm
 esbuild
+evals
+execa
 fileid
 fileids
 filename
@@ -36,6 +41,7 @@ fsevents
 genblaze
 ghsa
 globber
+goanpeca
 gpgsign
 hexdigest
 huggingface
@@ -43,6 +49,7 @@ husky
 idempotency
 idempotent
 inlines
+katex
 keymd
 listhide
 lockdown
@@ -53,6 +60,7 @@ markdownlint
 markdownlintignore
 mbps
 md5
+micromark
 millis
 minimatch
 modtime
@@ -76,10 +84,13 @@ presigns
 preversion
 ratelimit
 ratelimited
+realpath
 resumability
 retryable
+sdlc
 sha1
 sha256
+shellcheck
 sigstore
 sksat
 smol
